@@ -13,12 +13,27 @@ A topic is shown only after its quote has been found on the page, so a click nev
 Two models, the same 10 frozen pages, the same prompt and schema.
 
 <!-- results:start -->
-_Not run yet. `npm run bench` fills this in._
+| Metric | Gemini 3.5 Flash-Lite | Gemini 3.8 Flash |
+| :--- | ---: | ---: |
+| **Task success** | 90% (9/10) | 100% (10/10) |
+| Reader questions answered | 93% (28/30) | 100% (30/30) |
+| **Valid JSON, first reply** | 100% (10/10) | 100% (10/10) |
+| Fully valid (JSON and quotes), first reply | 80% (8/10) | 100% (10/10) |
+| Fully valid after one retry | 90% (9/10) | 100% (10/10) |
+| Quotes found on the page, first reply | 97% (93/96) | 100% (120/120) |
+| **Latency**, first text (median) | 2.3 s | 41.1 s |
+| **Latency**, complete (median) | 5.4 s | 45.1 s |
+| **Cost** per page (average) | $0.00486 | $0.00914 |
+| Cost, all pages | $0.0486 | $0.0914 |
+
+One run per page and model on 2026-12-18, 10 pages, 30 reader questions. For comparison, the pages' own headings answered 57% (17/30) of the same questions.
 <!-- results:end -->
+
+**What failed.** Flash-Lite failed the Wikipedia page: it found all three answers, but some quotes were not word for word, partly because it left out footnote numbers such as `[13]`. The retry did not fix all of them. On another page the retry did fix a wrong quote.
 
 **How it is scored.** Each page has three questions a reader might have, such as "What is the deadline to cancel?". The passages that answer them were chosen by reading the pages before any model was run. A question counts as answered if a topic jumps to one of those passages, or to at most two blocks above it. A page is a **success** when the final reply passes validation and at least 2 of its 3 questions are answered. Latency and cost include the retry when there was one. Cost uses list prices checked on 2026-12-18, even where a free tier applied.
 
-**Limits of this test.** It is small, and each page was run once. The questions and accepted passages were chosen with the help of Claude Opus 5.5; you can check them in [`bench/tasks.json`](bench/tasks.json). Claude Haiku 5.5 is supported in the extension but was not benchmarked, and has not been run against the live API yet. Latency was measured on the Gemini free tier, at a time when Google reported high demand. Requests that got no reply because of overload or rate limits were run again and are not counted. Treat small differences between the models as noise. Page sources and licenses are in [`bench/pages`](bench/pages).
+**Limits of this test.** It is small, and each page was run once. The questions and accepted passages were chosen with the help of Claude Opus 5.5; you can check them in [`bench/tasks.json`](bench/tasks.json). Claude Haiku 5.5 is supported in the extension but was not benchmarked, and has not been run against the live API yet. Latency was measured on the Gemini free tier while Google reported high demand, so it says more about that evening than about the models: complete replies took 3 to 26 seconds on Flash-Lite and 10 to 350 seconds on 3.8 Flash, almost all of it waiting for the first text. Requests that got no reply because of overload or rate limits were run again and are not counted. Treat small differences between the models as noise. Page sources and licenses are in [`bench/pages`](bench/pages).
 
 ## How it works
 

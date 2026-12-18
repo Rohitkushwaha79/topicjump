@@ -1,0 +1,2195 @@
+{
+ "date": "2026-12-18",
+ "rows": [
+  {
+   "model": "gemini-3.8-flash",
+   "page": "irs-deductions",
+   "success": true,
+   "answered": 3,
+   "questions": 3,
+   "missed": [],
+   "firstSchemaOk": true,
+   "firstOk": true,
+   "finalOk": true,
+   "retried": false,
+   "topics": 5,
+   "grounded": 5,
+   "returned": 5,
+   "ttftMs": 43111.7884,
+   "totalMs": 44691.345799999996,
+   "costUsd": 0.0024375,
+   "inputTokens": 845,
+   "outputTokens": 481,
+   "errors": [],
+   "outline": [
+    {
+     "label": "Overview of standard vs itemized deductions",
+     "section_type": "overview",
+     "block_id": "b1",
+     "anchor_quote": "individuals may take a standard deduction or itemize their deductions.",
+     "short_note": "How deductions lower taxable income through standard or itemized methods.",
+     "importance": 2
+    },
+    {
+     "label": "Determining standard deduction amounts",
+     "section_type": "definition",
+     "block_id": "b2",
+     "anchor_quote": "The standard deduction is a flat amount based on your filing status",
+     "short_note": "Filing status rules and additional deductions for age or blindness.",
+     "importance": 2
+    },
+    {
+     "label": "Ineligibility rules for the standard deduction",
+     "section_type": "warning_caveat",
+     "block_id": "b4",
+     "anchor_quote": "married individual filing as married filing separately whose spouse itemizes deductions.",
+     "short_note": "Specific taxpayer situations that bar claiming the standard deduction.",
+     "importance": 3
+    },
+    {
+     "label": "When to itemize and qualifying expenses",
+     "section_type": "obligation_right",
+     "block_id": "b8",
+     "anchor_quote": "itemize deductions on Schedule A (Form 1040), Itemized Deductions if the total amount",
+     "short_note": "Conditions for itemizing and deductible expenses like taxes, interest, and medical.",
+     "importance": 3
+    },
+    {
+     "label": "Relevant IRS publications and forms",
+     "section_type": "overview",
+     "block_id": "b9",
+     "anchor_quote": "See the Instructions for Schedule A (Form 1040) to determine what limitations apply.",
+     "short_note": "Publications and instructions detailing deduction limits and rules.",
+     "importance": 1
+    }
+   ]
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "page": "irs-deductions",
+   "success": true,
+   "answered": 3,
+   "questions": 3,
+   "missed": [],
+   "firstSchemaOk": true,
+   "firstOk": true,
+   "finalOk": true,
+   "retried": false,
+   "topics": 3,
+   "grounded": 3,
+   "returned": 3,
+   "ttftMs": 2208.6235000000015,
+   "totalMs": 2863.5296000000017,
+   "costUsd": 0.0009685,
+   "inputTokens": 845,
+   "outputTokens": 286,
+   "errors": [],
+   "outline": [
+    {
+     "label": "Standard deduction definition and inflation adjustments",
+     "section_type": "definition",
+     "block_id": "b2",
+     "anchor_quote": "The standard deduction is a flat amount based on your filing status",
+     "short_note": "Learn how the standard deduction works and changes annually.",
+     "importance": 3
+    },
+    {
+     "label": "Ineligibility conditions for the standard deduction",
+     "section_type": "warning_caveat",
+     "block_id": "b3",
+     "anchor_quote": "You cannot take the standard deduction if:",
+     "short_note": "Discover specific situations where you cannot claim standard deductions.",
+     "importance": 3
+    },
+    {
+     "label": "Criteria and expenses for itemizing deductions",
+     "section_type": "overview",
+     "block_id": "b8",
+     "anchor_quote": "You should itemize deductions on Schedule A (Form 1040)",
+     "short_note": "Find out when and what expenses qualify to be itemized.",
+     "importance": 3
+    }
+   ]
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "page": "ftc-cooling-off",
+   "success": true,
+   "answered": 3,
+   "questions": 3,
+   "missed": [],
+   "firstSchemaOk": true,
+   "firstOk": true,
+   "finalOk": true,
+   "retried": false,
+   "topics": 8,
+   "grounded": 8,
+   "returned": 8,
+   "ttftMs": 347571.953,
+   "totalMs": 350194.1417,
+   "costUsd": 0.004437,
+   "inputTokens": 1996,
+   "outputTokens": 784,
+   "errors": [],
+   "outline": [
+    {
+     "label": "Scope of the Cooling-Off Rule",
+     "section_type": "overview",
+     "block_id": "b9",
+     "anchor_quote": "gives you three days to cancel certain sales made at your home, workplace, or dormitory",
+     "short_note": "Locations and sales situations covered by the three-day rule.",
+     "importance": 3
+    },
+    {
+     "label": "Exemptions and excluded sales types",
+     "section_type": "limitation",
+     "block_id": "b11",
+     "anchor_quote": "Some types of sales can’t be canceled, even if they occur in places",
+     "short_note": "Dollar thresholds and transactions not protected by the rule.",
+     "importance": 2
+    },
+    {
+     "label": "Seller requirements to provide cancellation notice",
+     "section_type": "obligation_right",
+     "block_id": "b24",
+     "anchor_quote": "the seller has to tell you at the time of the sale about your right to cancel",
+     "short_note": "Mandated cancellation forms, receipt disclosures, and language requirements.",
+     "importance": 3
+    },
+    {
+     "label": "Calculating the three-day cancellation deadline",
+     "section_type": "cost_deadline",
+     "block_id": "b29",
+     "anchor_quote": "right to cancel for a full refund lasts until midnight of the third business day",
+     "short_note": "How business days, Saturdays, and federal holidays affect deadlines.",
+     "importance": 3
+    },
+    {
+     "label": "Steps to mail cancellation notice",
+     "section_type": "method_steps",
+     "block_id": "b35",
+     "anchor_quote": "sign and date one copy of the cancellation form. Mail it to the address",
+     "short_note": "Proper mailing procedure, postmarking deadlines, and using certified mail.",
+     "importance": 3
+    },
+    {
+     "label": "Seller refund and property return deadlines",
+     "section_type": "obligation_right",
+     "block_id": "b39",
+     "anchor_quote": "If you cancel your purchase, the seller has 10 days to",
+     "short_note": "Ten-day refund requirement and twenty-day item retrieval window.",
+     "importance": 2
+    },
+    {
+     "label": "Buyer obligations for received items",
+     "section_type": "warning_caveat",
+     "block_id": "b45",
+     "anchor_quote": "you must make them available to the seller in as good condition as when you got them",
+     "short_note": "Consequences of failing to return or make items available.",
+     "importance": 2
+    },
+    {
+     "label": "Reporting rule violations and disputes",
+     "section_type": "method_steps",
+     "block_id": "b47",
+     "anchor_quote": "If you think a seller has violated the FTC’s Cooling-Off Rule, report it",
+     "short_note": "Filing complaints with the FTC, state agencies, or credit card issuers.",
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "page": "govuk-refunds",
+   "success": true,
+   "answered": 3,
+   "questions": 3,
+   "missed": [],
+   "firstSchemaOk": true,
+   "firstOk": true,
+   "finalOk": true,
+   "retried": false,
+   "topics": 6,
+   "grounded": 6,
+   "returned": 6,
+   "ttftMs": 235458.08659999992,
+   "totalMs": 238638.6949,
+   "costUsd": 0.00326325,
+   "inputTokens": 1386,
+   "outputTokens": 593,
+   "errors": [],
+   "outline": [
+    {
+     "label": "Core statutory refund obligations",
+     "section_type": "obligation_right",
+     "block_id": "b2",
+     "anchor_quote": "You must offer a full refund if an item is faulty, not as described",
+     "short_note": "Basic legal requirements for refunds on faulty or misdescribed goods",
+     "importance": 3
+    },
+    {
+     "label": "Exceptions for in-person purchases",
+     "section_type": "limitation",
+     "block_id": "b8",
+     "anchor_quote": "You do not have to refund a customer if they:",
+     "short_note": "Situations where in-person purchases do not qualify for a refund",
+     "importance": 2
+    },
+    {
+     "label": "Distance selling cancellation deadlines",
+     "section_type": "cost_deadline",
+     "block_id": "b14",
+     "anchor_quote": "told you within 14 days of receiving their item that they want to cancel",
+     "short_note": "Cancellation, return, and reimbursement time limits for online or phone orders",
+     "importance": 3
+    },
+    {
+     "label": "Exemptions from distance selling returns",
+     "section_type": "limitation",
+     "block_id": "b19",
+     "anchor_quote": "There are certain items where you only have to offer a refund if they are faulty",
+     "short_note": "Exclusions including custom goods, perishables, and unsealed hygiene products",
+     "importance": 2
+    },
+    {
+     "label": "Repairs, replacements, and fault burden of proof",
+     "section_type": "obligation_right",
+     "block_id": "b30",
+     "anchor_quote": "You must repair or replace an item if a customer returns it within 6 months",
+     "short_note": "Rules on repair remedies and the six-month burden of proof",
+     "importance": 3
+    },
+    {
+     "label": "Warranty independence and proof of purchase",
+     "section_type": "obligation_right",
+     "block_id": "b34",
+     "anchor_quote": "A customer has the same right to free repairs or a replacement regardless of whether they have a warranty",
+     "short_note": "Statutory rights beyond warranties and acceptable proof of purchase",
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "page": "govuk-refunds",
+   "success": true,
+   "answered": 2,
+   "questions": 3,
+   "missed": [
+    "When is a refund not required?"
+   ],
+   "firstSchemaOk": true,
+   "firstOk": true,
+   "finalOk": true,
+   "retried": false,
+   "topics": 5,
+   "grounded": 5,
+   "returned": 5,
+   "ttftMs": 1684.032899999991,
+   "totalMs": 2912.0304999999935,
+   "costUsd": 0.0016358,
+   "inputTokens": 1386,
+   "outputTokens": 488,
+   "errors": [],
+   "outline": [
+    {
+     "label": "Full refund obligations for faulty items",
+     "section_type": "obligation_right",
+     "block_id": "b2",
+     "anchor_quote": "You must offer a full refund if an item is faulty",
+     "short_note": "Mandatory refunds apply to faulty or misdescribed goods.",
+     "importance": 3
+    },
+    {
+     "label": "Sale items carry identical return rights",
+     "section_type": "overview",
+     "block_id": "b4",
+     "anchor_quote": "Customers have exactly the same rights to refunds when they buy items in a sale",
+     "short_note": "Sale purchases have the same refund rights as full price.",
+     "importance": 2
+    },
+    {
+     "label": "Distance selling cancellation and refund deadlines",
+     "section_type": "cost_deadline",
+     "block_id": "b14",
+     "anchor_quote": "You must offer a refund to customers if they’ve told you within 14 days",
+     "short_note": "Rules and deadlines for online and mail order cancellations.",
+     "importance": 3
+    },
+    {
+     "label": "Exemptions from mandatory online refunds",
+     "section_type": "warning_caveat",
+     "block_id": "b19",
+     "anchor_quote": "There are certain items where you only have to offer a refund if they are faulty",
+     "short_note": "Certain goods like perishables or custom items are exempt.",
+     "importance": 2
+    },
+    {
+     "label": "Six month rule for repairs and replacements",
+     "section_type": "obligation_right",
+     "block_id": "b30",
+     "anchor_quote": "You must repair or replace an item if a customer returns it within 6 months",
+     "short_note": "Proof of fault is assumed within the first six months.",
+     "importance": 3
+    }
+   ]
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "page": "github-terms",
+   "success": true,
+   "answered": 3,
+   "questions": 3,
+   "missed": [],
+   "firstSchemaOk": true,
+   "firstOk": true,
+   "finalOk": true,
+   "retried": false,
+   "topics": 16,
+   "grounded": 16,
+   "returned": 16,
+   "ttftMs": 21421.876999999862,
+   "totalMs": 27085.371599999955,
+   "costUsd": 0.014862,
+   "inputTokens": 11486,
+   "outputTokens": 1666,
+   "errors": [],
+   "outline": [
+    {
+     "label": "Account creation rules and age restrictions",
+     "section_type": "obligation_right",
+     "block_id": "b72",
+     "anchor_quote": "You must be a human to create an Account. Accounts registered by \"bots\" or other automated methods are not permitted.",
+     "short_note": "Human registration required, bot limits, and age minimum of 13.",
+     "importance": 3
+    },
+    {
+     "label": "Account security and credential responsibilities",
+     "section_type": "obligation_right",
+     "block_id": "b81",
+     "anchor_quote": "You are responsible for maintaining the security of your Account and password.",
+     "short_note": "User responsibility for credentials and reporting unauthorized account access.",
+     "importance": 2
+    },
+    {
+     "label": "User content license granted to GitHub",
+     "section_type": "obligation_right",
+     "block_id": "b101",
+     "anchor_quote": "You grant GitHub and our Affiliates the right to store, host, archive, parse, display, and make copies of Your Content",
+     "short_note": "Service rights for hosting, displaying, and AI training across affiliate technologies.",
+     "importance": 3
+    },
+    {
+     "label": "Reciprocal access waiver for commercial AI scraping",
+     "section_type": "limitation",
+     "block_id": "b114",
+     "anchor_quote": "waive any and all policies, terms, conditions, or contractual provisions governing products, services, websites or datasets you own",
+     "short_note": "Entities scraping GitHub for commercial AI models waive reciprocal barriers.",
+     "importance": 2
+    },
+    {
+     "label": "Circumstances for accessing private repositories",
+     "section_type": "obligation_right",
+     "block_id": "b123",
+     "anchor_quote": "GitHub personnel will not access private repository content without your consent except in the following circumstances",
+     "short_note": "Exceptions where GitHub can access private repos without explicit consent.",
+     "importance": 3
+    },
+    {
+     "label": "Copyright infringement claims and DMCA policy",
+     "section_type": "method_steps",
+     "block_id": "b135",
+     "anchor_quote": "If you believe that content on our website violates your copyright, please contact us in accordance with our Digital Millennium Copyright Act Policy.",
+     "short_note": "Process for submitting DMCA notices and repeat infringer termination rule.",
+     "importance": 2
+    },
+    {
+     "label": "API usage restrictions and rate limitations",
+     "section_type": "limitation",
+     "block_id": "b147",
+     "anchor_quote": "Abuse or excessively frequent requests to GitHub via the API may result in the temporary or permanent suspension of your Account's access",
+     "short_note": "Consequences for excessive API requests and bans on token sharing.",
+     "importance": 2
+    },
+    {
+     "label": "Opting out of AI training data usage",
+     "section_type": "obligation_right",
+     "block_id": "b162",
+     "anchor_quote": "unless (a) you opt out through your account settings, or (b) your use of the Service is governed by a GitHub Customer Agreement",
+     "short_note": "AI training license on user inputs and settings to opt out.",
+     "importance": 3
+    },
+    {
+     "label": "Beta preview disclaimer and feedback license",
+     "section_type": "warning_caveat",
+     "block_id": "b175",
+     "anchor_quote": "Beta Previews may not be supported and may be changed at any time without notice.",
+     "short_note": "Early access features are provided at own risk under confidentiality.",
+     "importance": 1
+    },
+    {
+     "label": "Payment terms and non-refundable billing",
+     "section_type": "cost_deadline",
+     "block_id": "b192",
+     "anchor_quote": "the Service is billed in advance on a monthly or yearly basis respectively and is non-refundable.",
+     "short_note": "No refunds for partial months, usage-based fees, and invoicing terms.",
+     "importance": 3
+    },
+    {
+     "label": "Account cancellation and data deletion schedule",
+     "section_type": "method_steps",
+     "block_id": "b204",
+     "anchor_quote": "we will delete your full profile and the Content of your repositories within 90 days of cancellation or termination",
+     "short_note": "How to cancel and the 90-day window for repository deletion.",
+     "importance": 3
+    },
+    {
+     "label": "Warranty disclaimer for GitHub services",
+     "section_type": "warning_caveat",
+     "block_id": "b221",
+     "anchor_quote": "GitHub provides the Website and the Service “as is” and “as available,” without warranty of any kind.",
+     "short_note": "Disclaimers of merchantability, fitness, uninterrupted service, and correctness.",
+     "importance": 2
+    },
+    {
+     "label": "Exclusion of liability for damages",
+     "section_type": "limitation",
+     "block_id": "b225",
+     "anchor_quote": "we will not be liable to you or any third party for any loss of profits, use, goodwill, or data",
+     "short_note": "Broad liability shield for downtime, lost profits, and data loss.",
+     "importance": 3
+    },
+    {
+     "label": "User indemnification obligations to GitHub",
+     "section_type": "obligation_right",
+     "block_id": "b238",
+     "anchor_quote": "You agree to indemnify us, defend us, and hold us harmless from and against any and all claims, liabilities, and expenses",
+     "short_note": "Obligation to defend and hold GitHub harmless against third-party claims.",
+     "importance": 2
+    },
+    {
+     "label": "Notice period for terms amendments",
+     "section_type": "cost_deadline",
+     "block_id": "b241",
+     "anchor_quote": "We will notify our Users of material changes to this Agreement, such as price increases, at least 30 days prior to the change",
+     "short_note": "30 days' advance notice required before material changes take effect.",
+     "importance": 2
+    },
+    {
+     "label": "Governing law and court jurisdiction",
+     "section_type": "definition",
+     "block_id": "b245",
+     "anchor_quote": "governed by the federal laws of the United States of America and the laws of the State of California",
+     "short_note": "Exclusive jurisdiction in San Francisco courts under California state law.",
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "page": "github-terms",
+   "success": true,
+   "answered": 3,
+   "questions": 3,
+   "missed": [],
+   "firstSchemaOk": true,
+   "firstOk": true,
+   "finalOk": true,
+   "retried": false,
+   "topics": 13,
+   "grounded": 13,
+   "returned": 13,
+   "ttftMs": 1870.498499999987,
+   "totalMs": 4486.367300000042,
+   "costUsd": 0.00423527,
+   "inputTokens": 11486,
+   "outputTokens": 1157,
+   "errors": [],
+   "outline": [
+    {
+     "label": "Account age and human requirements",
+     "section_type": "obligation_right",
+     "block_id": "b75",
+     "anchor_quote": "You must be age 13 or older",
+     "short_note": "Users must be at least 13 years old.",
+     "importance": 3
+    },
+    {
+     "label": "Account security responsibility",
+     "section_type": "obligation_right",
+     "block_id": "b81",
+     "anchor_quote": "You are responsible for maintaining the security of Your Account",
+     "short_note": "Users must keep their account passwords and security secure.",
+     "importance": 3
+    },
+    {
+     "label": "User ownership of content",
+     "section_type": "obligation_right",
+     "block_id": "b98",
+     "anchor_quote": "You own Your Content. If you post Content",
+     "short_note": "Users retain ownership of the content they create.",
+     "importance": 3
+    },
+    {
+     "label": "License granted to GitHub for content",
+     "section_type": "obligation_right",
+     "block_id": "b101",
+     "anchor_quote": "You grant GitHub and our Affiliates the right to store",
+     "short_note": "Users grant GitHub rights to host and process content.",
+     "importance": 3
+    },
+    {
+     "label": "Confidentiality of private repositories",
+     "section_type": "obligation_right",
+     "block_id": "b121",
+     "anchor_quote": "GitHub considers the contents of private repositories to be confidential",
+     "short_note": "Private repository contents are kept strictly confidential by GitHub.",
+     "importance": 3
+    },
+    {
+     "label": "Exceptions for accessing private repositories",
+     "section_type": "limitation",
+     "block_id": "b123",
+     "anchor_quote": "GitHub personnel will not access private repository content without your consent",
+     "short_note": "GitHub staff may access private repos under specific conditions.",
+     "importance": 2
+    },
+    {
+     "label": "API abuse and rate limits",
+     "section_type": "warning_caveat",
+     "block_id": "b147",
+     "anchor_quote": "Abuse or excessively frequent requests to GitHub via the API",
+     "short_note": "Excessive API requests can lead to temporary account suspension.",
+     "importance": 2
+    },
+    {
+     "label": "AI feature training data opt-out",
+     "section_type": "obligation_right",
+     "block_id": "b162",
+     "anchor_quote": "unless (a) you opt out through your account settings",
+     "short_note": "Users can opt out of using inputs for AI training.",
+     "importance": 3
+    },
+    {
+     "label": "Non-refundable payment policy",
+     "section_type": "cost_deadline",
+     "block_id": "b192",
+     "anchor_quote": "Service is billed in advance on a monthly or yearly basis",
+     "short_note": "Billing is done in advance and payments are non-refundable.",
+     "importance": 3
+    },
+    {
+     "label": "Account deletion timeline",
+     "section_type": "cost_deadline",
+     "block_id": "b204",
+     "anchor_quote": "we will delete your full profile and the Content",
+     "short_note": "Profiles and content are deleted within 90 days of cancellation.",
+     "importance": 2
+    },
+    {
+     "label": "Exclusion of telephone support",
+     "section_type": "answer",
+     "block_id": "b218",
+     "anchor_quote": "We do not offer telephone support.",
+     "short_note": "GitHub does not provide customer support over the phone.",
+     "importance": 1
+    },
+    {
+     "label": "Disclaimer of warranties",
+     "section_type": "warning_caveat",
+     "block_id": "b221",
+     "anchor_quote": "GitHub provides the Website and the Service “as is",
+     "short_note": "The service is provided without warranties of any kind.",
+     "importance": 3
+    },
+    {
+     "label": "Notice period for terms changes",
+     "section_type": "cost_deadline",
+     "block_id": "b241",
+     "anchor_quote": "least 30 days prior to the change taking effect",
+     "short_note": "Users receive 30 days notice before material terms changes.",
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "page": "mdn-cors",
+   "success": true,
+   "answered": 3,
+   "questions": 3,
+   "missed": [],
+   "firstSchemaOk": true,
+   "firstOk": true,
+   "finalOk": true,
+   "retried": false,
+   "topics": 16,
+   "grounded": 16,
+   "returned": 16,
+   "ttftMs": 242275.39789999998,
+   "totalMs": 242354.52139999997,
+   "costUsd": 0.01207575,
+   "inputTokens": 8301,
+   "outputTokens": 1560,
+   "errors": [],
+   "outline": [
+    {
+     "label": "CORS mechanism and purpose",
+     "section_type": "overview",
+     "block_id": "b7",
+     "anchor_quote": "allows a server to indicate any origins (domain, scheme, or port) other than its own",
+     "short_note": "HTTP header-based mechanism permitting browser resource loading across origins.",
+     "importance": 3
+    },
+    {
+     "label": "Web features that trigger CORS",
+     "section_type": "overview",
+     "block_id": "b12",
+     "anchor_quote": "cross-origin sharing standard can enable cross-origin HTTP requests for cases such as",
+     "short_note": "List of HTML elements, CSS fonts, and JS APIs using CORS.",
+     "importance": 2
+    },
+    {
+     "label": "CORS failure error visibility in JavaScript",
+     "section_type": "warning_caveat",
+     "block_id": "b27",
+     "anchor_quote": "for security reasons, specifics about the error are not available to JavaScript",
+     "short_note": "Browser console must be checked because script only knows error occurred.",
+     "importance": 2
+    },
+    {
+     "label": "Conditions defining a simple request",
+     "section_type": "definition",
+     "block_id": "b34",
+     "anchor_quote": "A simple request is one that meets all the following conditions",
+     "short_note": "Allowed HTTP methods, safelisted headers, and media type requirements.",
+     "importance": 3
+    },
+    {
+     "label": "WebKit and Safari simple request quirks",
+     "section_type": "limitation",
+     "block_id": "b51",
+     "anchor_quote": "WebKit Nightly and Safari Technology Preview place additional restrictions on the values allowed",
+     "short_note": "Nonstandard values in accept headers trigger preflights in Safari.",
+     "importance": 1
+    },
+    {
+     "label": "Simple request exchange example",
+     "section_type": "example_case",
+     "block_id": "b67",
+     "anchor_quote": "returns an Access-Control-Allow-Origin header with Access-Control-Allow-Origin: *, which means",
+     "short_note": "Matching Origin header with server Access-Control-Allow-Origin wildcard response.",
+     "importance": 2
+    },
+    {
+     "label": "Preflighted requests using OPTIONS",
+     "section_type": "method_steps",
+     "block_id": "b75",
+     "anchor_quote": "browser first sends an HTTP request using the OPTIONS method to the resource",
+     "short_note": "How browsers check safety before sending non-simple cross-origin requests.",
+     "importance": 3
+    },
+    {
+     "label": "Browser redirect limitations on preflights",
+     "section_type": "warning_caveat",
+     "block_id": "b98",
+     "anchor_quote": "Not all browsers currently support following redirects after a preflighted request",
+     "short_note": "Redirect issues on preflighted calls and recommended workarounds.",
+     "importance": 2
+    },
+    {
+     "label": "Sending credentials in cross-origin requests",
+     "section_type": "method_steps",
+     "block_id": "b110",
+     "anchor_quote": "By default, in cross-origin fetch() or XMLHttpRequest calls, browsers will not send credentials",
+     "short_note": "Enabling cookies using credentials option in Fetch or withCredentials.",
+     "importance": 3
+    },
+    {
+     "label": "Prohibition of wildcards with credentials",
+     "section_type": "obligation_right",
+     "block_id": "b127",
+     "anchor_quote": "server must not specify the * wildcard for the Access-Control-Allow-Origin response-header value",
+     "short_note": "Server must return explicit origins rather than wildcards with credentials.",
+     "importance": 3
+    },
+    {
+     "label": "Impact of third-party cookie policies",
+     "section_type": "warning_caveat",
+     "block_id": "b137",
+     "anchor_quote": "policies may prevent third-party cookies being sent in requests, effectively stopping a site",
+     "short_note": "Browser cookie settings can block credentialed requests despite CORS.",
+     "importance": 2
+    },
+    {
+     "label": "Access-Control-Allow-Origin syntax and caching",
+     "section_type": "code_formula",
+     "block_id": "b149",
+     "anchor_quote": "server should also include Origin in the Vary response header to indicate to clients",
+     "short_note": "Using Vary Origin when returning dynamic origins instead of wildcards.",
+     "importance": 2
+    },
+    {
+     "label": "Access-Control-Expose-Headers header syntax",
+     "section_type": "code_formula",
+     "block_id": "b151",
+     "anchor_quote": "adds the specified headers to the allowlist that JavaScript (such as Response.headers) in browsers",
+     "short_note": "Exposing custom response headers to client-side JavaScript code.",
+     "importance": 2
+    },
+    {
+     "label": "Preflight caching via Access-Control-Max-Age",
+     "section_type": "definition",
+     "block_id": "b158",
+     "anchor_quote": "indicates how long the results of a preflight request can be cached",
+     "short_note": "Configuring preflight response cache lifetime in seconds.",
+     "importance": 2
+    },
+    {
+     "label": "Origin request header behavior",
+     "section_type": "definition",
+     "block_id": "b182",
+     "anchor_quote": "The origin is a URL indicating the server from which the request is initiated",
+     "short_note": "Automatic header sending origin server scheme, domain, and port.",
+     "importance": 2
+    },
+    {
+     "label": "Preflight request headers sent by browser",
+     "section_type": "code_formula",
+     "block_id": "b191",
+     "anchor_quote": "header is used when issuing a preflight request to let the server know what HTTP headers",
+     "short_note": "Access-Control-Request-Headers and Access-Control-Request-Method usage.",
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "page": "mdn-cors",
+   "success": true,
+   "answered": 3,
+   "questions": 3,
+   "missed": [],
+   "firstSchemaOk": true,
+   "firstOk": true,
+   "finalOk": true,
+   "retried": false,
+   "topics": 15,
+   "grounded": 15,
+   "returned": 15,
+   "ttftMs": 2466.939000000013,
+   "totalMs": 5962.451000000117,
+   "costUsd": 0.00443739,
+   "inputTokens": 8301,
+   "outputTokens": 1398,
+   "errors": [],
+   "outline": [
+    {
+     "label": "CORS overview and browser compatibility",
+     "section_type": "overview",
+     "block_id": "b4",
+     "anchor_quote": "This feature is well established and works across many devices",
+     "short_note": "Feature availability and browser support history since 2015.",
+     "importance": 2
+    },
+    {
+     "label": "Requests that require CORS",
+     "section_type": "overview",
+     "block_id": "b12",
+     "anchor_quote": "The cross-origin sharing standard can enable cross-origin HTTP requests for cases",
+     "short_note": "Types of HTML, CSS, and JS requests using CORS.",
+     "importance": 2
+    },
+    {
+     "label": "Error handling security restrictions",
+     "section_type": "warning_caveat",
+     "block_id": "b27",
+     "anchor_quote": "CORS failures result in errors but for security reasons",
+     "short_note": "Browser console must be checked for CORS error details.",
+     "importance": 3
+    },
+    {
+     "label": "Conditions for simple requests",
+     "section_type": "method_steps",
+     "block_id": "b34",
+     "anchor_quote": "A simple request is one that meets all the following conditions",
+     "short_note": "Criteria required for requests to bypass CORS preflight.",
+     "importance": 3
+    },
+    {
+     "label": "Simple request exchange example",
+     "section_type": "example_case",
+     "block_id": "b60",
+     "anchor_quote": "Let's look at what the browser will send to the server",
+     "short_note": "Client and server interaction example for a simple request.",
+     "importance": 2
+    },
+    {
+     "label": "Preflighted requests overview",
+     "section_type": "overview",
+     "block_id": "b75",
+     "anchor_quote": "Unlike simple requests, for \"preflighted\" requests the browser first sends",
+     "short_note": "Explanation of OPTIONS preflight requests for complex actions.",
+     "importance": 3
+    },
+    {
+     "label": "Preflighted requests and redirects",
+     "section_type": "warning_caveat",
+     "block_id": "b98",
+     "anchor_quote": "Not all browsers currently support following redirects after a preflighted request",
+     "short_note": "Browser limitations regarding redirects after preflight.",
+     "importance": 2
+    },
+    {
+     "label": "Credentialed requests configuration",
+     "section_type": "method_steps",
+     "block_id": "b110",
+     "anchor_quote": "The most interesting capability exposed by both fetch() or XMLHttpRequest and CORS",
+     "short_note": "How to include cookies and HTTP authentication in requests.",
+     "importance": 3
+    },
+    {
+     "label": "Credentialed requests and wildcards",
+     "section_type": "warning_caveat",
+     "block_id": "b127",
+     "anchor_quote": "The server must not specify the * wildcard for the Access-Control-Allow-Origin",
+     "short_note": "Wildcards are prohibited when using credentials in CORS requests.",
+     "importance": 3
+    },
+    {
+     "label": "Third-party cookie policies impact",
+     "section_type": "warning_caveat",
+     "block_id": "b136",
+     "anchor_quote": "Cookies set in CORS requests and responses are subject to normal third-party",
+     "short_note": "Third-party cookie restrictions can block credentialed requests.",
+     "importance": 2
+    },
+    {
+     "label": "Access-Control-Allow-Origin header",
+     "section_type": "code_formula",
+     "block_id": "b145",
+     "anchor_quote": "Access-Control-Allow-Origin specifies either a single origin which tells browsers to allow",
+     "short_note": "Syntax and usage of the allow-origin response header.",
+     "importance": 3
+    },
+    {
+     "label": "Access-Control-Expose-Headers header",
+     "section_type": "code_formula",
+     "block_id": "b151",
+     "anchor_quote": "The Access-Control-Expose-Headers header adds the specified headers to the allowlist",
+     "short_note": "Exposing custom headers to browser JavaScript applications.",
+     "importance": 2
+    },
+    {
+     "label": "Access-Control-Max-Age header",
+     "section_type": "code_formula",
+     "block_id": "b158",
+     "anchor_quote": "The Access-Control-Max-Age header indicates how long the results of a preflight request",
+     "short_note": "Caching preflight response duration in seconds.",
+     "importance": 2
+    },
+    {
+     "label": "Access-Control-Allow-Credentials header",
+     "section_type": "code_formula",
+     "block_id": "b163",
+     "anchor_quote": "The Access-Control-Allow-Credentials header indicates whether or not the response to the",
+     "short_note": "Allowing credentialed responses to be exposed to content.",
+     "importance": 3
+    },
+    {
+     "label": "Origin request header",
+     "section_type": "code_formula",
+     "block_id": "b179",
+     "anchor_quote": "The Origin header indicates the origin of the cross-origin access request or preflight",
+     "short_note": "Client header specifying the initiating request origin URL.",
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "page": "python-errors",
+   "success": true,
+   "answered": 3,
+   "questions": 3,
+   "missed": [],
+   "firstSchemaOk": true,
+   "firstOk": true,
+   "finalOk": true,
+   "retried": false,
+   "topics": 16,
+   "grounded": 16,
+   "returned": 16,
+   "ttftMs": 22929.571800000034,
+   "totalMs": 28204.83940000017,
+   "costUsd": 0.0098745,
+   "inputTokens": 5651,
+   "outputTokens": 1503,
+   "errors": [],
+   "outline": [
+    {
+     "label": "Identifying syntax errors and parser cues",
+     "section_type": "definition",
+     "block_id": "b6",
+     "anchor_quote": "The parser repeats the offending line and displays little arrows",
+     "short_note": "How Python points out syntax errors and where parsing failed",
+     "importance": 2
+    },
+    {
+     "label": "Understanding runtime exceptions and tracebacks",
+     "section_type": "overview",
+     "block_id": "b9",
+     "anchor_quote": "Errors detected during execution are called exceptions and are not unconditionally fatal",
+     "short_note": "Differentiating execution-time exceptions from fatal errors and syntax errors",
+     "importance": 2
+    },
+    {
+     "label": "Handling exceptions with try-except blocks",
+     "section_type": "method_steps",
+     "block_id": "b19",
+     "anchor_quote": "First, the try clause (the statement(s) between the try and except keywords) is executed.",
+     "short_note": "Execution flow of the try and except clauses in Python",
+     "importance": 3
+    },
+    {
+     "label": "Subclass matching order in except clauses",
+     "section_type": "warning_caveat",
+     "block_id": "b25",
+     "anchor_quote": "A class in an except clause matches exceptions which are instances of the class itself",
+     "short_note": "Why derived classes must be listed before base classes in handlers",
+     "importance": 2
+    },
+    {
+     "label": "Accessing arguments via exception variables",
+     "section_type": "code_formula",
+     "block_id": "b29",
+     "anchor_quote": "The variable is bound to the exception instance which typically has an args attribute",
+     "short_note": "Using 'as' to inspect exception instances and their arguments",
+     "importance": 2
+    },
+    {
+     "label": "BaseException vs Exception class hierarchy",
+     "section_type": "definition",
+     "block_id": "b32",
+     "anchor_quote": "BaseException is the common base class of all exceptions.",
+     "short_note": "Difference between system-exiting exceptions and standard handleable exceptions",
+     "importance": 2
+    },
+    {
+     "label": "Using the optional else clause",
+     "section_type": "method_steps",
+     "block_id": "b36",
+     "anchor_quote": "The try … except statement has an optional else clause, which, when present,",
+     "short_note": "Executing code only when no exceptions are raised by try",
+     "importance": 2
+    },
+    {
+     "label": "Forcing exceptions with raise",
+     "section_type": "method_steps",
+     "block_id": "b44",
+     "anchor_quote": "This must be either an exception instance or an exception class",
+     "short_note": "Requirements and syntax for raising or re-raising an exception",
+     "importance": 3
+    },
+    {
+     "label": "Exception chaining and the from clause",
+     "section_type": "code_formula",
+     "block_id": "b51",
+     "anchor_quote": "To indicate that an exception is a direct consequence of another, the raise statement",
+     "short_note": "Chaining direct causes or disabling chaining using 'from None'",
+     "importance": 2
+    },
+    {
+     "label": "Defining custom user-defined exception classes",
+     "section_type": "method_steps",
+     "block_id": "b59",
+     "anchor_quote": "Exceptions should typically be derived from the Exception class, either directly or indirectly.",
+     "short_note": "Best practices for creating application-specific exception types",
+     "importance": 2
+    },
+    {
+     "label": "Clean-up actions using finally",
+     "section_type": "method_steps",
+     "block_id": "b66",
+     "anchor_quote": "the finally clause will execute as the last task before the try statement completes.",
+     "short_note": "Guaranteed execution of finally clauses regardless of exceptions",
+     "importance": 3
+    },
+    {
+     "label": "Control flow statements in finally blocks",
+     "section_type": "warning_caveat",
+     "block_id": "b69",
+     "anchor_quote": "If the finally clause executes a break, continue or return statement, exceptions are not re-raised.",
+     "short_note": "Suppressed exceptions and SyntaxWarning from returns inside finally",
+     "importance": 2
+    },
+    {
+     "label": "Predefined clean-up using with statements",
+     "section_type": "example_case",
+     "block_id": "b81",
+     "anchor_quote": "The with statement allows objects like files to be used in a way that ensures",
+     "short_note": "Automatic resource management and prompt closing of files",
+     "importance": 3
+    },
+    {
+     "label": "Handling multiple exceptions with ExceptionGroup",
+     "section_type": "definition",
+     "block_id": "b86",
+     "anchor_quote": "The builtin ExceptionGroup wraps a list of exception instances so that they can be raised together.",
+     "short_note": "Raising bundled concurrent or multiple errors in a single group",
+     "importance": 2
+    },
+    {
+     "label": "Filtering exception groups with except*",
+     "section_type": "code_formula",
+     "block_id": "b88",
+     "anchor_quote": "By using except* instead of except, we can selectively handle only the exceptions",
+     "short_note": "Splitting and handling matching sub-exceptions while propagating remaining ones",
+     "importance": 3
+    },
+    {
+     "label": "Adding descriptive notes to exceptions",
+     "section_type": "method_steps",
+     "block_id": "b93",
+     "anchor_quote": "exceptions have a method add_note(note) that accepts a string and adds it",
+     "short_note": "Enriching caught exceptions with context before re-raising them",
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "page": "python-errors",
+   "success": true,
+   "answered": 3,
+   "questions": 3,
+   "missed": [],
+   "firstSchemaOk": true,
+   "firstOk": true,
+   "finalOk": true,
+   "retried": false,
+   "topics": 10,
+   "grounded": 10,
+   "returned": 10,
+   "ttftMs": 3051.586799999932,
+   "totalMs": 5179.482400000095,
+   "costUsd": 0.0039403,
+   "inputTokens": 5651,
+   "outputTokens": 898,
+   "errors": [],
+   "outline": [
+    {
+     "label": "Understanding Syntax Errors",
+     "section_type": "overview",
+     "block_id": "b4",
+     "anchor_quote": "Syntax errors, also known as parsing errors, are perhaps the most common",
+     "short_note": "Learn about parsing errors common when learning Python.",
+     "importance": 2
+    },
+    {
+     "label": "Common Built-in Exceptions",
+     "section_type": "overview",
+     "block_id": "b9",
+     "anchor_quote": "Errors detected during execution are called exceptions and are not unconditionally fatal",
+     "short_note": "Discover run-time errors that occur during execution.",
+     "importance": 2
+    },
+    {
+     "label": "Handling Specific Exceptions",
+     "section_type": "method_steps",
+     "block_id": "b16",
+     "anchor_quote": "It is possible to write programs that handle selected exceptions.",
+     "short_note": "Write code blocks that gracefully catch selected exceptions.",
+     "importance": 3
+    },
+    {
+     "label": "Forcing Exceptions with Raise",
+     "section_type": "method_steps",
+     "block_id": "b42",
+     "anchor_quote": "The raise statement allows the programmer to force a specified exception",
+     "short_note": "Force a specified exception to occur using raise.",
+     "importance": 2
+    },
+    {
+     "label": "Exception Chaining with From",
+     "section_type": "method_steps",
+     "block_id": "b51",
+     "anchor_quote": "To indicate that an exception is a direct consequence of another",
+     "short_note": "Link one exception directly as a consequence of another.",
+     "importance": 2
+    },
+    {
+     "label": "Creating User-defined Exceptions",
+     "section_type": "method_steps",
+     "block_id": "b59",
+     "anchor_quote": "Programs may name their own exceptions by creating a new exception class",
+     "short_note": "Define custom exception classes for your own application errors.",
+     "importance": 2
+    },
+    {
+     "label": "Defining Clean-up Actions with Finally",
+     "section_type": "method_steps",
+     "block_id": "b64",
+     "anchor_quote": "The try statement has another optional clause which is intended to define clean-up actions",
+     "short_note": "Ensure clean-up actions run under all circumstances.",
+     "importance": 3
+    },
+    {
+     "label": "Predefined Clean-up Using With Statement",
+     "section_type": "method_steps",
+     "block_id": "b81",
+     "anchor_quote": "The with statement allows objects like files to be used in a way",
+     "short_note": "Clean up resources promptly and correctly using with.",
+     "importance": 3
+    },
+    {
+     "label": "Handling Multiple Unrelated Exceptions",
+     "section_type": "method_steps",
+     "block_id": "b85",
+     "anchor_quote": "There are situations where it is necessary to report several exceptions",
+     "short_note": "Collect and raise multiple exceptions together using ExceptionGroup.",
+     "importance": 2
+    },
+    {
+     "label": "Enriching Exceptions with Notes",
+     "section_type": "method_steps",
+     "block_id": "b93",
+     "anchor_quote": "exceptions have a method add_note(note) that accepts a string",
+     "short_note": "Add contextual notes to exception instances after catching them.",
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "page": "arxiv-mixtral",
+   "success": true,
+   "answered": 3,
+   "questions": 3,
+   "missed": [],
+   "firstSchemaOk": true,
+   "firstOk": true,
+   "finalOk": true,
+   "retried": false,
+   "topics": 14,
+   "grounded": 14,
+   "returned": 14,
+   "ttftMs": 36652.08360000001,
+   "totalMs": 42062.0475000001,
+   "costUsd": 0.01499775,
+   "inputTokens": 12947,
+   "outputTokens": 1410,
+   "errors": [],
+   "outline": [
+    {
+     "label": "Mixtral 8x7B SMoE architecture overview",
+     "section_type": "overview",
+     "block_id": "b4",
+     "anchor_quote": "each layer is composed of 8 feedforward blocks (i.e. experts)",
+     "short_note": "Summary of Mixtral sparse mixture-of-experts model and parameters.",
+     "importance": 3
+    },
+    {
+     "label": "Open-source release and serving integrations",
+     "section_type": "obligation_right",
+     "block_id": "b11",
+     "anchor_quote": "We release both Mixtral 8x7B and Mixtral 8x7B -- Instruct under the Apache 2.0 license",
+     "short_note": "Apache 2.0 licensing and deployment integrations with vLLM and Skypilot.",
+     "importance": 2
+    },
+    {
+     "label": "Detailed model hyperparameters",
+     "section_type": "data_numbers",
+     "block_id": "b33",
+     "anchor_quote": "Mixtral supports a fully dense context length of 32k tokens",
+     "short_note": "Model dimension, layer counts, heads, and context length specifications.",
+     "importance": 2
+    },
+    {
+     "label": "Sparse MoE mathematical formulation",
+     "section_type": "code_formula",
+     "block_id": "b38",
+     "anchor_quote": "taking the softmax over the Top-K logits of a linear layer",
+     "short_note": "Gating network formula and active vs sparse parameter distinctions.",
+     "importance": 3
+    },
+    {
+     "label": "Expert parallelism and GPU execution",
+     "section_type": "method_steps",
+     "block_id": "b41",
+     "anchor_quote": "tokens meant to be processed by a specific expert are routed to the corresponding GPU",
+     "short_note": "Megablocks kernels, model parallelism, and GPU load-balancing challenges.",
+     "importance": 2
+    },
+    {
+     "label": "Benchmark performance against LLaMA models",
+     "section_type": "key_finding",
+     "block_id": "b147",
+     "anchor_quote": "Mixtral outperforms or matches Llama 2 70B performance on almost all popular benchmarks",
+     "short_note": "Comparative scores across reasoning, knowledge, math, and coding benchmarks.",
+     "importance": 3
+    },
+    {
+     "label": "Hardware efficiency and batching considerations",
+     "section_type": "warning_caveat",
+     "block_id": "b157",
+     "anchor_quote": "SMoEs layer introduces additional overhead due to the routing mechanism",
+     "short_note": "Memory footprint, routing overhead, and recommendations for batched workloads.",
+     "importance": 2
+    },
+    {
+     "label": "Comparison with Llama 2 70B and GPT-3.5",
+     "section_type": "key_finding",
+     "block_id": "b158",
+     "anchor_quote": "On MMLU, Mixtral obtains a better performance, despite its significantly smaller capacity",
+     "short_note": "Metrics comparing Mixtral against LLaMA 2 70B and GPT-3.5.",
+     "importance": 3
+    },
+    {
+     "label": "Multilingual benchmark evaluation",
+     "section_type": "key_finding",
+     "block_id": "b200",
+     "anchor_quote": "Mixtral significantly outperforms Llama 2 70B in French, German, Spanish, and Italian",
+     "short_note": "Upsampled multilingual training results across four European languages.",
+     "importance": 2
+    },
+    {
+     "label": "Passkey retrieval and context scaling",
+     "section_type": "key_finding",
+     "block_id": "b263",
+     "anchor_quote": "Mixtral achieves a 100% retrieval accuracy regardless of the context length",
+     "short_note": "Synthetic passkey retrieval accuracy and context perplexity trends.",
+     "importance": 2
+    },
+    {
+     "label": "Social bias and sentiment evaluations",
+     "section_type": "data_numbers",
+     "block_id": "b289",
+     "anchor_quote": "Mixtral presents less bias on the BBQ benchmark (56.0% vs 51.5%)",
+     "short_note": "Evaluation on BBQ QA biases and BOLD sentiment generation.",
+     "importance": 1
+    },
+    {
+     "label": "Instruction fine-tuning and LMSys leaderboard",
+     "section_type": "key_finding",
+     "block_id": "b291",
+     "anchor_quote": "supervised fine-tuning (SFT) on an instruction dataset followed by Direct Preference Optimization",
+     "short_note": "Training process and top ranking on human evaluation leaderboards.",
+     "importance": 3
+    },
+    {
+     "label": "Syntactic vs domain expert routing",
+     "section_type": "key_finding",
+     "block_id": "b295",
+     "anchor_quote": "we do not observe obvious patterns in the assignment of experts based on the topic",
+     "short_note": "Analysis showing routing aligns with syntax rather than topic domains.",
+     "importance": 2
+    },
+    {
+     "label": "Positional locality in expert assignment",
+     "section_type": "key_finding",
+     "block_id": "b300",
+     "anchor_quote": "consecutive assignments is significantly higher than random for higher layers",
+     "short_note": "Token repetition rates and their implications for caching and parallelism.",
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "page": "arxiv-mixtral",
+   "success": true,
+   "answered": 2,
+   "questions": 3,
+   "missed": [
+    "What does the efficiency analysis leave out?"
+   ],
+   "firstSchemaOk": true,
+   "firstOk": true,
+   "finalOk": true,
+   "retried": false,
+   "topics": 10,
+   "grounded": 10,
+   "returned": 10,
+   "ttftMs": 3016.1743000000715,
+   "totalMs": 5537.124300000025,
+   "costUsd": 0.0064391000000000006,
+   "inputTokens": 12947,
+   "outputTokens": 1022,
+   "errors": [],
+   "outline": [
+    {
+     "label": "Mixtral 8x7B Model Overview",
+     "section_type": "overview",
+     "block_id": "b4",
+     "anchor_quote": "We introduce Mixtral 8x7B, a Sparse Mixture of Experts (SMoE) language model.",
+     "short_note": "Introduction to Mixtral 8x7B sparse mixture of experts model.",
+     "importance": 3
+    },
+    {
+     "label": "Open Source Licensing and Access",
+     "section_type": "obligation_right",
+     "block_id": "b11",
+     "anchor_quote": "We release both Mixtral 8x7B and Mixtral 8x7B -- Instruct under the Apache 2.0 license",
+     "short_note": "Models are released under Apache 2.0 license for everyone.",
+     "importance": 2
+    },
+    {
+     "label": "Model Architecture Parameters",
+     "section_type": "data_numbers",
+     "block_id": "b33",
+     "anchor_quote": "The model architecture parameters are summarized in Table 1.",
+     "short_note": "Summary of model architecture parameters and configuration details.",
+     "importance": 2
+    },
+    {
+     "label": "Sparse Mixture of Experts Formulation",
+     "section_type": "code_formula",
+     "block_id": "b43",
+     "anchor_quote": "y=∑i=0n−1Softmax​(Top2​(x⋅Wg))i⋅SwiGLUi​(x).",
+     "short_note": "Mathematical formulation of the Mixture of Experts layer output.",
+     "importance": 3
+    },
+    {
+     "label": "Benchmark Performance Comparison",
+     "section_type": "key_finding",
+     "block_id": "b147",
+     "anchor_quote": "Mixtral outperforms or matches Llama 2 70B performance on almost all popular benchmarks",
+     "short_note": "Performance comparison showing Mixtral matches or beats Llama 2.",
+     "importance": 3
+    },
+    {
+     "label": "Multilingual Benchmark Results",
+     "section_type": "key_finding",
+     "block_id": "b200",
+     "anchor_quote": "In particular, Mixtral significantly outperforms Llama 2 70B in French, German, Spanish, and Italian",
+     "short_note": "Mixtral surpasses Llama 2 70B across several European languages.",
+     "importance": 2
+    },
+    {
+     "label": "Long Range Context Retrieval",
+     "section_type": "key_finding",
+     "block_id": "b263",
+     "anchor_quote": "Mixtral achieves a 100% retrieval accuracy regardless of the context length",
+     "short_note": "Evaluation showing perfect passkey retrieval across long context lengths.",
+     "importance": 3
+    },
+    {
+     "label": "Bias and Sentiment Evaluation",
+     "section_type": "key_finding",
+     "block_id": "b289",
+     "anchor_quote": "Compared to Llama 2, Mixtral presents less bias on the BBQ benchmark",
+     "short_note": "Analysis of social biases and sentiment profiles compared to Llama 2.",
+     "importance": 2
+    },
+    {
+     "label": "Instruction Fine-Tuning with DPO",
+     "section_type": "method_steps",
+     "block_id": "b291",
+     "anchor_quote": "We train Mixtral – Instruct using supervised fine-tuning (SFT) on an instruction dataset",
+     "short_note": "Details on instruction fine-tuning and Direct Preference Optimization.",
+     "importance": 3
+    },
+    {
+     "label": "Router Expert Selection Analysis",
+     "section_type": "key_finding",
+     "block_id": "b295",
+     "anchor_quote": "Surprisingly, we do not observe obvious patterns in the assignment of experts based on the topic.",
+     "short_note": "Analysis of token routing and expert specialization across domains.",
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "page": "wikipedia-dunning-kruger",
+   "success": true,
+   "answered": 3,
+   "questions": 3,
+   "missed": [],
+   "firstSchemaOk": true,
+   "firstOk": true,
+   "finalOk": true,
+   "retried": false,
+   "topics": 16,
+   "grounded": 16,
+   "returned": 16,
+   "ttftMs": 276355.44689999986,
+   "totalMs": 284889.85639999993,
+   "costUsd": 0.014772,
+   "inputTokens": 11971,
+   "outputTokens": 1545,
+   "errors": [],
+   "outline": [
+    {
+     "label": "Definition of the Dunning–Kruger effect",
+     "section_type": "definition",
+     "block_id": "b74",
+     "anchor_quote": "people with low ability in a specific area to give overly positive assessments of their ability",
+     "short_note": "Core concept where low performers overestimate their competence in specific domains",
+     "importance": 3
+    },
+    {
+     "label": "Reverse effect among high performers",
+     "section_type": "definition",
+     "block_id": "b83",
+     "anchor_quote": "tendency of highly skilled people to underestimate their abilities relative to the abilities of others",
+     "short_note": "Explains the underestimation observed in skilled individuals due to false consensus",
+     "importance": 2
+    },
+    {
+     "label": "The metacognitive dual-burden hypothesis",
+     "section_type": "definition",
+     "block_id": "b84",
+     "anchor_quote": "they lack the metacognitive ability to become aware of their incompetence",
+     "short_note": "Explains how low competence impairs awareness of one's own deficiencies",
+     "importance": 2
+    },
+    {
+     "label": "Common public misconceptions",
+     "section_type": "warning_caveat",
+     "block_id": "b85",
+     "anchor_quote": "applies not to intelligence in general but to skills in specific tasks",
+     "short_note": "Clarifies popular misunderstandings regarding general intelligence and comparative confidence levels",
+     "importance": 3
+    },
+    {
+     "label": "Relative versus absolute measurement methods",
+     "section_type": "method_steps",
+     "block_id": "b90",
+     "anchor_quote": "tends to be significantly more pronounced when done in relative terms",
+     "short_note": "How testing against peer rankings yields stronger bias than raw scores",
+     "importance": 2
+    },
+    {
+     "label": "Original 1999 Kruger-Dunning experiment results",
+     "section_type": "data_numbers",
+     "block_id": "b92",
+     "anchor_quote": "test scores placed them in the 12th percentile, but they ranked themselves in the 62nd percentile",
+     "short_note": "Quantifies the gap between actual performance and self-rankings in seminal study",
+     "importance": 3
+    },
+    {
+     "label": "Investigation across diverse disciplines",
+     "section_type": "overview",
+     "block_id": "b93",
+     "anchor_quote": "aviation, business, debating, chess, driving, literacy, medicine, politics, spatial memory",
+     "short_note": "Lists the varied fields and real-world settings where tests occurred",
+     "importance": 1
+    },
+    {
+     "label": "Metacognitive explanation and criticisms",
+     "section_type": "opposing_view",
+     "block_id": "b99",
+     "anchor_quote": "unable to properly assess their performance because they have not yet acquired the discriminatory ability",
+     "short_note": "Theoretical model detailing why skill acquisition is essential for accurate self-evaluation",
+     "importance": 2
+    },
+    {
+     "label": "Statistical artifact and regression to mean",
+     "section_type": "opposing_view",
+     "block_id": "b104",
+     "anchor_quote": "sees the Dunning–Kruger effect as mainly a statistical artifact",
+     "short_note": "Alternative perspective attributing findings to regression toward the mean",
+     "importance": 3
+    },
+    {
+     "label": "Better-than-average effect combination",
+     "section_type": "key_finding",
+     "block_id": "b106",
+     "anchor_quote": "people generally tend to rate their abilities, attributes, and personality traits as better than average",
+     "short_note": "Explains how general self-enhancement bias couples with statistical effects",
+     "importance": 2
+    },
+    {
+     "label": "Rational model based on prior beliefs",
+     "section_type": "key_finding",
+     "block_id": "b111",
+     "anchor_quote": "error is caused by overly positive prior beliefs and not by the inability to correctly assess oneself",
+     "short_note": "How positive priors cause participants to infer correct answers under uncertainty",
+     "importance": 2
+    },
+    {
+     "label": "Distribution of performer skill levels",
+     "section_type": "key_finding",
+     "block_id": "b114",
+     "anchor_quote": "many people [are] piled up at the bottom rungs of skill level",
+     "short_note": "Challenges in peer evaluation caused by dense clustering of low performers",
+     "importance": 1
+    },
+    {
+     "label": "Impact of monetary accuracy incentives",
+     "section_type": "key_finding",
+     "block_id": "b117",
+     "anchor_quote": "failed to show any significant increase in accuracy for the incentive group",
+     "short_note": "Experiments showing financial incentives do not eliminate overestimation errors",
+     "importance": 2
+    },
+    {
+     "label": "Real-world hazards in aviation and medicine",
+     "section_type": "warning_caveat",
+     "block_id": "b120",
+     "anchor_quote": "lead pilots to operate a new aircraft for which they lack adequate training",
+     "short_note": "Consequences of overconfidence on risky career and operational safety decisions",
+     "importance": 2
+    },
+    {
+     "label": "Unreliability of self-assessments in research",
+     "section_type": "limitation",
+     "block_id": "b122",
+     "anchor_quote": "unreliable as a method for gathering this type of data",
+     "short_note": "Implications for vocational counseling and information literacy evaluations",
+     "importance": 2
+    },
+    {
+     "label": "Potential advantages of overconfidence",
+     "section_type": "key_finding",
+     "block_id": "b123",
+     "anchor_quote": "beneficial in the execution phase by increasing motivation and energy",
+     "short_note": "Contrasts the risks during planning with motivational benefits during execution",
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "page": "wikipedia-dunning-kruger",
+   "success": false,
+   "answered": 3,
+   "questions": 3,
+   "missed": [],
+   "firstSchemaOk": true,
+   "firstOk": false,
+   "finalOk": false,
+   "retried": true,
+   "topics": 9,
+   "grounded": 8,
+   "returned": 10,
+   "ttftMs": 1929.839399999939,
+   "totalMs": 11398.332700000145,
+   "costUsd": 0.012013900000000001,
+   "inputTokens": 24963,
+   "outputTokens": 1810,
+   "errors": [
+    "topics[3].anchor_quote: \"logical reasoning, English grammar, and appreciation of humor.\" does not appear verbatim in b92 or any other block",
+    "topics[6].anchor_quote: \"result of prior beliefs. If low performers expect to\" does not appear verbatim in b111 or any other block",
+    "topics[6].anchor_quote: \"as the result of prior beliefs. If low performers expect\" does not appear verbatim in b111 or any other block"
+   ],
+   "outline": [
+    {
+     "label": "Definition of the cognitive bias",
+     "section_type": "overview",
+     "block_id": "b74",
+     "anchor_quote": "cognitive bias that describes the systematic tendency of people",
+     "short_note": "Learn what the Dunning-Kruger effect actually describes.",
+     "importance": 3
+    },
+    {
+     "label": "Common misconceptions in popular culture",
+     "section_type": "overview",
+     "block_id": "b85",
+     "anchor_quote": "applies not to intelligence in general but to skills in specific tasks.",
+     "short_note": "Discover why the effect is often misunderstood regarding general intelligence.",
+     "importance": 2
+    },
+    {
+     "label": "Measurement methods in studies",
+     "section_type": "method_steps",
+     "block_id": "b89",
+     "anchor_quote": "compare self-assessment with objective performance. The self-assessment is sometimes",
+     "short_note": "Understand how researchers measure subjective versus objective abilities.",
+     "importance": 3
+    },
+    {
+     "label": "Original study tasks and findings",
+     "section_type": "key_finding",
+     "block_id": "b92",
+     "anchor_quote": "inductive, deductive, and abductive logical reasoning; English grammar;",
+     "short_note": "Review the specific tasks used in the original psychological study.",
+     "importance": 2
+    },
+    {
+     "label": "Metacognitive explanation of incompetence",
+     "section_type": "overview",
+     "block_id": "b99",
+     "anchor_quote": "lack the metacognitive ability to recognize their incompetence.",
+     "short_note": "Read about the dual-burden account and metacognitive deficiencies.",
+     "importance": 3
+    },
+    {
+     "label": "Statistical explanation and regression",
+     "section_type": "overview",
+     "block_id": "b104",
+     "anchor_quote": "statistical effect known as regression toward the mean explains",
+     "short_note": "Explore the counter-argument that the effect is a statistical artifact.",
+     "importance": 3
+    },
+    {
+     "label": "Skill distribution at the bottom",
+     "section_type": "overview",
+     "block_id": "b114",
+     "anchor_quote": "many low performers' skill levels are very similar, i.e.",
+     "short_note": "See how the clustering of low skill levels impacts peer assessments.",
+     "importance": 2
+    },
+    {
+     "label": "Lack of incentive in study designs",
+     "section_type": "limitation",
+     "block_id": "b117",
+     "anchor_quote": "participants in the corresponding studies lack incentive to give",
+     "short_note": "Consider whether intellectual laziness explains inflated self-assessments.",
+     "importance": 2
+    },
+    {
+     "label": "Practical consequences in careers and aviation",
+     "section_type": "warning_caveat",
+     "block_id": "b120",
+     "anchor_quote": "leading poor performers into careers for which they are unfit.",
+     "short_note": "Understand the real-world risks of overconfidence in professional settings.",
+     "importance": 3
+    }
+   ]
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "page": "nasa-climate-evidence",
+   "success": true,
+   "answered": 3,
+   "questions": 3,
+   "missed": [],
+   "firstSchemaOk": true,
+   "firstOk": true,
+   "finalOk": true,
+   "retried": false,
+   "topics": 10,
+   "grounded": 10,
+   "returned": 10,
+   "ttftMs": 5902.496400000062,
+   "totalMs": 9951.92519999994,
+   "costUsd": 0.006459,
+   "inputTokens": 4682,
+   "outputTokens": 786,
+   "errors": [],
+   "outline": [
+    {
+     "label": "Unequivocal evidence and human causation",
+     "section_type": "overview",
+     "block_id": "b2",
+     "anchor_quote": "unequivocal evidence that Earth is warming at an unprecedented rate",
+     "short_note": "Introduction on rapid planetary warming driven by human activity.",
+     "importance": 3
+    },
+    {
+     "label": "Current warming outpaces recent millennia",
+     "section_type": "key_finding",
+     "block_id": "b13",
+     "anchor_quote": "proceeding at a rate not seen over many recent millennia",
+     "short_note": "How human greenhouse gas emissions drive unprecedented rapid warming.",
+     "importance": 3
+    },
+    {
+     "label": "Paleoclimate comparison to past ice ages",
+     "section_type": "key_finding",
+     "block_id": "b19",
+     "anchor_quote": "current warming is occurring roughly 10 times faster",
+     "short_note": "Ice core and fossil data comparing current rates to deglaciation.",
+     "importance": 2
+    },
+    {
+     "label": "Surface temperature rise and recent record heat",
+     "section_type": "data_numbers",
+     "block_id": "b22",
+     "anchor_quote": "average surface temperature has risen about 2 degrees Fahrenheit",
+     "short_note": "Global temperature gains since late 19th century and record years.",
+     "importance": 3
+    },
+    {
+     "label": "Ocean heat uptake and warming depth",
+     "section_type": "data_numbers",
+     "block_id": "b25",
+     "anchor_quote": "Earth stores 90% of the extra energy in the ocean",
+     "short_note": "Upper ocean temperature rise and high share of heat storage.",
+     "importance": 2
+    },
+    {
+     "label": "Greenland and Antarctic ice sheet mass loss",
+     "section_type": "data_numbers",
+     "block_id": "b28",
+     "anchor_quote": "Greenland lost an average of 279 billion tons of ice per year",
+     "short_note": "GRACE satellite measurements of annual polar ice sheet loss.",
+     "importance": 3
+    },
+    {
+     "label": "Accelerating global sea level rise",
+     "section_type": "data_numbers",
+     "block_id": "b37",
+     "anchor_quote": "rate in the last two decades, however, is nearly double",
+     "short_note": "Rising sea levels and doubling rates over recent decades.",
+     "importance": 3
+    },
+    {
+     "label": "Shifts in extreme temperatures and rainfall",
+     "section_type": "key_finding",
+     "block_id": "b44",
+     "anchor_quote": "number of record high temperature events in the United States has been increasing",
+     "short_note": "Increase in extreme heat and heavy rainfall events.",
+     "importance": 2
+    },
+    {
+     "label": "Ocean acidification and carbon absorption rates",
+     "section_type": "data_numbers",
+     "block_id": "b47",
+     "anchor_quote": "acidity of surface ocean waters has increased by about 30%",
+     "short_note": "Ocean carbon absorption and resulting 30 percent acidity surge.",
+     "importance": 2
+    },
+    {
+     "label": "Historical scientific milestones in greenhouse effect",
+     "section_type": "overview",
+     "block_id": "b56",
+     "anchor_quote": "In 1856, Eunice Foote discovered that blanket",
+     "short_note": "Early discoveries by Fourier, Foote, Tyndall, and Arrhenius.",
+     "importance": 1
+    }
+   ]
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "page": "ftc-cooling-off",
+   "success": true,
+   "answered": 3,
+   "questions": 3,
+   "missed": [],
+   "firstSchemaOk": true,
+   "firstOk": true,
+   "finalOk": true,
+   "retried": false,
+   "topics": 7,
+   "grounded": 7,
+   "returned": 7,
+   "ttftMs": 10391.7552,
+   "totalMs": 11925.3404,
+   "costUsd": 0.0022138,
+   "inputTokens": 1996,
+   "outputTokens": 646,
+   "errors": [],
+   "outline": [
+    {
+     "label": "Understanding the FTC Cooling-Off Rule",
+     "section_type": "overview",
+     "block_id": "b9",
+     "anchor_quote": "The Cooling-Off Rule gives you three days to cancel",
+     "short_note": "Learn what sales qualify for the three-day cancellation period.",
+     "importance": 3
+    },
+    {
+     "label": "Sales Not Covered by the Rule",
+     "section_type": "limitation",
+     "block_id": "b11",
+     "anchor_quote": "Some types of sales can’t be canceled",
+     "short_note": "Discover which purchases are exempt from the cooling-off rule.",
+     "importance": 3
+    },
+    {
+     "label": "Seller Requirements to Notify",
+     "section_type": "obligation_right",
+     "block_id": "b24",
+     "anchor_quote": "By law, the seller has to tell you at the time",
+     "short_note": "Sellers must inform you of cancellation rights and provide forms.",
+     "importance": 2
+    },
+    {
+     "label": "Deadlines for Canceling a Sale",
+     "section_type": "cost_deadline",
+     "block_id": "b29",
+     "anchor_quote": "Your right to cancel for a full refund lasts until midnight",
+     "short_note": "Calculate your precise deadline based on business days and holidays.",
+     "importance": 3
+    },
+    {
+     "label": "Steps to Cancel a Purchase",
+     "section_type": "method_steps",
+     "block_id": "b35",
+     "anchor_quote": "To cancel a sale, sign and date one copy",
+     "short_note": "Follow these instructions to properly mail your cancellation form.",
+     "importance": 3
+    },
+    {
+     "label": "Seller Obligations After Cancellation",
+     "section_type": "obligation_right",
+     "block_id": "b39",
+     "anchor_quote": "If you cancel your purchase, the seller has 10 days to",
+     "short_note": "Sellers must refund money and return trade-ins within ten days.",
+     "importance": 3
+    },
+    {
+     "label": "Reporting Rule Violations",
+     "section_type": "answer",
+     "block_id": "b47",
+     "anchor_quote": "If you think a seller has violated the FTC’s Cooling-Off Rule",
+     "short_note": "Find out where to report deceptive sellers and file complaints.",
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "page": "nasa-climate-evidence",
+   "success": true,
+   "answered": 3,
+   "questions": 3,
+   "missed": [],
+   "firstSchemaOk": true,
+   "firstOk": true,
+   "finalOk": true,
+   "retried": false,
+   "topics": 8,
+   "grounded": 8,
+   "returned": 8,
+   "ttftMs": 2025.803399999997,
+   "totalMs": 3730.281599999995,
+   "costUsd": 0.00279151,
+   "inputTokens": 4682,
+   "outputTokens": 751,
+   "errors": [],
+   "outline": [
+    {
+     "label": "Overview of Earth warming evidence",
+     "section_type": "overview",
+     "block_id": "b2",
+     "anchor_quote": "There is unequivocal evidence that Earth is warming at an unprecedented rate.",
+     "short_note": "Earth is warming rapidly due to human activity.",
+     "importance": 3
+    },
+    {
+     "label": "Historical context of climate change",
+     "section_type": "data_numbers",
+     "block_id": "b10",
+     "anchor_quote": "Just in the last 800,000 years, there have been eight cycles of ice ages",
+     "short_note": "Past climate cycles were driven by small orbital variations.",
+     "importance": 2
+    },
+    {
+     "label": "Human activities driving current warming",
+     "section_type": "key_finding",
+     "block_id": "b13",
+     "anchor_quote": "The current warming trend is different because it is clearly the result of human activities",
+     "short_note": "Current rapid warming is driven entirely by human activities.",
+     "importance": 3
+    },
+    {
+     "label": "Global temperature rise data",
+     "section_type": "data_numbers",
+     "block_id": "b22",
+     "anchor_quote": "The planet's average surface temperature has risen about 2 degrees Fahrenheit",
+     "short_note": "Average surface temperature has risen significantly since late 19th century.",
+     "importance": 3
+    },
+    {
+     "label": "Ocean warming and heat storage",
+     "section_type": "data_numbers",
+     "block_id": "b25",
+     "anchor_quote": "Earth stores 90% of the extra energy in the ocean.",
+     "short_note": "The ocean has absorbed most of the increased heat.",
+     "importance": 3
+    },
+    {
+     "label": "Ice sheet mass loss measurements",
+     "section_type": "data_numbers",
+     "block_id": "b28",
+     "anchor_quote": "Greenland lost an average of 279 billion tons of ice per year",
+     "short_note": "Greenland and Antarctic ice sheets have decreased in mass.",
+     "importance": 3
+    },
+    {
+     "label": "Global sea level rise acceleration",
+     "section_type": "data_numbers",
+     "block_id": "b37",
+     "anchor_quote": "Global sea level rose about 8 inches (20 centimeters) in the last century.",
+     "short_note": "Global sea level rise rate is doubling and accelerating.",
+     "importance": 3
+    },
+    {
+     "label": "Ocean acidification increase",
+     "section_type": "data_numbers",
+     "block_id": "b47",
+     "anchor_quote": "the acidity of surface ocean waters has increased by about 30%.",
+     "short_note": "Ocean acidity increased due to more carbon dioxide absorption.",
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "page": "swift-modest-proposal",
+   "success": true,
+   "answered": 3,
+   "questions": 3,
+   "missed": [],
+   "firstSchemaOk": true,
+   "firstOk": true,
+   "finalOk": true,
+   "retried": false,
+   "topics": 13,
+   "grounded": 13,
+   "returned": 13,
+   "ttftMs": 39020.0335,
+   "totalMs": 45499.8197,
+   "costUsd": 0.00823275,
+   "inputTokens": 4712,
+   "outputTokens": 1253,
+   "errors": [],
+   "outline": [
+    {
+     "label": "The crisis of begging mothers and children",
+     "section_type": "overview",
+     "block_id": "b7",
+     "anchor_quote": "streets, the roads, and cabbin-doors crowded with beggars of the female sex",
+     "short_note": "Describes widespread poverty, begging mothers, and destitution in Ireland.",
+     "importance": 2
+    },
+    {
+     "label": "Calculating the pool of poor infants",
+     "section_type": "data_numbers",
+     "block_id": "b12",
+     "anchor_quote": "only remain a hundred and twenty thousand children of poor parents annually born",
+     "short_note": "Computes Ireland's annual population of infants born into extreme poverty.",
+     "importance": 3
+    },
+    {
+     "label": "Proposal to use infants as food",
+     "section_type": "key_finding",
+     "block_id": "b15",
+     "anchor_quote": "a young healthy child well nursed, is, at a year old, a most delicious",
+     "short_note": "Introduces the central proposal of selling year-old infants for meat.",
+     "importance": 3
+    },
+    {
+     "label": "Breeding ratios and marketing of children",
+     "section_type": "method_steps",
+     "block_id": "b16",
+     "anchor_quote": "twenty thousand may be reserved for breed, whereof only one fourth part to be males",
+     "short_note": "Outlines quota reserved for breeding versus sale to wealthy consumers.",
+     "importance": 3
+    },
+    {
+     "label": "Economic margins for squires and mothers",
+     "section_type": "cost_deadline",
+     "block_id": "b20",
+     "anchor_quote": "mother will have eight shillings neat profit, and be fit for work",
+     "short_note": "Calculates rearing expenses against sale prices and net maternal profit.",
+     "importance": 2
+    },
+    {
+     "label": "Rejection of teenage venison substitute",
+     "section_type": "warning_caveat",
+     "block_id": "b23",
+     "anchor_quote": "flesh was generally tough and lean, like that of our schoolboys",
+     "short_note": "Explains why adolescents are unsuitable substitutes for scarce venison.",
+     "importance": 2
+    },
+    {
+     "label": "Natural mortality among the elderly and infirm",
+     "section_type": "answer",
+     "block_id": "b25",
+     "anchor_quote": "they are every day dying, and rotting, by cold and famine",
+     "short_note": "Dismisses concerns about elderly paupers due to fast natural mortality.",
+     "importance": 2
+    },
+    {
+     "label": "Reduction of the Catholic population",
+     "section_type": "key_finding",
+     "block_id": "b27",
+     "anchor_quote": "it would greatly lessen the number of Papists, with whom we are yearly overrun",
+     "short_note": "Highlights the reduction of Catholics as a major societal benefit.",
+     "importance": 2
+    },
+    {
+     "label": "Economic benefits and tavern trade growth",
+     "section_type": "key_finding",
+     "block_id": "b29",
+     "anchor_quote": "the nation’s stock will be thereby encreased fifty thousand pounds per annum",
+     "short_note": "Estimates domestic circulation gains and stimulus for high-end dining taverns.",
+     "importance": 2
+    },
+    {
+     "label": "Incentives for marriage and domestic harmony",
+     "section_type": "key_finding",
+     "block_id": "b32",
+     "anchor_quote": "Men would become as fond of their wives, during the time of their pregnancy",
+     "short_note": "Argues child commercial value will deter domestic abuse and promote care.",
+     "importance": 2
+    },
+    {
+     "label": "Dismissal of alternative political reforms",
+     "section_type": "opposing_view",
+     "block_id": "b35",
+     "anchor_quote": "Therefore let no man talk to me of other expedients",
+     "short_note": "Lists realistic legislative and social reforms Swift sarcastically rules out.",
+     "importance": 3
+    },
+    {
+     "label": "Challenges issued to potential critics",
+     "section_type": "limitation",
+     "block_id": "b38",
+     "anchor_quote": "how they will be able to find food and raiment for a hundred thousand",
+     "short_note": "Demands opponents explain how they would otherwise feed destitute populations.",
+     "importance": 2
+    },
+    {
+     "label": "Disavowal of personal financial interest",
+     "section_type": "conclusion",
+     "block_id": "b39",
+     "anchor_quote": "I have no children, by which I can propose to get a single penny",
+     "short_note": "Declares authorial impartiality since his wife is past childbearing age.",
+     "importance": 3
+    }
+   ]
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "page": "swift-modest-proposal",
+   "success": true,
+   "answered": 3,
+   "questions": 3,
+   "missed": [],
+   "firstSchemaOk": true,
+   "firstOk": false,
+   "finalOk": true,
+   "retried": true,
+   "topics": 15,
+   "grounded": 14,
+   "returned": 15,
+   "ttftMs": 5174.617199999979,
+   "totalMs": 26270.377699999983,
+   "costUsd": 0.009896309999999998,
+   "inputTokens": 10986,
+   "outputTokens": 2952,
+   "errors": [
+    "topics[6].anchor_quote: \"supply might be well supplied by the bodies of young lads and maidens\" does not appear verbatim in b23 or any other block"
+   ],
+   "outline": [
+    {
+     "label": "Children of poor beggars in Ireland",
+     "section_type": "overview",
+     "block_id": "b7",
+     "anchor_quote": "crowded with beggars of the female sex, followed by three, four, or six children",
+     "short_note": "Describes the immense poverty and crowds of begging children in Ireland.",
+     "importance": 2
+    },
+    {
+     "label": "Annual number of poor children born",
+     "section_type": "data_numbers",
+     "block_id": "b12",
+     "anchor_quote": "There only remain a hundred and twenty thousand children of poor parents annually born.",
+     "short_note": "Calculates the total number of impoverished children born annually.",
+     "importance": 2
+    },
+    {
+     "label": "Proposal to sell infants for food",
+     "section_type": "key_finding",
+     "block_id": "b15",
+     "anchor_quote": "a young healthy child well nursed, is, at a year old, a most delicious nourishing and wholesome food",
+     "short_note": "Suggests utilizing one-year-old infants as a food source for the wealthy.",
+     "importance": 3
+    },
+    {
+     "label": "Distribution of children for breeding and sale",
+     "section_type": "method_steps",
+     "block_id": "b16",
+     "anchor_quote": "twenty thousand may be reserved for breed, whereof only one fourth part to be males",
+     "short_note": "Details the precise allocation of children for breeding and public consumption.",
+     "importance": 3
+    },
+    {
+     "label": "Financial profit for mothers and landlords",
+     "section_type": "cost_deadline",
+     "block_id": "b20",
+     "anchor_quote": "the mother will have eight shillings neat profit, and be fit for work",
+     "short_note": "Outlines financial gains for mothers and the cost for gentlemen buyers.",
+     "importance": 2
+    },
+    {
+     "label": "Making gloves and boots from infant skin",
+     "section_type": "key_finding",
+     "block_id": "b21",
+     "anchor_quote": "the skin of which, artificially dressed, will make admirable gloves for ladies",
+     "short_note": "Proposes using infant skin for manufacturing luxury leather goods.",
+     "importance": 2
+    },
+    {
+     "label": "Refinement using older youths as venison",
+     "section_type": "opposing_view",
+     "block_id": "b23",
+     "anchor_quote": "conceived that the want of venison might be well supplied by the bodies of young lads",
+     "short_note": "Discusses a friend's suggestion to use teenagers as a substitute for venison.",
+     "importance": 1
+    },
+    {
+     "label": "Fate of the aged and diseased poor",
+     "section_type": "overview",
+     "block_id": "b25",
+     "anchor_quote": "it is very well known, that they are every day dying, and rotting, by cold and famine",
+     "short_note": "Dismisses concerns for the elderly poor as they are already dying off.",
+     "importance": 1
+    },
+    {
+     "label": "First advantage: reducing the number of Papists",
+     "section_type": "key_finding",
+     "block_id": "b27",
+     "anchor_quote": "it would greatly lessen the number of Papists, with whom we are yearly overrun",
+     "short_note": "Argues the plan will successfully decrease the Catholic population.",
+     "importance": 2
+    },
+    {
+     "label": "Second advantage: helping tenants pay rent",
+     "section_type": "key_finding",
+     "block_id": "b28",
+     "anchor_quote": "The poorer tenants will have something valuable of their own, which by law may be made liable",
+     "short_note": "Provides tenants with a valuable commodity to pay their landlords.",
+     "importance": 2
+    },
+    {
+     "label": "Third advantage: increasing the national stock",
+     "section_type": "data_numbers",
+     "block_id": "b29",
+     "anchor_quote": "the nation’s stock will be thereby encreased fifty thousand pounds per annum",
+     "short_note": "Calculates the annual economic boost to the national stock and trade.",
+     "importance": 2
+    },
+    {
+     "label": "Sixth advantage: encouraging marriage and parental care",
+     "section_type": "key_finding",
+     "block_id": "b32",
+     "anchor_quote": "This would be a great inducement to marriage, which all wise nations have either encouraged",
+     "short_note": "Suggests the scheme will improve marital relations and maternal care.",
+     "importance": 2
+    },
+    {
+     "label": "Estimated annual consumption in Dublin",
+     "section_type": "data_numbers",
+     "block_id": "b34",
+     "anchor_quote": "Dublin would take off annually about twenty thousand carcasses",
+     "short_note": "Estimates the number of infant carcasses consumed in Dublin annually.",
+     "importance": 1
+    },
+    {
+     "label": "Rejection of other serious economic expedients",
+     "section_type": "warning_caveat",
+     "block_id": "b35",
+     "anchor_quote": "Therefore let no man talk to me of other expedients: Of taxing our absentees",
+     "short_note": "Rejects realistic alternatives like taxing absentees or promoting local goods.",
+     "importance": 3
+    },
+    {
+     "label": "Author's personal disinterestedness in the project",
+     "section_type": "conclusion",
+     "block_id": "b39",
+     "anchor_quote": "I profess in the sincerity of my heart, that I have not the least personal interest",
+     "short_note": "Affirms the author has no financial stake since his children are older.",
+     "importance": 1
+    }
+   ]
+  }
+ ]
+}

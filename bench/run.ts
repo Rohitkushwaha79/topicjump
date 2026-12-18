@@ -82,8 +82,9 @@ const date = new Date().toISOString().slice(0, 10);
 const rows: Row[] = !smoke && existsSync(FILE) ? (JSON.parse(readFileSync(FILE, "utf8")) as { rows: Row[] }).rows : [];
 const save = () => { if (!smoke) writeFileSync(FILE, JSON.stringify({ date, rows }, null, 1)); };
 let unfinished = 0;
-for (const task of tasks) {
-  for (const model of models) {
+// Models run side by side, so a slow one does not hold up the others. Each does one page at a time.
+await Promise.all(models.map(async (model) => {
+  for (const task of tasks) {
     if (rows.some((r) => r.model === model.id && r.page === task.page)) continue;
     const r = await runOne(model, task);
     if (!r) { unfinished++; continue; }
@@ -93,7 +94,7 @@ for (const task of tasks) {
       `${r.retried ? "retried, " : ""}${(r.ttftMs / 1000).toFixed(1)}s / ${(r.totalMs / 1000).toFixed(1)}s, $${r.costUsd.toFixed(5)}`);
     for (const e of r.errors.slice(0, 3)) console.log(`        ${e}`);
   }
-}
+}));
 
 if (unfinished) {
   console.log(`\n${unfinished} page runs got no reply. Run the benchmark again later to finish them.`);
