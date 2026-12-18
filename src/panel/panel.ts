@@ -118,7 +118,7 @@ async function loadPage(id: number) {
   }
   page = loaded;
   $("page-title").textContent = page.title || page.url;
-  if (!page.blocks.length) { setStatus("No readable text was found on this page."); return; }
+  if (!page.blocks.length) { setStatus("No readable text was found on this page. PDFs aren't supported."); return; }
   runButton.disabled = false;
   showHeadings();
 }
@@ -230,7 +230,7 @@ async function init() {
     for (const id of PROVIDER_IDS) if (keyInputs[id].value.trim()) keys[id] = keyInputs[id].value.trim();
     await chrome.storage.local.set({ keys });
     await refreshKeyHints();
-    setStatus("Keys saved.");
+    setStatus(page ? "Keys saved." : "Keys saved. Now click the TopicJump icon in the toolbar to use it on this page.");
   };
   $("delete-keys").onclick = async () => {
     await chrome.storage.local.remove("keys");
