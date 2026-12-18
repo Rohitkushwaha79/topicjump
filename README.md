@@ -6,7 +6,7 @@ You have a long page open and need one part of it, but the headings don't say wh
 
 A topic is shown only after its quote has been found on the page, so a click never leads to something the model made up.
 
-**Demo video:** _link to be added_
+**Demo video (1 minute):** [Watch on YouTube](https://www.youtube.com/watch?v=x5nEpQyd-mI)
 
 ## Results
 

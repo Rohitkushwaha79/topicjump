@@ -5,3 +5,4 @@ dist/
 !.env.example
 *.log
 video-script.md
+video/
