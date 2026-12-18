@@ -1,7 +1,7 @@
 import { TopicStreamParser } from "./parser.ts";
 import { Grounder, OUTLINE_SCHEMA, validateReply, validateTopic, type ValidationResult } from "./schema.ts";
 import { normalize } from "./text.ts";
-import type { PageData, Provider, StreamResult, Topic, Usage } from "./types.ts";
+import { ProviderError, type PageData, type Provider, type StreamResult, type Topic, type Usage } from "./types.ts";
 
 export const SYSTEM_PROMPT = `You build a jump map for a web page: a list of topics that takes a reader straight to the passages that matter.
 
@@ -42,7 +42,7 @@ ${errors.slice(0, 20).join("\n")}
 Fix every error and return the complete corrected JSON, keeping the topics that were already correct.`;
 }
 
-export interface Attempt { result: StreamResult; validation: ValidationResult }
+export interface Attempt { model: string; result: StreamResult; validation: ValidationResult }
 export interface OutlineResult { topics: Topic[]; pageType: string | null; ok: boolean; attempts: Attempt[]; usage: Usage }
 
 export interface OutlineOptions {
@@ -53,6 +53,8 @@ export interface OutlineOptions {
   signal?: AbortSignal;
   onTopic?: (topic: Topic) => void;
   onRetry?: (errors: string[]) => void;
+  /** Called when the model is overloaded. Returns the model to ask next, or null to give up. */
+  onOverload?: (failures: number, model: string) => Promise<string | null>;
   /** Demo only: corrupts the first reply so the retry path can be shown on purpose. */
   forceFailure?: boolean;
 }
@@ -62,9 +64,21 @@ export async function generateOutline(o: OutlineOptions): Promise<OutlineResult>
   const prompt = buildPrompt(o.page);
   const accepted = new Map<string, Topic>();
   const attempts: Attempt[] = [];
+  let model = o.model;
+  let overloads = 0;
   const keyOf = (t: Topic) => normalize(t.anchor_quote);
 
   const run = async (user: string, corrupt: boolean): Promise<Attempt> => {
+    const result = await ask(user);
+    const text = corrupt ? corruptReply(result.text) : result.text;
+    const attempt = { model, result: { ...result, text }, validation: validateReply(text, grounder) };
+    attempts.push(attempt);
+    return attempt;
+  };
+
+  // Overload can cut a reply off halfway. Asking again starts a new reply, and topics already found are kept.
+  // This is separate from the single retry for a reply that fails validation.
+  const ask = async (user: string): Promise<StreamResult> => {
     const parser = new TopicStreamParser((value) => {
       // Only topics whose quote is really on the page are shown while streaming.
       const { topic } = validateTopic(value, "topic", grounder);
@@ -73,14 +87,19 @@ export async function generateOutline(o: OutlineOptions): Promise<OutlineResult>
         o.onTopic?.(topic);
       }
     });
-    const result = await o.provider.stream(
-      { apiKey: o.apiKey, model: o.model, system: SYSTEM_PROMPT, user, schema: OUTLINE_SCHEMA, signal: o.signal },
-      (delta) => parser.push(delta),
-    );
-    const text = corrupt ? corruptReply(result.text) : result.text;
-    const attempt = { result: { ...result, text }, validation: validateReply(text, grounder) };
-    attempts.push(attempt);
-    return attempt;
+    try {
+      return await o.provider.stream(
+        { apiKey: o.apiKey, model, system: SYSTEM_PROMPT, user, schema: OUTLINE_SCHEMA, signal: o.signal },
+        (delta) => parser.push(delta),
+      );
+    } catch (e) {
+      const busy = e instanceof ProviderError && (e.status === 503 || e.status === 529);
+      const next = busy ? await o.onOverload?.(++overloads, model) : null;
+      o.signal?.throwIfAborted();
+      if (!next) throw e;
+      model = next;
+      return ask(user);
+    }
   };
 
   let last = await run(prompt, o.forceFailure ?? false);

@@ -1,4 +1,4 @@
-import { costUsd, MODELS, PROVIDERS, type ProviderId } from "../shared/models.ts";
+import { costUsd, modelById, MODELS, overloadPolicy, PROVIDERS, type ProviderId } from "../shared/models.ts";
 import { generateOutline } from "../shared/outline.ts";
 import type { PageData, Topic } from "../shared/types.ts";
 
@@ -91,6 +91,14 @@ async function send(message: object): Promise<{ ok: boolean } | null> {
   return chrome.tabs.sendMessage(tabId, message).catch(() => null);
 }
 
+/** Single-page sites report "complete" without loading a new page; keep the topics when nothing changed. */
+async function reloadIfChanged(id: number) {
+  const address = (url: string) => url.split("#")[0];
+  const now = page && await chrome.tabs.sendMessage(id, { type: "address" }).catch(() => null) as string | null;
+  if (page && now && address(now) === address(page.url)) return;
+  await loadPage(id);
+}
+
 async function loadPage(id: number) {
   const mine = ++loadCount;
   running?.abort();
@@ -156,7 +164,8 @@ async function mapPage() {
   setStatus("Reading the page…");
   try {
     const out = await generateOutline({
-      provider: PROVIDERS[model.provider], model: model.id, apiKey, page: target, signal: controller.signal,
+      provider: PROVIDERS[model.provider], onOverload: overloadPolicy(setStatus),
+      model: model.id, apiKey, page: target, signal: controller.signal,
       forceFailure: $<HTMLInputElement>("force-failure").checked,
       onTopic: (t) => {
         if (controller.signal.aborted) return;
@@ -183,7 +192,8 @@ async function mapPage() {
       setStatus("The model's replies could not be verified, so only the page's own headings are shown.", true);
     }
     const total = out.attempts.reduce((n, a) => n + a.result.totalMs, 0);
-    const cost = out.attempts.reduce((n, a) => n + costUsd(model, a.result.usage), 0);
+    const cost = out.attempts.reduce((n, a) => n + costUsd(modelById(a.model), a.result.usage), 0);
+    $("badge").textContent = `Your key · ${modelById(out.attempts.at(-1)!.model).name}`;
     $("stats").textContent = `First text ${(out.attempts[0]!.result.ttftMs / 1000).toFixed(1)}s · total ${(total / 1000).toFixed(1)}s · ` +
       `${out.usage.inputTokens + out.usage.cachedTokens} in, ${out.usage.outputTokens} out · $${cost.toFixed(5)}`;
   } catch (e) {
@@ -250,7 +260,7 @@ async function init() {
     if (msg.type === "activated" && !(msg.tabId === tabId && page)) void loadPage(msg.tabId);
   });
   chrome.tabs.onActivated.addListener((info) => { if (info.windowId === windowId) void loadPage(info.tabId); });
-  chrome.tabs.onUpdated.addListener((id, change) => { if (id === tabId && change.status === "complete") void loadPage(id); });
+  chrome.tabs.onUpdated.addListener((id, change) => { if (id === tabId && change.status === "complete") void reloadIfChanged(id); });
   const [tab] = await chrome.tabs.query({ active: true, currentWindow: true });
   if (tab?.id !== undefined) await loadPage(tab.id);
 }

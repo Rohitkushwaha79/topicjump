@@ -57,6 +57,8 @@ page ──> text blocks ──> model (streaming) ──> topics appear one by 
 
 Validation has two layers. The first checks the JSON against the schema. The second checks that every `anchor_quote` appears word for word on the page. If the retry also fails, only the topics that were verified are kept. If there are none, the page's own headings are shown.
 
+An overloaded server is handled separately. Gemini sometimes cuts a reply off halfway when it is busy, so TopicJump keeps the topics it already has, asks again once, and then switches to Gemini 3.1 Flash-Lite. The panel shows which model answered. That backup model was not part of the benchmark.
+
 ## Try it
 
 You need Node 22.18 or newer, and Chrome, Brave or another Chromium browser (version 123 or newer).

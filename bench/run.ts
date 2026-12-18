@@ -70,8 +70,9 @@ async function runOne(model: ModelInfo, task: Task): Promise<Row | null> {
   }
 }
 
-const models = MODELS.filter((m) => KEYS[m.provider]);
-for (const m of MODELS) if (!KEYS[m.provider]) console.log(`Skipping ${m.name}: no key in .env`);
+const candidates = MODELS.filter((m) => !m.unbenchmarked);
+const models = candidates.filter((m) => KEYS[m.provider]);
+for (const m of candidates) if (!KEYS[m.provider]) console.log(`Skipping ${m.name}: no key in .env`);
 if (models.length < 2) {
   console.log("Add a Gemini key to .env (it covers two models), or both keys for all three.");
   process.exit(1);

@@ -5,8 +5,8 @@ declare global { interface Window { __topicJumpLoaded?: boolean } }
 
 const HIGHLIGHT = "topicjump";
 let current: Extraction | null = null;
-let returnY: number | null = null;
-let lastJumpY: number | null = null;
+let home: { el: Element; top: number } | null = null;
+let lastJumpTop: number | null = null;
 
 const extract = (): Extraction => (current = extractPage(document, location.href));
 
@@ -44,19 +44,28 @@ function locate(blockId: string, quote: string): Range | null {
   return (current && search(current)) || search(extract());
 }
 
+/** The element that scrolls this text: usually the page itself, but many apps scroll an inner panel. */
+function scrollerOf(el: Element): Element {
+  for (let p = el.parentElement; p && p !== document.body && p !== document.documentElement; p = p.parentElement) {
+    if (p.scrollHeight > p.clientHeight + 1 && p.clientHeight > innerHeight / 2 && /auto|scroll/.test(getComputedStyle(p).overflowY)) return p;
+  }
+  return document.scrollingElement ?? document.documentElement;
+}
+
 function jump(blockId: string, quote: string): boolean {
   const range = locate(blockId, quote);
   if (!range) return false;
-  // Remember where the reader was, but not the spot a previous jump took them to.
-  if (returnY === null || (lastJumpY !== null && Math.abs(window.scrollY - lastJumpY) > 200)) returnY = window.scrollY;
   const el = range.startContainer.parentElement!;
+  const scroller = scrollerOf(el);
+  // Remember where the reader was, but not the spot a previous jump took them to.
+  if (!home || home.el !== scroller || (lastJumpTop !== null && Math.abs(scroller.scrollTop - lastJumpTop) > 200)) {
+    home = { el: scroller, top: scroller.scrollTop };
+  }
   for (let d = el.closest("details"); d; d = d.parentElement?.closest("details") ?? null) d.open = true;
   CSS.highlights.set(HIGHLIGHT, new Highlight(range));
-  el.scrollIntoView({ block: "center", behavior: "instant" }); // also scrolls any inner scroll area
-  const limit = document.documentElement.scrollHeight - innerHeight;
-  const target = Math.max(0, Math.min(limit, window.scrollY + range.getBoundingClientRect().top - innerHeight / 3));
-  window.scrollTo({ top: target, behavior: "instant" });
-  lastJumpY = target;
+  el.scrollIntoView({ block: "center", behavior: "instant" }); // also scrolls any smaller scroll areas inside
+  scroller.scrollBy({ top: range.getBoundingClientRect().top - innerHeight / 3, behavior: "instant" });
+  lastJumpTop = scroller.scrollTop;
   return true;
 }
 
@@ -64,11 +73,12 @@ if (!window.__topicJumpLoaded) {
   window.__topicJumpLoaded = true;
   chrome.runtime.onMessage.addListener((msg, _sender, reply) => {
     if (msg.type === "extract") reply(extract().page);
+    else if (msg.type === "address") reply(location.href);
     else if (msg.type === "jump") reply({ ok: jump(msg.blockId, msg.quote) });
     else if (msg.type === "return") {
       CSS.highlights.delete(HIGHLIGHT);
-      if (returnY !== null) window.scrollTo({ top: returnY, behavior: "instant" });
-      returnY = lastJumpY = null;
+      home?.el.scrollTo({ top: home.top, behavior: "instant" });
+      home = lastJumpTop = null;
       reply({ ok: true });
     }
   });

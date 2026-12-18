@@ -92,6 +92,12 @@ try {
   console.log("ok  a failed reply is retried once with the error |", await panel.$eval("#stats", (e) => e.textContent));
   if (shots) await panel.screenshot({ path: join(shots, "panel.png") });
 
+  // A single-page site changes its address without loading a new page: the topics must stay.
+  await page.evaluate(() => history.pushState({}, "", "#section"));
+  await new Promise((r) => setTimeout(r, 800));
+  assert.equal(await panel.$$eval("#topics .label", (els) => els.length), 2);
+  console.log("ok  topics stay when the address changes without a new page");
+
   const highlighted = () => page.evaluate(() =>
     [...(CSS.highlights.get("topicjump") ?? [])].map((r) => ({ text: r.toString(), top: r.getBoundingClientRect().top })));
   const rows = await panel.$$("#topics button");

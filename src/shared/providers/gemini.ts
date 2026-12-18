@@ -1,6 +1,6 @@
 import { ProviderError, type Provider, type Usage } from "../types.ts";
 
-const BUSY = "Gemini is overloaded right now. Wait a moment and try again.";
+const BUSY = "Gemini is overloaded right now. Try again in a minute, or pick another model.";
 const ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/interactions";
 
 interface GeminiEvent {

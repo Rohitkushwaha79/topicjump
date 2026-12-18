@@ -6,7 +6,7 @@ import { generateOutline } from "../src/shared/outline.ts";
 import { TopicStreamParser } from "../src/shared/parser.ts";
 import { Grounder, validateReply } from "../src/shared/schema.ts";
 import { normalizeWithMap } from "../src/shared/text.ts";
-import type { PageData, Provider } from "../src/shared/types.ts";
+import { ProviderError, type PageData, type Provider } from "../src/shared/types.ts";
 
 const page: PageData = {
   title: "T", url: "https://example.com", headings: [], truncated: false,
@@ -82,6 +82,25 @@ test("there is never a second retry, and verified topics survive", async () => {
   assert.equal(provider.prompts.length, 2);
   assert.equal(out.ok, false);
   assert.deepEqual(out.topics.map((t) => t.anchor_quote), ["Cancel within 14 days"]);
+});
+
+test("a reply cut off by overload is asked again on the backup model, keeping topics already found", async () => {
+  const models: string[] = [];
+  const provider: Provider = {
+    async stream(req, onText) {
+      models.push(req.model);
+      const text = reply(topic(), topic({ anchor_quote: "accuracy drops on small" }));
+      if (models.length === 1) { onText(text.slice(0, text.indexOf("},{") + 5)); throw new ProviderError("busy", 503); }
+      onText(text);
+      return { text, ttftMs: 1, totalMs: 2, usage: { inputTokens: 1, outputTokens: 1, cachedTokens: 0 } };
+    },
+  };
+  const shown: string[] = [];
+  const out = await generateOutline({ provider, model: "a", apiKey: "k", page, onTopic: (x) => shown.push(x.anchor_quote), onOverload: async () => "b" });
+  assert.deepEqual(models, ["a", "b"]);
+  assert.deepEqual(shown, ["Cancel within 14 days", "accuracy drops on small"]);
+  assert.equal(out.ok, true);
+  await assert.rejects(generateOutline({ provider: { stream: async () => { throw new ProviderError("busy", 503); } }, model: "a", apiKey: "k", page }), /busy/);
 });
 
 test("extraction keeps inline text together and skips navigation and hidden text", () => {
