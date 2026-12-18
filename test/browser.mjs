@@ -22,7 +22,12 @@ const html = `<!doctype html><title>Test article</title><style>p{max-width:600px
 <main><p>Our team spent a year on this, and the opening has no headings at all.</p>${filler(1)}
 <p>We found that the new method is <b>twice as fast</b> as the <a href="#">old one</a>, but only on small inputs.</p>${filler(2)}
 <details><summary>Fine print</summary><p>You must cancel within 14 days or you will be charged the full price.</p></details></main>`;
-const server = createServer((_req, res) => { res.setHeader("content-type", "text/html"); res.end(html); });
+let pdf;
+const server = createServer((req, res) => {
+  const isPdf = req.url === "/paper.pdf";
+  res.setHeader("content-type", isPdf ? "application/pdf" : "text/html");
+  res.end(isPdf ? pdf : html);
+});
 await new Promise((r) => server.listen(0, "127.0.0.1", r));
 const url = `http://127.0.0.1:${server.address().port}/`;
 
@@ -64,7 +69,10 @@ try {
   });
   await panel.goto(`chrome-extension://${new URL(swTarget.url()).host}/panel.html`);
   const waitStatus = (part) =>
-    panel.waitForFunction((p) => document.querySelector("#status").textContent.includes(p), { timeout: 10000 }, part);
+    panel.waitForFunction((p) => document.querySelector("#status").textContent.includes(p), { timeout: 10000, polling: 100 }, part).catch(async () => {
+      const seen = await panel.evaluate(() => `${document.querySelector("#status").textContent} | ${document.querySelector("#page-title").textContent}`);
+      throw new Error(`Expected "${part}" but the panel says: ${seen} | open pages: ${browser.targets().map((t) => t.url()).join(", ")}`);
+    });
 
   await waitStatus("Click the TopicJump icon"); // the panel has started, and has no page access yet
   await worker.evaluate(async (u) => {
@@ -116,6 +124,43 @@ try {
   await panel.$eval("#return", (b) => b.click());
   await page.waitForFunction(() => scrollY === 0 && !CSS.highlights.has("topicjump"));
   console.log("ok  a jump opens collapsed details, and Return restores the first position");
+
+  // The same article as a PDF, shown in the browser's own viewer and then in TopicJump's reader.
+  const source = await browser.newPage();
+  await source.setContent(html.replace("<details>", "<details open>"));
+  pdf = Buffer.from(await source.pdf());
+  await source.goto(`${url}paper.pdf`).catch(() => { /* the PDF viewer can report an aborted navigation */ });
+  await worker.evaluate(async (u) => {
+    let tab;
+    for (let i = 0; i < 50 && tab?.status !== "complete"; i++) {
+      await new Promise((r) => setTimeout(r, 200));
+      tab = (await chrome.tabs.query({})).find((t) => t.url === u);
+    }
+    await chrome.runtime.sendMessage({ type: "activated", tabId: tab.id });
+  }, `${url}paper.pdf`);
+  await waitStatus("This is a PDF");
+  await panel.$eval("#run", (b) => b.click());
+  const readerTarget = await browser.waitForTarget((t) => t.url().includes("/reader.html"), { timeout: 10000 });
+  const reader = await readerTarget.page();
+  reader.on("pageerror", (e) => problems.push(`reader: ${e.message}`));
+  await waitStatus("no headings");
+  await panel.$eval("#run", (b) => b.click());
+  await waitStatus("2 topics, each checked");
+  for (const [i, quote] of ["is twice as fast as the old one", "cancel within 14 days or you will be charged"].entries()) {
+    await panel.$$eval("#topics button", (els, n) => els[n].click(), i);
+    await reader.waitForFunction((q) => {
+      const range = [...(CSS.highlights.get("topicjump") ?? [])][0];
+      const top = range?.getBoundingClientRect().top;
+      return range?.toString().replace(/\s+/g, " ").includes(q) && top > 0 && top < innerHeight;
+    }, { timeout: 5000, polling: 100 }, quote);
+  }
+  if (shots) { await reader.bringToFront(); await new Promise((r) => setTimeout(r, 800)); await reader.screenshot({ path: join(shots, "reader.png") }); }
+  console.log("ok  a PDF opens in the reader, is mapped, and its jumps are highlighted");
+
+  writeFileSync(join(work, "local.pdf"), pdf);
+  await (await reader.$("#file")).uploadFile(join(work, "local.pdf"));
+  await waitStatus("no headings"); // the panel dropped the old topics and read the new file
+  console.log("ok  a PDF file from the computer opens, and the panel follows");
 
   assert.deepEqual(problems, []);
   console.log("ok  no console errors");

@@ -6,6 +6,7 @@ const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as 
 const runButton = $<HTMLButtonElement>("run");
 const modelSelect = $<HTMLSelectElement>("model");
 const list = $<HTMLOListElement>("topics");
+const RUN_LABEL = "Map this page";
 const PROVIDER_IDS: ProviderId[] = ["gemini", "anthropic"];
 const keyInputs: Record<ProviderId, HTMLInputElement> = { gemini: $("key-gemini"), anthropic: $("key-anthropic") };
 
@@ -110,23 +111,33 @@ async function loadPage(id: number) {
   $("stats").textContent = "";
   $("badge").textContent = "Local headings";
   showErrors([]);
-  setStatus("");
+  setStatus("Reading the page…");
   runButton.disabled = true;
+  runButton.textContent = RUN_LABEL;
+  $("open-file").hidden = true;
   render();
-  let loaded: PageData | null = null;
-  try {
+  // A page that was read before, or TopicJump's own PDF reader, answers straight away.
+  let loaded = await chrome.tabs.sendMessage(id, { type: "extract" }).catch(() => null) as PageData | null;
+  if (!loaded) try {
     await chrome.scripting.executeScript({ target: { tabId: id }, files: ["content.js"] });
     await chrome.scripting.insertCSS({ target: { tabId: id }, css: "::highlight(topicjump){background-color:#ffe066;color:#111}" });
     loaded = await chrome.tabs.sendMessage(id, { type: "extract" });
   } catch { /* no access to this page yet, or a browser page */ }
   if (mine !== loadCount) return;
   if (!loaded) {
-    setStatus("Click the TopicJump icon in the toolbar to use it on this page. Browser pages and PDFs aren't supported.");
+    setStatus("Click the TopicJump icon in the toolbar to use it on this page. It can't read the browser's own pages.");
+    $("open-file").hidden = false;
     return;
   }
   page = loaded;
   $("page-title").textContent = page.title || page.url;
-  if (!page.blocks.length) { setStatus("No readable text was found on this page. PDFs aren't supported."); return; }
+  if (page.isPdf) {
+    runButton.disabled = false;
+    runButton.textContent = "Open in PDF reader";
+    setStatus("This is a PDF, and the browser's viewer can't be read. Open it in TopicJump's PDF reader to map it.");
+    return;
+  }
+  if (!page.blocks.length) { setStatus("No readable text was found on this page."); return; }
   runButton.disabled = false;
   showHeadings();
 }
@@ -140,9 +151,16 @@ function showHeadings() {
   render();
 }
 
+async function openReader(query = "") {
+  const index = tabId === null ? undefined : (await chrome.tabs.get(tabId)).index + 1;
+  await chrome.tabs.create({ url: chrome.runtime.getURL(`reader.html${query}`), index });
+}
+
 async function mapPage() {
   if (running) { running.abort(); return; }
   if (!page) return;
+  if (page.isPdf) { await openReader(`?tab=${tabId}`); return; }
+  if (PROVIDER_IDS.some((id) => keyInputs[id].value.trim())) await saveKeys(); // typed but not saved yet
   const model = MODELS.find((m) => m.id === modelSelect.value)!;
   const apiKey = (await loadKeys())[model.provider];
   if (!apiKey) {
@@ -205,7 +223,7 @@ async function mapPage() {
     }
   } finally {
     if (running === controller) running = null;
-    runButton.textContent = "Map this page";
+    if (page === target) runButton.textContent = RUN_LABEL;
   }
 }
 
@@ -216,6 +234,13 @@ async function loadKeys(): Promise<Partial<Record<ProviderId, string>>> {
 function toggleSettings(open: boolean) {
   $("settings").hidden = !open;
   $("settings-toggle").setAttribute("aria-expanded", String(open));
+}
+
+async function saveKeys() {
+  const keys = await loadKeys();
+  for (const id of PROVIDER_IDS) if (keyInputs[id].value.trim()) keys[id] = keyInputs[id].value.trim();
+  await chrome.storage.local.set({ keys });
+  await refreshKeyHints();
 }
 
 async function refreshKeyHints() {
@@ -236,10 +261,7 @@ async function init() {
   runButton.onclick = () => void mapPage();
   $("settings-toggle").onclick = () => toggleSettings($("settings").hidden === true);
   $("save-keys").onclick = async () => {
-    const keys = await loadKeys();
-    for (const id of PROVIDER_IDS) if (keyInputs[id].value.trim()) keys[id] = keyInputs[id].value.trim();
-    await chrome.storage.local.set({ keys });
-    await refreshKeyHints();
+    await saveKeys();
     setStatus(page ? "Keys saved." : "Keys saved. Now click the TopicJump icon in the toolbar to use it on this page.");
   };
   $("delete-keys").onclick = async () => {
@@ -247,6 +269,7 @@ async function init() {
     await refreshKeyHints();
     setStatus("Keys deleted.");
   };
+  $("open-file").onclick = () => void openReader();
   $("return").onclick = async () => {
     await send({ type: "return" });
     $("return").hidden = true;
@@ -257,6 +280,7 @@ async function init() {
   const windowId = (await chrome.windows.getCurrent()).id;
   chrome.runtime.onMessage.addListener((msg) => {
     // Ignore a repeat click on a page that is already loaded, so its topics stay.
+    if (msg.type === "reader-ready" && msg.tabId === tabId) void loadPage(msg.tabId);
     if (msg.type === "activated" && !(msg.tabId === tabId && page)) void loadPage(msg.tabId);
   });
   chrome.tabs.onActivated.addListener((info) => { if (info.windowId === windowId) void loadPage(info.tabId); });

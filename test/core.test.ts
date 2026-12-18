@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { JSDOM } from "jsdom";
 import { extractPage } from "../src/content/extract.ts";
+import { toParagraphs, type Piece } from "../src/reader/paragraphs.ts";
 import { generateOutline } from "../src/shared/outline.ts";
 import { TopicStreamParser } from "../src/shared/parser.ts";
 import { Grounder, validateReply } from "../src/shared/schema.ts";
@@ -101,6 +102,27 @@ test("a reply cut off by overload is asked again on the backup model, keeping to
   assert.deepEqual(shown, ["Cancel within 14 days", "accuracy drops on small"]);
   assert.equal(out.ok, true);
   await assert.rejects(generateOutline({ provider: { stream: async () => { throw new ProviderError("busy", 503); } }, model: "a", apiKey: "k", page }), /busy/);
+});
+
+test("PDF text becomes paragraphs and headings, without running headers", () => {
+  const line = (str: string, y: number, x = 100, size = 10): Piece => ({ str, x, y, size, width: str.length * 5, rotated: false });
+  const pages = [1, 2, 3].map((n) => ({
+    height: 800,
+    pieces: [
+      line(`Journal of Tests, page ${n}`, 780),
+      line("2 Main Results", 700, 100, 12),
+      line(`Page ${n} reports that the accuracy of our new method is far higher for trans-`, 670),
+      line("lation tasks than it was before, in every one of the languages that we tried.", 658),
+      line("A second paragraph starts after a larger gap and says something else entirely.", 630),
+      line(String(n), 30, 300),
+    ],
+  }));
+  const text = (p: { parts: { page: number; piece: number; spaceAfter: boolean; dropHyphen: boolean }[] }) => p.parts
+    .map((x) => { const s = pages[x.page]!.pieces[x.piece]!.str; return x.dropHyphen ? s.slice(0, -1) : s + (x.spaceAfter ? " " : ""); }).join("");
+  const out = toParagraphs(pages);
+  assert.equal(out.length, 9);
+  assert.deepEqual(out.slice(0, 3).map((p) => p.tag), ["h2", "p", "p"]);
+  assert.match(text(out[1]!), /far higher for translation tasks/);
 });
 
 test("extraction keeps inline text together and skips navigation and hidden text", () => {

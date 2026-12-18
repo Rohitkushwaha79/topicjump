@@ -57,6 +57,8 @@ page ──> text blocks ──> model (streaming) ──> topics appear one by 
 
 Validation has two layers. The first checks the JSON against the schema. The second checks that every `anchor_quote` appears word for word on the page. If the retry also fails, only the topics that were verified are kept. If there are none, the page's own headings are shown.
 
+**PDFs.** Extensions can't read the browser's own PDF viewer, so TopicJump opens the file in its own reader, built on [PDF.js](https://mozilla.github.io/pdf.js/). [`src/reader/paragraphs.ts`](src/reader/paragraphs.ts) rebuilds paragraphs and headings from the positions of the text, including two-column pages. After that, a PDF goes through the same steps as a web page. PDFs were tried on a few papers but were not part of the benchmark.
+
 An overloaded server is handled separately. Gemini sometimes cuts a reply off halfway when it is busy, so TopicJump keeps the topics it already has, asks again once, and then switches to Gemini 3.1 Flash-Lite. The panel shows which model answered. That backup model was not part of the benchmark.
 
 ## Try it
@@ -73,6 +75,8 @@ npm run build
 3. Open any article and click the TopicJump icon.
 4. In **Settings**, add a [Gemini](https://aistudio.google.com/apikey) or [Anthropic](https://platform.claude.com/) API key, then click **Map this page**.
 
+For a PDF, click the icon and then **Open in PDF reader**. For a PDF on your computer, use **Open a PDF file** in the reader.
+
 To see the retry on purpose, tick **Demo: break the first reply** in Settings. It swaps a made-up quote and an invalid type into the first reply, after the model has answered.
 
 To run the tests and the benchmark:
@@ -87,9 +91,10 @@ The benchmark reads keys from a `.env` file. Copy `.env.example` to create it. A
 ## Privacy
 
 - Page text is sent to the model you picked, and only when you click **Map this page**.
+- PDFs are opened inside your browser. Only their text is sent, and only when you map them.
 - Keys are stored in the browser's extension storage, where web pages and content scripts can't read them. They are not encrypted on disk.
 - The extension can only read a page after you click its icon there. It has no access to your other tabs.
 
 ## Not supported yet
 
-PDFs, text inside iframes, pages longer than about 240,000 characters (the rest is left out, and the panel says so), and use without an API key.
+Scanned or password-protected PDFs, text inside iframes, pages longer than about 240,000 characters (the rest is left out, and the panel says so), and use without an API key.

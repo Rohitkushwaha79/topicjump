@@ -7,6 +7,8 @@ export interface PageData {
   headings: { blockId: string; text: string; level: number }[];
   /** True when the page was longer than the limit and its end was left out. */
   truncated: boolean;
+  /** The tab shows a PDF in the browser's own viewer, which extensions can't read. */
+  isPdf?: boolean;
 }
 
 export interface Topic {

@@ -5,9 +5,12 @@ import { crc32, deflateSync } from "node:zlib";
 rmSync("dist", { recursive: true, force: true });
 mkdirSync("dist", { recursive: true });
 const common = { bundle: true, target: "chrome123", platform: "browser", legalComments: "none", logLevel: "info", outdir: "dist" };
-await build({ ...common, format: "esm", entryPoints: { background: "src/background.ts", panel: "src/panel/panel.ts" } });
+await build({ ...common, format: "esm", entryPoints: { background: "src/background.ts", panel: "src/panel/panel.ts", reader: "src/reader/reader.ts" } });
 await build({ ...common, format: "iife", entryPoints: { content: "src/content/content.ts" } });
-for (const f of ["manifest.json", "panel/panel.html", "panel/panel.css"]) cpSync(`src/${f}`, `dist/${f.split("/").pop()}`);
+for (const f of ["manifest.json", "panel/panel.html", "panel/panel.css", "reader/reader.html", "reader/reader.css"]) cpSync(`src/${f}`, `dist/${f.split("/").pop()}`);
+const pdfjs = "node_modules/pdfjs-dist";
+cpSync(`${pdfjs}/legacy/build/pdf.worker.min.mjs`, "dist/pdf.worker.min.mjs");
+for (const f of ["cmaps", "standard_fonts", "wasm", "iccs", "LICENSE"]) cpSync(`${pdfjs}/${f}`, `dist/pdfjs/${f}`, { recursive: true });
 for (const size of [16, 48, 128]) writeFileSync(`dist/icon${size}.png`, icon(size));
 
 // Icon: three outline lines on a teal square, the middle one highlighted.

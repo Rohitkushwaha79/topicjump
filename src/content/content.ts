@@ -1,85 +1,39 @@
-import { normalize, normalizeWithMap } from "../shared/text.ts";
-import { extractPage, type Extraction, type LiveBlock } from "./extract.ts";
+import { extractPage } from "./extract.ts";
+import { createJumper } from "./jump.ts";
 
-declare global { interface Window { __topicJumpLoaded?: boolean } }
+const PDF_CHUNK = 8 * 2 ** 20; // messages between parts of an extension are limited to 64 MB
 
-const HIGHLIGHT = "topicjump";
-let current: Extraction | null = null;
-let home: { el: Element; top: number } | null = null;
-let lastJumpTop: number | null = null;
+const jumper = createJumper(() => extractPage(document, location.href));
+const isPdf = document.contentType === "application/pdf" || document.querySelector("body > embed[type='application/pdf']") !== null;
+let pdf: Promise<Uint8Array> | null = null;
 
-const extract = (): Extraction => (current = extractPage(document, location.href));
-
-/** Maps a quote back onto the live text nodes, even when it spans links or bold text. */
-function findRange(block: LiveBlock, quote: string): Range | null {
-  if (!block.nodes.every((n) => n.isConnected)) return null;
-  const { text, map } = normalizeWithMap(block.nodes.map((n) => n.data).join(""));
-  const q = normalize(quote);
-  const at = q ? text.indexOf(q) : -1;
-  if (at < 0) return null;
-  const position = (offset: number): [Text, number] => {
-    for (const n of block.nodes) {
-      if (offset < n.data.length) return [n, offset];
-      offset -= n.data.length;
-    }
-    throw new Error("offset outside block");
-  };
-  const range = document.createRange();
-  range.setStart(...position(map[at]!));
-  const [endNode, endOffset] = position(map[at + q.length - 1]!);
-  range.setEnd(endNode, endOffset + 1);
-  return range;
+async function download(cache: RequestCache): Promise<Uint8Array> {
+  const res = await fetch(location.href, { cache });
+  if (!res.ok) throw new Error(`the site answered ${res.status}`);
+  return new Uint8Array(await res.arrayBuffer());
 }
 
-function locate(blockId: string, quote: string): Range | null {
-  const search = (e: Extraction) => {
-    const preferred = e.live.find((b) => b.id === blockId);
-    for (const b of preferred ? [preferred, ...e.live] : e.live) {
-      const range = findRange(b, quote);
-      if (range) return range;
-    }
-    return null;
-  };
-  // Pages that re-render replace their text nodes, so look again before giving up.
-  return (current && search(current)) || search(extract());
-}
-
-/** The element that scrolls this text: usually the page itself, but many apps scroll an inner panel. */
-function scrollerOf(el: Element): Element {
-  for (let p = el.parentElement; p && p !== document.body && p !== document.documentElement; p = p.parentElement) {
-    if (p.scrollHeight > p.clientHeight + 1 && p.clientHeight > innerHeight / 2 && /auto|scroll/.test(getComputedStyle(p).overflowY)) return p;
+/** The browser's PDF viewer can't be read, but this page may load its own file again (usually from the cache). */
+async function pdfChunk(offset: number): Promise<{ size: number; data: string } | { error: string }> {
+  try {
+    pdf ??= download("default").then((bytes) => (bytes.length ? bytes : download("reload"))); // the cached copy can be empty
+    const bytes = await pdf;
+    let binary = "";
+    const end = Math.min(bytes.length, offset + PDF_CHUNK);
+    for (let i = offset; i < end; i += 0x8000) binary += String.fromCharCode(...bytes.subarray(i, Math.min(end, i + 0x8000)));
+    return { size: bytes.length, data: btoa(binary) };
+  } catch (e) {
+    pdf = null;
+    return { error: (e as Error).message };
   }
-  return document.scrollingElement ?? document.documentElement;
 }
 
-function jump(blockId: string, quote: string): boolean {
-  const range = locate(blockId, quote);
-  if (!range) return false;
-  const el = range.startContainer.parentElement!;
-  const scroller = scrollerOf(el);
-  // Remember where the reader was, but not the spot a previous jump took them to.
-  if (!home || home.el !== scroller || (lastJumpTop !== null && Math.abs(scroller.scrollTop - lastJumpTop) > 200)) {
-    home = { el: scroller, top: scroller.scrollTop };
-  }
-  for (let d = el.closest("details"); d; d = d.parentElement?.closest("details") ?? null) d.open = true;
-  CSS.highlights.set(HIGHLIGHT, new Highlight(range));
-  el.scrollIntoView({ block: "center", behavior: "instant" }); // also scrolls any smaller scroll areas inside
-  scroller.scrollBy({ top: range.getBoundingClientRect().top - innerHeight / 3, behavior: "instant" });
-  lastJumpTop = scroller.scrollTop;
-  return true;
-}
-
-if (!window.__topicJumpLoaded) {
-  window.__topicJumpLoaded = true;
-  chrome.runtime.onMessage.addListener((msg, _sender, reply) => {
-    if (msg.type === "extract") reply(extract().page);
-    else if (msg.type === "address") reply(location.href);
-    else if (msg.type === "jump") reply({ ok: jump(msg.blockId, msg.quote) });
-    else if (msg.type === "return") {
-      CSS.highlights.delete(HIGHLIGHT);
-      home?.el.scrollTo({ top: home.top, behavior: "instant" });
-      home = lastJumpTop = null;
-      reply({ ok: true });
-    }
-  });
-}
+// The panel injects this file only when no earlier copy answers, so there is never more than one listener.
+chrome.runtime.onMessage.addListener((msg, _sender, reply) => {
+  if (msg.type === "extract") reply({ ...jumper.read().page, isPdf });
+  else if (msg.type === "address") reply(location.href);
+  else if (msg.type === "jump") reply({ ok: jumper.jump(msg.blockId, msg.quote) });
+  else if (msg.type === "return") { jumper.goBack(); reply({ ok: true }); }
+  else if (msg.type === "pdf") { void pdfChunk(msg.offset).then(reply); return true; }
+  return undefined;
+});

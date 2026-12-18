@@ -4,7 +4,7 @@ import type { PageData } from "../shared/types.ts";
 export interface LiveBlock { id: string; tag: string; text: string; nodes: Text[] }
 export interface Extraction { page: PageData; live: LiveBlock[] }
 
-const MAX_CHARS = 240_000;
+export const MAX_CHARS = 240_000;
 
 const BLOCK_TAGS = new Set(("ADDRESS ARTICLE ASIDE BLOCKQUOTE BODY CAPTION DD DETAILS DIV DL DT FIELDSET FIGCAPTION FIGURE FOOTER FORM " +
   "H1 H2 H3 H4 H5 H6 HEADER HR LI MAIN NAV OL P PRE SECTION SUMMARY TABLE TBODY TD TFOOT TH THEAD TR UL").split(" "));

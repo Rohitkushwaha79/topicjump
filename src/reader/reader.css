@@ -1,0 +1,21 @@
+:root { color-scheme: light dark; --bg: light-dark(#e9eae6, #1b1e21); --text: light-dark(#1d2023, #e9eaec); --line: light-dark(#d3d6d1, #31353a); --accent: light-dark(#0b5f59, #6fd0c5); }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.45 system-ui, sans-serif; }
+header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; gap: 16px; padding: 8px 16px; border-bottom: 1px solid var(--line); background: var(--bg); }
+#title { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.file { position: relative; padding: 5px 12px; border: 1px solid var(--line); border-radius: 6px; cursor: pointer; white-space: nowrap; }
+.file:focus-within { outline: 2px solid var(--accent); outline-offset: 1px; }
+.file input { position: absolute; inset: 0; width: 100%; opacity: 0; cursor: pointer; }
+#status { margin: 0; padding: 12px 16px; text-align: center; }
+#status:empty { display: none; }
+#pages { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 12px 16px; }
+
+.page { position: relative; flex: none; background: #fff; box-shadow: 0 1px 3px rgb(0 0 0 / .25); }
+.page canvas { display: block; width: 100%; height: 100%; }
+
+/* Invisible text placed over the drawn page. Sizes and transforms are set by PDF.js through these variables. */
+.textLayer { position: absolute; inset: 0; overflow: clip; line-height: 1; text-align: initial; text-size-adjust: none; forced-color-adjust: none; transform-origin: 0 0; --min-font-size: 1; --text-scale-factor: calc(var(--total-scale-factor) * var(--min-font-size)); --min-font-size-inv: calc(1 / var(--min-font-size)); }
+.textLayer :is(span, br) { position: absolute; color: transparent; white-space: pre; cursor: text; transform-origin: 0% 0%; }
+.textLayer > * { --font-height: 0; --scale-x: 1; --rotate: 0deg; font-size: calc(var(--text-scale-factor) * var(--font-height)); transform: rotate(var(--rotate)) scaleX(var(--scale-x)) scale(var(--min-font-size-inv)); }
+.textLayer ::selection { background: rgb(0 90 200 / .3); color: transparent; }
+::highlight(topicjump) { background-color: rgb(255 208 0 / .5); color: transparent; }
