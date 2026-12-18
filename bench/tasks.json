@@ -1,0 +1,42 @@
+[
+  { "page": "irs-deductions", "type": "Tax guidance, no headings", "questions": [
+    { "q": "Who can't take the standard deduction?", "accept": ["b3", "b4", "b5", "b6", "b7"] },
+    { "q": "When should I itemize instead?", "accept": ["b8"] },
+    { "q": "Who may get an additional standard deduction?", "accept": ["b2"] } ] },
+  { "page": "ftc-cooling-off", "type": "Consumer advice", "questions": [
+    { "q": "What is the deadline to cancel?", "accept": ["b29"] },
+    { "q": "Which sales can't be cancelled?", "accept": ["b11", "b13", "b14", "b16", "b18", "b21", "b22"] },
+    { "q": "How do I actually cancel?", "accept": ["b35", "b36", "b37"] } ] },
+  { "page": "govuk-refunds", "type": "Policy for businesses", "questions": [
+    { "q": "How long do online customers have to cancel?", "accept": ["b14"] },
+    { "q": "When is a refund not required?", "accept": ["b7", "b8", "b9", "b10", "b11"] },
+    { "q": "Who must prove an item was faulty after 6 months?", "accept": ["b30", "b31"] } ] },
+  { "page": "github-terms", "type": "Long legal terms", "questions": [
+    { "q": "Can I get a refund for a partly used month?", "accept": ["b192"] },
+    { "q": "What happens to my content after I cancel?", "accept": ["b204"] },
+    { "q": "Are my AI inputs used to train models?", "accept": ["b162"] } ] },
+  { "page": "mdn-cors", "type": "Developer documentation", "questions": [
+    { "q": "Why can't my JavaScript see why CORS failed?", "accept": ["b27"] },
+    { "q": "Can I use the * wildcard with credentials?", "accept": ["b73", "b127", "b131"] },
+    { "q": "How long is a preflight response cached?", "accept": ["b93", "b158"] } ] },
+  { "page": "python-errors", "type": "Programming tutorial", "questions": [
+    { "q": "How do I run cleanup code no matter what?", "accept": ["b66", "b76", "b77"] },
+    { "q": "How do I show that one exception caused another?", "accept": ["b51", "b52"] },
+    { "q": "How do I define my own exception?", "accept": ["b59", "b60"] } ] },
+  { "page": "arxiv-mixtral", "type": "Research paper", "questions": [
+    { "q": "How does it compare with Llama 2 70B and GPT-3.5?", "accept": ["b7", "b9", "b47", "b147", "b158", "b198"] },
+    { "q": "What does the efficiency analysis leave out?", "accept": ["b157"] },
+    { "q": "Is it less biased than Llama 2?", "accept": ["b286", "b288", "b289"] } ] },
+  { "page": "wikipedia-dunning-kruger", "type": "Encyclopedia article", "questions": [
+    { "q": "What do most people get wrong about the effect?", "accept": ["b85"] },
+    { "q": "Could it just be a statistical artifact?", "accept": ["b104", "b105"] },
+    { "q": "Why might participants lack a reason to be accurate?", "accept": ["b117"] } ] },
+  { "page": "nasa-climate-evidence", "type": "Science explainer", "questions": [
+    { "q": "What is causing the warming?", "accept": ["b2", "b6", "b13"] },
+    { "q": "How much has sea level risen?", "accept": ["b37"] },
+    { "q": "How much more acidic is the ocean?", "accept": ["b47"] } ] },
+  { "page": "swift-modest-proposal", "type": "Essay, headings only in the title", "questions": [
+    { "q": "What is the actual proposal?", "accept": ["b15", "b16"] },
+    { "q": "What advantages does the author claim?", "accept": ["b26", "b27", "b28", "b29", "b30", "b31", "b32"] },
+    { "q": "What objection and alternatives does the author raise?", "accept": ["b35"] } ] }
+]

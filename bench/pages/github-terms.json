@@ -1,0 +1,1631 @@
+{
+ "license": "CC0 1.0, GitHub",
+ "retrieved": "2026-12-18",
+ "title": "GitHub Terms of Service - GitHub Docs",
+ "url": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+ "truncated": false,
+ "headings": [
+  {
+   "blockId": "b1",
+   "text": "GitHub Terms of Service",
+   "level": 1
+  },
+  {
+   "blockId": "b2",
+   "text": "In this article",
+   "level": 2
+  },
+  {
+   "blockId": "b4",
+   "text": "Summary",
+   "level": 2
+  },
+  {
+   "blockId": "b45",
+   "text": "The GitHub Terms of Service",
+   "level": 2
+  },
+  {
+   "blockId": "b47",
+   "text": "A. Definitions",
+   "level": 2
+  },
+  {
+   "blockId": "b63",
+   "text": "B. Account Terms",
+   "level": 2
+  },
+  {
+   "blockId": "b65",
+   "text": "1. Account Controls",
+   "level": 3
+  },
+  {
+   "blockId": "b68",
+   "text": "2. Required Information",
+   "level": 3
+  },
+  {
+   "blockId": "b70",
+   "text": "3. Account Requirements",
+   "level": 3
+  },
+  {
+   "blockId": "b78",
+   "text": "4. Account Security",
+   "level": 3
+  },
+  {
+   "blockId": "b83",
+   "text": "5. Additional Terms",
+   "level": 3
+  },
+  {
+   "blockId": "b87",
+   "text": "C. Acceptable Use",
+   "level": 2
+  },
+  {
+   "blockId": "b91",
+   "text": "D. User-Generated Content",
+   "level": 2
+  },
+  {
+   "blockId": "b93",
+   "text": "1. Responsibility for User-Generated Content",
+   "level": 3
+  },
+  {
+   "blockId": "b95",
+   "text": "2. GitHub May Remove Content",
+   "level": 3
+  },
+  {
+   "blockId": "b97",
+   "text": "3. Ownership and License Grants",
+   "level": 3
+  },
+  {
+   "blockId": "b100",
+   "text": "4. License Grant to Us",
+   "level": 3
+  },
+  {
+   "blockId": "b102",
+   "text": "5. License Grant to Other Users",
+   "level": 3
+  },
+  {
+   "blockId": "b105",
+   "text": "6. Contributions Under Repository License",
+   "level": 3
+  },
+  {
+   "blockId": "b108",
+   "text": "7. Moral Rights",
+   "level": 3
+  },
+  {
+   "blockId": "b111",
+   "text": "8. Public Repositories and Lawful Access",
+   "level": 3
+  },
+  {
+   "blockId": "b113",
+   "text": "9. Access Reciprocity",
+   "level": 3
+  },
+  {
+   "blockId": "b116",
+   "text": "E. Private Repositories",
+   "level": 2
+  },
+  {
+   "blockId": "b118",
+   "text": "1. Control of Private Repositories",
+   "level": 3
+  },
+  {
+   "blockId": "b120",
+   "text": "2. Confidentiality of Private Repositories",
+   "level": 3
+  },
+  {
+   "blockId": "b122",
+   "text": "3. Access",
+   "level": 3
+  },
+  {
+   "blockId": "b134",
+   "text": "F. Copyright Infringement and DMCA Policy",
+   "level": 2
+  },
+  {
+   "blockId": "b137",
+   "text": "G. Intellectual Property Notice",
+   "level": 2
+  },
+  {
+   "blockId": "b139",
+   "text": "1. GitHub's Rights to Content",
+   "level": 3
+  },
+  {
+   "blockId": "b141",
+   "text": "2. GitHub Trademarks and Logos",
+   "level": 3
+  },
+  {
+   "blockId": "b143",
+   "text": "3. License to GitHub Policies",
+   "level": 3
+  },
+  {
+   "blockId": "b145",
+   "text": "H. API Terms",
+   "level": 2
+  },
+  {
+   "blockId": "b152",
+   "text": "I. GitHub Additional Product Terms",
+   "level": 2
+  },
+  {
+   "blockId": "b155",
+   "text": "J. AI Features, Training, and Your Data",
+   "level": 2
+  },
+  {
+   "blockId": "b156",
+   "text": "1. Applicability",
+   "level": 3
+  },
+  {
+   "blockId": "b158",
+   "text": "2. Ownership",
+   "level": 3
+  },
+  {
+   "blockId": "b161",
+   "text": "3. Development and Improvement Using Your Input and Output",
+   "level": 3
+  },
+  {
+   "blockId": "b166",
+   "text": "4. Disclaimers",
+   "level": 3
+  },
+  {
+   "blockId": "b169",
+   "text": "5. Your Responsibility and Indemnity",
+   "level": 3
+  },
+  {
+   "blockId": "b172",
+   "text": "K. Beta Previews",
+   "level": 2
+  },
+  {
+   "blockId": "b174",
+   "text": "1. Subject to Change",
+   "level": 3
+  },
+  {
+   "blockId": "b176",
+   "text": "2. Confidentiality",
+   "level": 3
+  },
+  {
+   "blockId": "b180",
+   "text": "3. Feedback",
+   "level": 3
+  },
+  {
+   "blockId": "b182",
+   "text": "L. Payment",
+   "level": 2
+  },
+  {
+   "blockId": "b184",
+   "text": "1. Pricing",
+   "level": 3
+  },
+  {
+   "blockId": "b186",
+   "text": "2. Upgrades, Downgrades, and Changes",
+   "level": 3
+  },
+  {
+   "blockId": "b191",
+   "text": "3. Billing Schedule; No Refunds",
+   "level": 3
+  },
+  {
+   "blockId": "b195",
+   "text": "4. Authorization",
+   "level": 3
+  },
+  {
+   "blockId": "b197",
+   "text": "5. Responsibility for Payment",
+   "level": 3
+  },
+  {
+   "blockId": "b199",
+   "text": "M. Cancellation and Termination",
+   "level": 2
+  },
+  {
+   "blockId": "b201",
+   "text": "1. Account Cancellation",
+   "level": 3
+  },
+  {
+   "blockId": "b203",
+   "text": "2. Upon Cancellation",
+   "level": 3
+  },
+  {
+   "blockId": "b207",
+   "text": "3. GitHub May Terminate",
+   "level": 3
+  },
+  {
+   "blockId": "b209",
+   "text": "4. Survival",
+   "level": 3
+  },
+  {
+   "blockId": "b211",
+   "text": "N. Communications with GitHub",
+   "level": 2
+  },
+  {
+   "blockId": "b213",
+   "text": "1. Electronic Communication Required",
+   "level": 3
+  },
+  {
+   "blockId": "b215",
+   "text": "2. Legal Notice to GitHub Must Be in Writing",
+   "level": 3
+  },
+  {
+   "blockId": "b217",
+   "text": "3. No Phone Support",
+   "level": 3
+  },
+  {
+   "blockId": "b219",
+   "text": "O. Disclaimer of Warranties",
+   "level": 2
+  },
+  {
+   "blockId": "b223",
+   "text": "P. Limitation of Liability",
+   "level": 2
+  },
+  {
+   "blockId": "b235",
+   "text": "Q. Release and Indemnification",
+   "level": 2
+  },
+  {
+   "blockId": "b239",
+   "text": "R. Changes to These Terms",
+   "level": 2
+  },
+  {
+   "blockId": "b243",
+   "text": "S. Miscellaneous",
+   "level": 2
+  },
+  {
+   "blockId": "b244",
+   "text": "1. Governing Law",
+   "level": 3
+  },
+  {
+   "blockId": "b246",
+   "text": "2. Non-Assignability",
+   "level": 3
+  },
+  {
+   "blockId": "b248",
+   "text": "3. Section Headings and Summaries",
+   "level": 3
+  },
+  {
+   "blockId": "b250",
+   "text": "4. Severability, No Waiver, and Survival",
+   "level": 3
+  },
+  {
+   "blockId": "b252",
+   "text": "5. Amendments; Complete Agreement",
+   "level": 3
+  },
+  {
+   "blockId": "b254",
+   "text": "6. Questions",
+   "level": 3
+  }
+ ],
+ "blocks": [
+  {
+   "id": "b1",
+   "tag": "h1",
+   "text": "GitHub Terms of Service"
+  },
+  {
+   "id": "b2",
+   "tag": "h2",
+   "text": "In this article"
+  },
+  {
+   "id": "b3",
+   "tag": "p",
+   "text": "Thank you for using GitHub! We're happy you're here. Please read this Terms of Service agreement carefully before accessing or using GitHub. Because it is such an important contract between us and our users, we have tried to make it as clear as possible. For your convenience, we have presented these terms in a short non-binding summary followed by the full legal terms."
+  },
+  {
+   "id": "b4",
+   "tag": "h2",
+   "text": "Summary"
+  },
+  {
+   "id": "b5",
+   "tag": "th",
+   "text": "Section"
+  },
+  {
+   "id": "b6",
+   "tag": "th",
+   "text": "What can you find there?"
+  },
+  {
+   "id": "b7",
+   "tag": "td",
+   "text": "A. Definitions"
+  },
+  {
+   "id": "b8",
+   "tag": "td",
+   "text": "Some basic terms, defined in a way that will help you understand this agreement. Refer back up to this section for clarification."
+  },
+  {
+   "id": "b9",
+   "tag": "td",
+   "text": "B. Account Terms"
+  },
+  {
+   "id": "b10",
+   "tag": "td",
+   "text": "These are the basic requirements of having an Account on GitHub."
+  },
+  {
+   "id": "b11",
+   "tag": "td",
+   "text": "C. Acceptable Use"
+  },
+  {
+   "id": "b12",
+   "tag": "td",
+   "text": "These are the basic rules you must follow when using your GitHub Account."
+  },
+  {
+   "id": "b13",
+   "tag": "td",
+   "text": "D. User-Generated Content"
+  },
+  {
+   "id": "b14",
+   "tag": "td",
+   "text": "You own the content you post on GitHub. However, you have some responsibilities regarding it, and we ask you to grant us some rights so we can provide services to you."
+  },
+  {
+   "id": "b15",
+   "tag": "td",
+   "text": "E. Private Repositories"
+  },
+  {
+   "id": "b16",
+   "tag": "td",
+   "text": "This section talks about how GitHub will treat content you post in private repositories."
+  },
+  {
+   "id": "b17",
+   "tag": "td",
+   "text": "F. Copyright & DMCA Policy"
+  },
+  {
+   "id": "b18",
+   "tag": "td",
+   "text": "This section talks about how GitHub will respond if you believe someone is infringing your copyrights on GitHub."
+  },
+  {
+   "id": "b19",
+   "tag": "td",
+   "text": "G. Intellectual Property Notice"
+  },
+  {
+   "id": "b20",
+   "tag": "td",
+   "text": "This describes GitHub's rights in the website and service."
+  },
+  {
+   "id": "b21",
+   "tag": "td",
+   "text": "H. API Terms"
+  },
+  {
+   "id": "b22",
+   "tag": "td",
+   "text": "These are the rules for using GitHub's APIs, whether you are using the API for development or data collection."
+  },
+  {
+   "id": "b23",
+   "tag": "td",
+   "text": "I. Additional Product Terms"
+  },
+  {
+   "id": "b24",
+   "tag": "td",
+   "text": "We have a few specific rules for GitHub's features and products."
+  },
+  {
+   "id": "b25",
+   "tag": "td",
+   "text": "J. AI Features, Training, and Your Data"
+  },
+  {
+   "id": "b26",
+   "tag": "td",
+   "text": "These are the terms that apply to GitHub Copilot and other AI features, including how your data may be used for development and improvement of the artificial intelligence and machine learning models, and the controls available to you."
+  },
+  {
+   "id": "b27",
+   "tag": "td",
+   "text": "K. Beta Previews"
+  },
+  {
+   "id": "b28",
+   "tag": "td",
+   "text": "These are some of the additional terms that apply to GitHub's features that are still in development."
+  },
+  {
+   "id": "b29",
+   "tag": "td",
+   "text": "L. Payment"
+  },
+  {
+   "id": "b30",
+   "tag": "td",
+   "text": "You are responsible for payment. We are responsible for billing you accurately."
+  },
+  {
+   "id": "b31",
+   "tag": "td",
+   "text": "M. Cancellation and Termination"
+  },
+  {
+   "id": "b32",
+   "tag": "td",
+   "text": "You may cancel this agreement and close your Account at any time."
+  },
+  {
+   "id": "b33",
+   "tag": "td",
+   "text": "N. Communications with GitHub"
+  },
+  {
+   "id": "b34",
+   "tag": "td",
+   "text": "We only use email and other electronic means to stay in touch with our users. We do not provide phone support."
+  },
+  {
+   "id": "b35",
+   "tag": "td",
+   "text": "O. Disclaimer of Warranties"
+  },
+  {
+   "id": "b36",
+   "tag": "td",
+   "text": "We provide our service as is, and we make no promises or guarantees about this service. Please read this section carefully; you should understand what to expect."
+  },
+  {
+   "id": "b37",
+   "tag": "td",
+   "text": "P. Limitation of Liability"
+  },
+  {
+   "id": "b38",
+   "tag": "td",
+   "text": "We will not be liable for damages or losses arising from your use or inability to use the service or otherwise arising under this agreement. Please read this section carefully; it limits our obligations to you."
+  },
+  {
+   "id": "b39",
+   "tag": "td",
+   "text": "Q. Release and Indemnification"
+  },
+  {
+   "id": "b40",
+   "tag": "td",
+   "text": "You are fully responsible for your use of the service."
+  },
+  {
+   "id": "b41",
+   "tag": "td",
+   "text": "R. Changes to these Terms of Service"
+  },
+  {
+   "id": "b42",
+   "tag": "td",
+   "text": "We may modify this agreement, but we will give you 30 days' notice of material changes."
+  },
+  {
+   "id": "b43",
+   "tag": "td",
+   "text": "S. Miscellaneous"
+  },
+  {
+   "id": "b44",
+   "tag": "td",
+   "text": "Please see this section for legal details including our choice of law."
+  },
+  {
+   "id": "b45",
+   "tag": "h2",
+   "text": "The GitHub Terms of Service"
+  },
+  {
+   "id": "b46",
+   "tag": "p",
+   "text": "Effective date: April 27, 2026"
+  },
+  {
+   "id": "b47",
+   "tag": "h2",
+   "text": "A. Definitions"
+  },
+  {
+   "id": "b48",
+   "tag": "p",
+   "text": "Short version: We use these basic terms throughout the agreement, and they have specific meanings. You should know what we mean when we use each of the terms. There's not going to be a test on it, but it's still useful information."
+  },
+  {
+   "id": "b49",
+   "tag": "p",
+   "text": "An \"Account\" represents your legal relationship with GitHub. A “Personal Account” represents an individual User’s authorization to log in to and use the Service and serves as a User’s identity on GitHub. “Organizations” are shared workspaces that may be associated with a single entity or with one or more Users where multiple Users can collaborate across many projects at once. A Personal Account can be a member of any number of Organizations."
+  },
+  {
+   "id": "b50",
+   "tag": "p",
+   "text": "The “Agreement” refers, collectively, to all the terms, conditions, notices contained or referenced in this document (the “Terms of Service” or the \"Terms\") and all other operating rules, policies (including the GitHub Privacy Statement, available at github.com/site/privacy) and procedures that we may publish from time to time on the Website. Most of our site policies are available at docs.github.com/categories/site-policy."
+  },
+  {
+   "id": "b51",
+   "tag": "p",
+   "text": "\"AI Feature\" means any feature of GitHub or our Affiliates that uses machine learning or artificial intelligence to generate Output, including GitHub Copilot, Copilot Autofix, and any other feature identified as using machine learning or artificial intelligence in our documentation."
+  },
+  {
+   "id": "b52",
+   "tag": "p",
+   "text": "“Affiliate” means any entity that directly or indirectly controls, is controlled by, or is under common control with a party, where \"control\" means having more than fifty percent (50%) ownership or the right to direct the management of the entity. For the avoidance of doubt, Microsoft is an Affiliate of GitHub."
+  },
+  {
+   "id": "b53",
+   "tag": "p",
+   "text": "\"Beta Previews\" mean software, services, or features identified as alpha, beta, preview, early access, or evaluation, or words or phrases with similar meanings."
+  },
+  {
+   "id": "b54",
+   "tag": "p",
+   "text": "\"Content\" means code, text, data, documentation, images, graphics, software, packages, and other materials made available through the Service."
+  },
+  {
+   "id": "b55",
+   "tag": "p",
+   "text": "“GitHub,” “We,” and “Us” refer to GitHub, Inc., as well as our directors, subsidiaries, contractors, licensors, officers, agents, and employees."
+  },
+  {
+   "id": "b56",
+   "tag": "p",
+   "text": "“Input” means any content or context provided to an AI Feature, including prompts, attachments, code in your workspace, and conversation history."
+  },
+  {
+   "id": "b57",
+   "tag": "p",
+   "text": "\"Output\" means responses and suggestions, including code or other material, generated by an AI Feature."
+  },
+  {
+   "id": "b58",
+   "tag": "p",
+   "text": "The “Service” refers to the applications, software, products, and services provided by GitHub, including through the Website and any Beta Previews."
+  },
+  {
+   "id": "b59",
+   "tag": "p",
+   "text": "“User,” “You,” and “Your” refer to the individual person, company, or organization that has visited or is using the Website or Service; that accesses or uses any part of the Account; or that directs the use of the Account in the performance of its functions. A User must be at least 13 years of age. Special terms may apply for business or government Accounts (See Section B(5): Additional Terms)."
+  },
+  {
+   "id": "b60",
+   "tag": "p",
+   "text": "\"User-Generated Content\" means Content that you or other users upload, submit, or create through the Service."
+  },
+  {
+   "id": "b61",
+   "tag": "p",
+   "text": "The “Website” refers to GitHub’s website located at github.com, and all content, services, and products provided by GitHub at or through the Website. It also refers to GitHub-owned subdomains of github.com, such as education.github.com and pages.github.com. These Terms also govern GitHub’s conference websites, such as githubuniverse.com, and product websites, such as electronjs.org. Occasionally, websites owned by GitHub may provide different or additional terms of service. If those additional terms conflict with this Agreement, the more specific terms apply to the relevant page or service."
+  },
+  {
+   "id": "b62",
+   "tag": "p",
+   "text": "\"Your Content\" means User-Generated Content that you upload, submit, or create, including your modifications to Content you have forked or cloned. It does not include the underlying Content created by others."
+  },
+  {
+   "id": "b63",
+   "tag": "h2",
+   "text": "B. Account Terms"
+  },
+  {
+   "id": "b64",
+   "tag": "p",
+   "text": "Short version: Personal Accounts and Organizations have different administrative controls; a human must create your Account; you must be 13 or over; you must provide a valid email address; and you may not have more than one free Account. You alone are responsible for your Account and anything that happens while you are signed in to or using your Account. You are responsible for keeping your Account secure."
+  },
+  {
+   "id": "b65",
+   "tag": "h3",
+   "text": "1. Account Controls"
+  },
+  {
+   "id": "b66",
+   "tag": "p",
+   "text": "Users. Subject to these Terms, you retain ultimate administrative control over your Personal Account and the Content within it."
+  },
+  {
+   "id": "b67",
+   "tag": "p",
+   "text": "Organizations. The \"owner\" of an Organization that was created under these Terms has ultimate administrative control over that Organization and the Content within it. Within the Service, an owner can manage User access to the Organization’s data and projects. An Organization may have multiple owners, but there must be at least one Personal Account designated as an owner of an Organization. If you are the owner of an Organization under these Terms, we consider you responsible for the actions that are performed on or through that Organization."
+  },
+  {
+   "id": "b68",
+   "tag": "h3",
+   "text": "2. Required Information"
+  },
+  {
+   "id": "b69",
+   "tag": "p",
+   "text": "You must provide a valid email address in order to complete the signup process. Any other information requested, such as your real name, is optional, unless you are accepting these terms on behalf of a legal entity (in which case we need more information about the legal entity) or if you opt for a paid Account, in which case additional information will be necessary for billing purposes."
+  },
+  {
+   "id": "b70",
+   "tag": "h3",
+   "text": "3. Account Requirements"
+  },
+  {
+   "id": "b71",
+   "tag": "p",
+   "text": "We have a few simple rules for Accounts on GitHub's Service."
+  },
+  {
+   "id": "b72",
+   "tag": "li",
+   "text": "You must be a human to create an Account. Accounts registered by \"bots\" or other automated methods are not permitted. We do permit machine accounts:"
+  },
+  {
+   "id": "b73",
+   "tag": "li",
+   "text": "A machine account is an Account set up by an individual human who accepts the Terms on behalf of the Account, provides a valid email address, and is responsible for its actions. A machine account is used exclusively for performing automated tasks. Multiple users may direct the actions of a machine account, but the owner of the Account is ultimately responsible for the machine's actions. You may maintain no more than one free machine account in addition to your free Personal Account."
+  },
+  {
+   "id": "b74",
+   "tag": "li",
+   "text": "One person or legal entity may maintain no more than one free Account (if you choose to control a machine account as well, that's fine, but it can only be used for running a machine)."
+  },
+  {
+   "id": "b75",
+   "tag": "li",
+   "text": "You must be age 13 or older. While we are thrilled to see brilliant young coders get excited by learning to program, we must comply with United States law. GitHub does not target our Service to children under 13, and we do not permit any Users under 13 on our Service. If we learn of any User under the age of 13, we will terminate that User’s Account immediately. If you are a resident of a country outside the United States, your country’s minimum age may be older; in such a case, you are responsible for complying with your country’s laws."
+  },
+  {
+   "id": "b76",
+   "tag": "li",
+   "text": "Your login may only be used by one person — i.e., a single login may not be shared by multiple people. A paid Organization may only provide access to as many Personal Accounts as your subscription allows."
+  },
+  {
+   "id": "b77",
+   "tag": "li",
+   "text": "You may not use GitHub in violation of export control or sanctions laws of the United States or any other applicable jurisdiction. You may not use GitHub if you are or are working on behalf of a Specially Designated National (SDN) or a person subject to similar blocking or denied party prohibitions administered by a U.S. government agency. GitHub may allow persons in certain sanctioned countries or territories to access certain GitHub services pursuant to U.S. government authorizations. For more information, please see our Export Controls policy."
+  },
+  {
+   "id": "b78",
+   "tag": "h3",
+   "text": "4. Account Security"
+  },
+  {
+   "id": "b79",
+   "tag": "p",
+   "text": "You are responsible for keeping your Account secure while you use our Service. We offer tools such as two-factor authentication to help you maintain your Account's security, but the content of your Account and its security are up to you."
+  },
+  {
+   "id": "b80",
+   "tag": "li",
+   "text": "You are responsible for all content posted and activity that occurs under your Account (even when content is posted by others who have Accounts under your Account)."
+  },
+  {
+   "id": "b81",
+   "tag": "li",
+   "text": "You are responsible for maintaining the security of your Account and password. GitHub cannot and will not be liable for any loss or damage from your failure to comply with this security obligation."
+  },
+  {
+   "id": "b82",
+   "tag": "li",
+   "text": "You will promptly notify GitHub by contacting us through the GitHub Support portal if you become aware of any unauthorized use of, or access to, our Service through your Account, including any unauthorized use of your password or Account."
+  },
+  {
+   "id": "b83",
+   "tag": "h3",
+   "text": "5. Additional Terms"
+  },
+  {
+   "id": "b84",
+   "tag": "p",
+   "text": "In some situations, third parties' terms may apply to your use of GitHub. For example, you may be a member of an organization on GitHub with its own terms or license agreements; you may download an application that integrates with GitHub; or you may use GitHub to authenticate to another service. Please be aware that while these Terms are our full agreement with you, other parties' terms govern their relationships with you."
+  },
+  {
+   "id": "b85",
+   "tag": "p",
+   "text": "If you are a government User or otherwise accessing or using any GitHub Service in a government capacity, this Government Amendment to GitHub Terms of Service applies to you, and you agree to its provisions."
+  },
+  {
+   "id": "b86",
+   "tag": "p",
+   "text": "If you have signed up for GitHub Enterprise Cloud, the Enterprise Cloud Addendum applies to you, and you agree to its provisions."
+  },
+  {
+   "id": "b87",
+   "tag": "h2",
+   "text": "C. Acceptable Use"
+  },
+  {
+   "id": "b88",
+   "tag": "p",
+   "text": "Short version: GitHub hosts a wide variety of collaborative projects from all over the world, and that collaboration only works when our users are able to work together in good faith. While using the service, you must follow the terms of this section, which include some restrictions on content you can post, conduct on the service, and other limitations. In short, be excellent to each other."
+  },
+  {
+   "id": "b89",
+   "tag": "p",
+   "text": "Your use of the Website and Service must not violate any applicable laws, including copyright or trademark laws, export control or sanctions laws, or other laws in your jurisdiction. You are responsible for making sure that your use of the Service is in compliance with laws and any applicable regulations."
+  },
+  {
+   "id": "b90",
+   "tag": "p",
+   "text": "You agree that you will not under any circumstances violate our Acceptable Use Policies or Community Guidelines."
+  },
+  {
+   "id": "b91",
+   "tag": "h2",
+   "text": "D. User-Generated Content"
+  },
+  {
+   "id": "b92",
+   "tag": "p",
+   "text": "Short version: You own content you create, but you allow us certain rights to it, so that we can display and share the content you post. You still have control over your content, and responsibility for it, and the rights you grant us are limited to those we need to provide the service. We have the right to remove content or close Accounts if we need to."
+  },
+  {
+   "id": "b93",
+   "tag": "h3",
+   "text": "1. Responsibility for User-Generated Content"
+  },
+  {
+   "id": "b94",
+   "tag": "p",
+   "text": "You are responsible for Your Content and any harm resulting from it. This includes Content you post, upload, or make available through the Service. We are not responsible for any public display or misuse of Your Content."
+  },
+  {
+   "id": "b95",
+   "tag": "h3",
+   "text": "2. GitHub May Remove Content"
+  },
+  {
+   "id": "b96",
+   "tag": "p",
+   "text": "We may refuse or remove User-Generated Content that violates applicable law or our terms and policies. We access private repositories only as described in Section E. Content displayed on GitHub Mobile may be subject to app store terms."
+  },
+  {
+   "id": "b97",
+   "tag": "h3",
+   "text": "3. Ownership and License Grants"
+  },
+  {
+   "id": "b98",
+   "tag": "p",
+   "text": "You own Your Content. If you post Content you did not create, you are responsible for ensuring you have the right to post it and for complying with any applicable licenses."
+  },
+  {
+   "id": "b99",
+   "tag": "p",
+   "text": "You grant us and other Users the licenses in Sections D.4–D.8. These licenses apply to Your Content. If Your Content already includes a license granting us the permissions we need, no additional license is required. You will not receive payment for these rights. These licenses end when you remove Your Content, unless other Users have forked it."
+  },
+  {
+   "id": "b100",
+   "tag": "h3",
+   "text": "4. License Grant to Us"
+  },
+  {
+   "id": "b101",
+   "tag": "p",
+   "text": "You grant GitHub and our Affiliates the right to store, host, archive, parse, display, and make copies of Your Content as necessary to provide, develop, and improve the Service, including by training AI Features, and for the purpose of training, developing, and improving artificial intelligence and machine learning models and technologies of our Affiliates. This license includes the right to do things like copy it to our database and make backups; show it to you and other Users; parse it into a search index or otherwise analyze it on our servers; share it with other Users; and perform it, in case Your Content is something like music or video. For the avoidance of doubt, use of Your Content to develop, train, and improve artificial intelligence and machine learning models and technologies of GitHub and our Affiliates is within the scope of this license and does not constitute a sale or other restricted transfer of Your Content."
+  },
+  {
+   "id": "b102",
+   "tag": "h3",
+   "text": "5. License Grant to Other Users"
+  },
+  {
+   "id": "b103",
+   "tag": "p",
+   "text": "Your Content that you post publicly, including issues, comments, and contributions to other Users' repositories, may be viewed by others. By setting your repositories to be viewed publicly, you agree to allow others to view and \"fork\" your repositories (this means that others may make their own copies within the Service in repositories they control)."
+  },
+  {
+   "id": "b104",
+   "tag": "p",
+   "text": "By making a repository public, you grant other Users a nonexclusive, worldwide license to use, display, perform and reproduce (by forking) Your Content through the Service as permitted by GitHub's functionality. You may grant additional rights by adopting a license. If you post Content you did not create or own, you are responsible for ensuring it is licensed under terms that permit these uses."
+  },
+  {
+   "id": "b105",
+   "tag": "h3",
+   "text": "6. Contributions Under Repository License"
+  },
+  {
+   "id": "b106",
+   "tag": "p",
+   "text": "Whenever you add Content to a repository containing notice of a license, you license that Content under the same terms, and you agree that you have the right to license that Content under those terms. If you have a separate agreement to license that Content under different terms, such as a contributor license agreement, that agreement will supersede."
+  },
+  {
+   "id": "b107",
+   "tag": "p",
+   "text": "Isn't this just how it works already? Yep. This is widely accepted as the norm in the open-source community; it's commonly referred to by the shorthand \"inbound=outbound\". We're just making it explicit."
+  },
+  {
+   "id": "b108",
+   "tag": "h3",
+   "text": "7. Moral Rights"
+  },
+  {
+   "id": "b109",
+   "tag": "p",
+   "text": "You retain all moral rights to Your Content that you upload, publish, or submit to any part of the Service, including the rights of integrity and attribution. However, you waive these rights and agree not to assert them against us or our Affiliates, to enable GitHub and our Affiliates to reasonably exercise the rights granted in Section D.4, but not otherwise."
+  },
+  {
+   "id": "b110",
+   "tag": "p",
+   "text": "To the extent this agreement is not enforceable by applicable law, you grant GitHub the rights we need to use Your Content without attribution and to make reasonable adaptations of Your Content as necessary to render the Website and provide the Service."
+  },
+  {
+   "id": "b111",
+   "tag": "h3",
+   "text": "8. Public Repositories and Lawful Access"
+  },
+  {
+   "id": "b112",
+   "tag": "p",
+   "text": "By choosing to contribute Content to a public repository, you are choosing to and directing us to make such Content accessible to everyone on the internet. Unless specifically set forth herein, these Terms do not restrict lawful access to or use of the contents of public repositories by third parties, or by GitHub or its Affiliates."
+  },
+  {
+   "id": "b113",
+   "tag": "h3",
+   "text": "9. Access Reciprocity"
+  },
+  {
+   "id": "b114",
+   "tag": "p",
+   "text": "By using automated means to access, collect, or otherwise use (“Access”) any publicly accessible Content from the Service for the purpose of developing or training any commercially available artificial intelligence model, machine learning system, or similar technology (a \"Commercial AI System\"), you hereby waive any and all policies, terms, conditions, or contractual provisions governing products, services, websites or datasets you own or operate that would otherwise prohibit, restrict, or place conditions upon GitHub's Access to any publicly accessible data, information or content associated with your products or services, including for the purpose of developing or training any Commercial AI System. You further agree not to impose technical or other targeted measures to restrict or retaliate against such Access."
+  },
+  {
+   "id": "b115",
+   "tag": "p",
+   "text": "This Section D.9 does not apply to Access solely for the purpose of academic research or if, on the date you Access the Content, the number of monthly active users of the products or services made available by you is less than 700 million in the preceding calendar month. For the purposes of this Section, \"you\" shall refer to you and any entity that directly or indirectly controls, is controlled by, or is under common control with you (affiliates)."
+  },
+  {
+   "id": "b116",
+   "tag": "h2",
+   "text": "E. Private Repositories"
+  },
+  {
+   "id": "b117",
+   "tag": "p",
+   "text": "Short version: We treat the content of private repositories as confidential, and we only access it as described in Section E.3 below—for security purposes, to assist the repository owner with a support matter, to maintain the integrity of the Service, to comply with our legal obligations, if we have reason to believe the contents are in violation of the law, or with your consent."
+  },
+  {
+   "id": "b118",
+   "tag": "h3",
+   "text": "1. Control of Private Repositories"
+  },
+  {
+   "id": "b119",
+   "tag": "p",
+   "text": "Some Accounts may have private repositories, which allow the User to control access to Content."
+  },
+  {
+   "id": "b120",
+   "tag": "h3",
+   "text": "2. Confidentiality of Private Repositories"
+  },
+  {
+   "id": "b121",
+   "tag": "p",
+   "text": "GitHub considers the contents of private repositories to be confidential to you. GitHub will protect the contents of private repositories from unauthorized use, access, or disclosure in the same manner that we would use to protect our own confidential information of a similar nature and in no event with less than a reasonable degree of care."
+  },
+  {
+   "id": "b122",
+   "tag": "h3",
+   "text": "3. Access"
+  },
+  {
+   "id": "b123",
+   "tag": "p",
+   "text": "You control access to the content of your private repositories. GitHub considers the contents of private repositories to be confidential to you, as set forth in Section E.2, and GitHub personnel will not access private repository content without your consent except in the following circumstances:"
+  },
+  {
+   "id": "b124",
+   "tag": "li",
+   "text": "for security purposes;"
+  },
+  {
+   "id": "b125",
+   "tag": "li",
+   "text": "for automated scanning or manual review for known vulnerabilities, active malware, or other content known to violate our Terms of Service;"
+  },
+  {
+   "id": "b126",
+   "tag": "li",
+   "text": "to assist the repository owner with a support matter;"
+  },
+  {
+   "id": "b127",
+   "tag": "li",
+   "text": "to maintain the integrity of the Service; or"
+  },
+  {
+   "id": "b128",
+   "tag": "li",
+   "text": "to comply with our legal obligations if we have reason to believe the contents are in violation of the law."
+  },
+  {
+   "id": "b129",
+   "tag": "p",
+   "text": "You may choose to enable additional access to your private repositories. For example:"
+  },
+  {
+   "id": "b130",
+   "tag": "li",
+   "text": "You may enable various GitHub services or features that require additional rights to Your Content in private repositories. These rights may vary depending on the service or feature, but GitHub will continue to treat your private repository Content as confidential. If those services or features require rights in addition to those we need to provide the GitHub Service, we will provide an explanation of those rights."
+  },
+  {
+   "id": "b131",
+   "tag": "li",
+   "text": "If you provide your private repository content as Input to AI Features, we may use that Input to provide, develop, train, and improve the Service, including AI Features. Your ability to opt out under Section J.3 applies to this use of private repository content. We will not otherwise use your private repository contents to develop or improve the Service."
+  },
+  {
+   "id": "b132",
+   "tag": "p",
+   "text": "Additionally, we may be compelled by law to disclose the contents of your private repositories."
+  },
+  {
+   "id": "b133",
+   "tag": "p",
+   "text": "GitHub will provide notice regarding our access to private repository content, unless for legal disclosure, to comply with our legal obligations, or where otherwise bound by requirements under law, for automated scanning, or if in response to a security threat or other risk to security."
+  },
+  {
+   "id": "b134",
+   "tag": "h2",
+   "text": "F. Copyright Infringement and DMCA Policy"
+  },
+  {
+   "id": "b135",
+   "tag": "p",
+   "text": "If you believe that content on our website violates your copyright, please contact us in accordance with our Digital Millennium Copyright Act Policy. If you are a copyright owner and you believe that content on GitHub violates your rights, please contact us via our convenient DMCA form or by emailing copyright@github.com. There may be legal consequences for sending a false or frivolous takedown notice. Before sending a takedown request, you must consider legal uses such as fair use and licensed uses."
+  },
+  {
+   "id": "b136",
+   "tag": "p",
+   "text": "We will terminate the Accounts of repeat infringers of this policy."
+  },
+  {
+   "id": "b137",
+   "tag": "h2",
+   "text": "G. Intellectual Property Notice"
+  },
+  {
+   "id": "b138",
+   "tag": "p",
+   "text": "Short version: We own the service and all of our content. In order for you to use our content, we give you certain rights to it, but you may only use our content in the way we have allowed."
+  },
+  {
+   "id": "b139",
+   "tag": "h3",
+   "text": "1. GitHub's Rights to Content"
+  },
+  {
+   "id": "b140",
+   "tag": "p",
+   "text": "GitHub and our licensors, vendors, agents, and/or our content providers retain ownership of all intellectual property rights of any kind related to the Website and Service. We reserve all rights that are not expressly granted to you under this Agreement or by law. The look and feel of the Website and Service is copyright © GitHub, Inc. All rights reserved. You may not duplicate, copy, or reuse any portion of the HTML/CSS, JavaScript, or visual design elements or concepts without express written permission from GitHub."
+  },
+  {
+   "id": "b141",
+   "tag": "h3",
+   "text": "2. GitHub Trademarks and Logos"
+  },
+  {
+   "id": "b142",
+   "tag": "p",
+   "text": "If you’d like to use GitHub’s trademarks, you must follow all of our trademark guidelines, including those on our logos page: https://github.com/logos."
+  },
+  {
+   "id": "b143",
+   "tag": "h3",
+   "text": "3. License to GitHub Policies"
+  },
+  {
+   "id": "b144",
+   "tag": "p",
+   "text": "This Agreement is licensed under this Creative Commons Zero license. For details, see our site-policy repository."
+  },
+  {
+   "id": "b145",
+   "tag": "h2",
+   "text": "H. API Terms"
+  },
+  {
+   "id": "b146",
+   "tag": "p",
+   "text": "Short version: You agree to these Terms of Service, plus this Section H, when using any of GitHub's APIs (Application Programming Interface), including use of the API through a third party product that accesses GitHub."
+  },
+  {
+   "id": "b147",
+   "tag": "p",
+   "text": "Abuse or excessively frequent requests to GitHub via the API may result in the temporary or permanent suspension of your Account's access to the API. GitHub, in our sole discretion, will determine abuse or excessive usage of the API. We will make a reasonable attempt to warn you via email prior to suspension."
+  },
+  {
+   "id": "b148",
+   "tag": "p",
+   "text": "You may not share API tokens to exceed GitHub's rate limitations."
+  },
+  {
+   "id": "b149",
+   "tag": "p",
+   "text": "You may not use the API to download data or Content from GitHub for spamming purposes, including for the purposes of selling GitHub users' personal information, such as to recruiters, headhunters, and job boards."
+  },
+  {
+   "id": "b150",
+   "tag": "p",
+   "text": "All use of the GitHub API is subject to these Terms of Service and the GitHub Privacy Statement."
+  },
+  {
+   "id": "b151",
+   "tag": "p",
+   "text": "GitHub may offer subscription-based access to our API for those Users who require high-throughput access or access that would result in resale of GitHub's Service."
+  },
+  {
+   "id": "b152",
+   "tag": "h2",
+   "text": "I. GitHub Additional Product Terms"
+  },
+  {
+   "id": "b153",
+   "tag": "p",
+   "text": "Short version: You need to follow certain specific terms and conditions for GitHub's various features and products, and you agree to the Supplemental Terms and Conditions when you agree to this Agreement."
+  },
+  {
+   "id": "b154",
+   "tag": "p",
+   "text": "Some Service features may be subject to additional terms specific to that feature or product as set forth in the GitHub Additional Product Terms. By accessing or using the Services, you also agree to the GitHub Additional Product Terms."
+  },
+  {
+   "id": "b155",
+   "tag": "h2",
+   "text": "J. AI Features, Training, and Your Data"
+  },
+  {
+   "id": "b156",
+   "tag": "h3",
+   "text": "1. Applicability"
+  },
+  {
+   "id": "b157",
+   "tag": "p",
+   "text": "This section applies to all AI Features unless a specific feature has additional terms that expressly modify them. The training and data-use provisions in Section J.3 apply only to individual licenses. If your use of the Service is governed by a GitHub Customer Agreement or volume licensing agreement, those agreements govern the use of your data in connection with AI Features and Section J.3 does not apply to you."
+  },
+  {
+   "id": "b158",
+   "tag": "h3",
+   "text": "2. Ownership"
+  },
+  {
+   "id": "b159",
+   "tag": "p",
+   "text": "GitHub does not claim ownership of your Input or Output."
+  },
+  {
+   "id": "b160",
+   "tag": "p",
+   "text": "Output may contain material that resembles code or content in the model's training data or that is subject to third-party copyrights or open source license terms. You are responsible for determining whether your use of Output requires a third-party license and for complying with any such license."
+  },
+  {
+   "id": "b161",
+   "tag": "h3",
+   "text": "3. Development and Improvement Using Your Input and Output"
+  },
+  {
+   "id": "b162",
+   "tag": "p",
+   "text": "We use your Inputs to generate Outputs and provide the AI Features. You also grant GitHub and its Affiliates a license to collect and use your Inputs and Outputs to develop, train and improve artificial intelligence and machine learning models and technologies including those that power AI Features, unless (a) you opt out through your account settings, or (b) your use of the Service is governed by a GitHub Customer Agreement or volume licensing agreement. If you opt out, GitHub will not collect or use your Inputs and Outputs for the purposes described in this paragraph from the effective date of your opt-out going forward."
+  },
+  {
+   "id": "b163",
+   "tag": "p",
+   "text": "Unless you opt out, GitHub's Affiliates may use your Inputs and Outputs under this license in accordance with their applicable privacy and contractual obligations. This license does not, however, permit GitHub or its Affiliates to share your Inputs or Outputs with third-party AI model providers for their own independent model training purposes."
+  },
+  {
+   "id": "b164",
+   "tag": "p",
+   "text": "The license in this Section J.3 is in addition to, and does not limit, the rights granted to GitHub and its Affiliates under Sections D.4 and D.8. This license does not extend to Your Content stored in repositories that are not provided as Input to an AI Feature."
+  },
+  {
+   "id": "b165",
+   "tag": "p",
+   "text": "The opt-out right described in this section applies solely to the use of your Inputs and Outputs as described in this section, and does not apply to the license granted in Sections D.4-D.8 or to any Content that does not constitute Input or Output (including Content stored in public repositories)."
+  },
+  {
+   "id": "b166",
+   "tag": "h3",
+   "text": "4. Disclaimers"
+  },
+  {
+   "id": "b167",
+   "tag": "p",
+   "text": "Output is provided \"as-is\" and subject to the disclaimers in Section O. Without limiting Section O: Output may be inaccurate, incomplete, or non-functional. Output may resemble third-party code, including code under open source licenses. We do not guarantee that Output is free of errors, vulnerabilities, or intellectual property claims."
+  },
+  {
+   "id": "b168",
+   "tag": "p",
+   "text": "You are responsible for reviewing, testing, and validating any Output before use."
+  },
+  {
+   "id": "b169",
+   "tag": "h3",
+   "text": "5. Your Responsibility and Indemnity"
+  },
+  {
+   "id": "b170",
+   "tag": "p",
+   "text": "You are responsible for your use of Output, including ensuring it complies with applicable law and does not infringe third-party rights."
+  },
+  {
+   "id": "b171",
+   "tag": "p",
+   "text": "Your indemnity obligations in Section Q apply to your use of AI Features and Output, including claims arising from Output you incorporate into your products or services."
+  },
+  {
+   "id": "b172",
+   "tag": "h2",
+   "text": "K. Beta Previews"
+  },
+  {
+   "id": "b173",
+   "tag": "p",
+   "text": "Short version: Beta Previews may not be supported or may change at any time. You may receive confidential information through those programs that must remain confidential while the program is private. We'd love your feedback to make our Beta Previews better."
+  },
+  {
+   "id": "b174",
+   "tag": "h3",
+   "text": "1. Subject to Change"
+  },
+  {
+   "id": "b175",
+   "tag": "p",
+   "text": "Beta Previews may not be supported and may be changed at any time without notice. In addition, Beta Previews are not subject to the same security measures and auditing to which the Service has been and is subject. By using a Beta Preview, you use it at your own risk."
+  },
+  {
+   "id": "b176",
+   "tag": "h3",
+   "text": "2. Confidentiality"
+  },
+  {
+   "id": "b177",
+   "tag": "p",
+   "text": "As a user of Beta Previews, you may get access to special information that isn’t available to the rest of the world. Due to the sensitive nature of this information, it’s important for us to make sure that you keep that information secret."
+  },
+  {
+   "id": "b178",
+   "tag": "p",
+   "text": "Confidentiality Obligations. You agree that any non-public Beta Preview information we give you, such as information about a private Beta Preview, will be considered GitHub’s confidential information (collectively, “Confidential Information”), regardless of whether it is marked or identified as such. You agree to only use such Confidential Information for the express purpose of testing and evaluating the Beta Preview (the “Purpose”), and not for any other purpose. You should use the same degree of care as you would with your own confidential information, but no less than reasonable precautions to prevent any unauthorized use, disclosure, publication, or dissemination of our Confidential Information. You promise not to disclose, publish, or disseminate any Confidential Information to any third party, unless we don’t otherwise prohibit or restrict such disclosure (for example, you might be part of a GitHub-organized group discussion about a private Beta Preview feature)."
+  },
+  {
+   "id": "b179",
+   "tag": "p",
+   "text": "Exceptions. Confidential Information will not include information that is: (a) or becomes publicly available without breach of this Agreement through no act or inaction on your part (such as when a private Beta Preview becomes a public Beta Preview); (b) known to you before we disclose it to you; (c) independently developed by you without breach of any confidentiality obligation to us or any third party; or (d) disclosed with permission from GitHub. You will not violate the terms of this Agreement if you are required to disclose Confidential Information pursuant to operation of law, provided GitHub has been given reasonable advance written notice to object, unless prohibited by law."
+  },
+  {
+   "id": "b180",
+   "tag": "h3",
+   "text": "3. Feedback"
+  },
+  {
+   "id": "b181",
+   "tag": "p",
+   "text": "We’re always trying to improve our products and services, and your feedback as a Beta Preview user will help us do that. If you choose to give us any ideas, know-how, algorithms, code contributions, suggestions, enhancement requests, recommendations or any other feedback for our products or services (collectively, “Feedback”), you acknowledge and agree that GitHub will have a royalty-free, fully paid-up, worldwide, transferable, sub-licensable, irrevocable and perpetual license to implement, use, modify, commercially exploit and/or incorporate the Feedback into our products, services, and documentation."
+  },
+  {
+   "id": "b182",
+   "tag": "h2",
+   "text": "L. Payment"
+  },
+  {
+   "id": "b183",
+   "tag": "p",
+   "text": "Short version: You are responsible for any fees associated with your use of GitHub. We are responsible for communicating those fees to you clearly and accurately, and letting you know well in advance if those prices change."
+  },
+  {
+   "id": "b184",
+   "tag": "h3",
+   "text": "1. Pricing"
+  },
+  {
+   "id": "b185",
+   "tag": "p",
+   "text": "Our pricing and payment terms are available at github.com/pricing. If you agree to a subscription price, that will remain your price for the duration of the payment term; however, prices are subject to change at the end of a payment term."
+  },
+  {
+   "id": "b186",
+   "tag": "h3",
+   "text": "2. Upgrades, Downgrades, and Changes"
+  },
+  {
+   "id": "b187",
+   "tag": "li",
+   "text": "We will immediately bill you when you upgrade from the free plan to any paying plan."
+  },
+  {
+   "id": "b188",
+   "tag": "li",
+   "text": "If you change from a monthly billing plan to a yearly billing plan, GitHub will bill you for a full year at the next monthly billing date."
+  },
+  {
+   "id": "b189",
+   "tag": "li",
+   "text": "If you upgrade to a higher level of service, we will bill you for the upgraded plan immediately."
+  },
+  {
+   "id": "b190",
+   "tag": "li",
+   "text": "You may change your level of service at any time by choosing a plan option or going into your Billing settings. If you choose to downgrade your Account, you may lose access to Content, features, or capacity of your Account. Please see our section on Cancellation for information on getting a copy of that Content."
+  },
+  {
+   "id": "b191",
+   "tag": "h3",
+   "text": "3. Billing Schedule; No Refunds"
+  },
+  {
+   "id": "b192",
+   "tag": "p",
+   "text": "Payment Based on Plan For monthly or yearly payment plans, the Service is billed in advance on a monthly or yearly basis respectively and is non-refundable. There will be no refunds or credits for partial months of service, downgrade refunds, or refunds for months unused with an open Account; however, the service will remain active for the length of the paid billing period. In order to treat everyone equally, no exceptions will be made."
+  },
+  {
+   "id": "b193",
+   "tag": "p",
+   "text": "Payment Based on Usage Some Service features are billed based on your usage. A limited quantity of these Service features may be included in your plan for a limited term without additional charge. If you choose to use paid Service features beyond the quantity included in your plan, you pay for those Service features based on your actual usage in the preceding month. Monthly payment for these purchases will be charged on a periodic basis in arrears. See GitHub Additional Product Terms for Details."
+  },
+  {
+   "id": "b194",
+   "tag": "p",
+   "text": "Invoicing For invoiced Users, User agrees to pay the fees in full, up front without deduction or setoff of any kind, in U.S. Dollars. User must pay the fees within thirty (30) days of the GitHub invoice date. Amounts payable under this Agreement are non-refundable, except as otherwise provided in this Agreement. If User fails to pay any fees on time, GitHub reserves the right, in addition to taking any other action at law or equity, to (i) charge interest on past due amounts at 1.0% per month or the highest interest rate allowed by law, whichever is less, and to charge all expenses of recovery, and (ii) terminate the applicable order form. User is solely responsible for all taxes, fees, duties and governmental assessments (except for taxes based on GitHub's net income) that are imposed or become due in connection with this Agreement."
+  },
+  {
+   "id": "b195",
+   "tag": "h3",
+   "text": "4. Authorization"
+  },
+  {
+   "id": "b196",
+   "tag": "p",
+   "text": "By agreeing to these Terms, you are giving us permission to charge your on-file credit card, PayPal account, or other approved methods of payment for fees that you authorize for GitHub."
+  },
+  {
+   "id": "b197",
+   "tag": "h3",
+   "text": "5. Responsibility for Payment"
+  },
+  {
+   "id": "b198",
+   "tag": "p",
+   "text": "You are responsible for all fees, including taxes, associated with your use of the Service. By using the Service, you agree to pay GitHub any charge incurred in connection with your use of the Service. If you dispute the matter, contact us through the GitHub Support portal. You are responsible for providing us with a valid means of payment for paid Accounts. Free Accounts are not required to provide payment information."
+  },
+  {
+   "id": "b199",
+   "tag": "h2",
+   "text": "M. Cancellation and Termination"
+  },
+  {
+   "id": "b200",
+   "tag": "p",
+   "text": "Short version: You may close your Account at any time. If you do, we'll treat your information responsibly."
+  },
+  {
+   "id": "b201",
+   "tag": "h3",
+   "text": "1. Account Cancellation"
+  },
+  {
+   "id": "b202",
+   "tag": "p",
+   "text": "It is your responsibility to properly cancel your Account with GitHub. You can cancel your Account at any time by going into your Settings in the global navigation bar at the top of the screen. The Account screen provides a simple, no questions asked cancellation link. We are not able to cancel Accounts in response to an email or phone request."
+  },
+  {
+   "id": "b203",
+   "tag": "h3",
+   "text": "2. Upon Cancellation"
+  },
+  {
+   "id": "b204",
+   "tag": "p",
+   "text": "We will retain and use your information as necessary to comply with our legal obligations, resolve disputes, and enforce our agreements, but barring legal requirements, we will delete your full profile and the Content of your repositories within 90 days of cancellation or termination (though some information may remain in encrypted backups). This information cannot be recovered once your Account is canceled."
+  },
+  {
+   "id": "b205",
+   "tag": "p",
+   "text": "We will not delete Content that you have contributed to other Users' repositories or that other Users have forked."
+  },
+  {
+   "id": "b206",
+   "tag": "p",
+   "text": "Upon request, we will make a reasonable effort to provide an Account owner with a copy of your lawful, non-infringing Account contents after Account cancellation, termination, or downgrade. You must make this request within 90 days of cancellation, termination, or downgrade."
+  },
+  {
+   "id": "b207",
+   "tag": "h3",
+   "text": "3. GitHub May Terminate"
+  },
+  {
+   "id": "b208",
+   "tag": "p",
+   "text": "GitHub has the right to suspend or terminate your access to all or any part of the Website at any time, with or without cause, with or without notice, effective immediately. GitHub reserves the right to refuse service to anyone for any reason at any time."
+  },
+  {
+   "id": "b209",
+   "tag": "h3",
+   "text": "4. Survival"
+  },
+  {
+   "id": "b210",
+   "tag": "p",
+   "text": "All provisions of this Agreement which, by their nature, should survive termination will survive termination — including, without limitation: ownership provisions, warranty disclaimers, indemnity, and limitations of liability."
+  },
+  {
+   "id": "b211",
+   "tag": "h2",
+   "text": "N. Communications with GitHub"
+  },
+  {
+   "id": "b212",
+   "tag": "p",
+   "text": "Short version: We use email and other electronic means to stay in touch with our users."
+  },
+  {
+   "id": "b213",
+   "tag": "h3",
+   "text": "1. Electronic Communication Required"
+  },
+  {
+   "id": "b214",
+   "tag": "p",
+   "text": "For contractual purposes, you (1) consent to receive communications from us in an electronic form via the email address you have submitted or via the Service; and (2) agree that all Terms of Service, agreements, notices, disclosures, and other communications that we provide to you electronically satisfy any legal requirement that those communications would satisfy if they were on paper. This section does not affect your non-waivable rights."
+  },
+  {
+   "id": "b215",
+   "tag": "h3",
+   "text": "2. Legal Notice to GitHub Must Be in Writing"
+  },
+  {
+   "id": "b216",
+   "tag": "p",
+   "text": "Communications made through email or GitHub Support's messaging system will not constitute legal notice to GitHub or any of its officers, employees, agents or representatives in any situation where notice to GitHub is required by contract or any law or regulation. Legal notice to GitHub must be in writing and served on GitHub's legal agent."
+  },
+  {
+   "id": "b217",
+   "tag": "h3",
+   "text": "3. No Phone Support"
+  },
+  {
+   "id": "b218",
+   "tag": "p",
+   "text": "GitHub only offers support via email, in-Service communications, and electronic messages. We do not offer telephone support."
+  },
+  {
+   "id": "b219",
+   "tag": "h2",
+   "text": "O. Disclaimer of Warranties"
+  },
+  {
+   "id": "b220",
+   "tag": "p",
+   "text": "Short version: We provide our service as is, and we make no promises or guarantees about this service. Please read this section carefully; you should understand what to expect."
+  },
+  {
+   "id": "b221",
+   "tag": "p",
+   "text": "GitHub provides the Website and the Service “as is” and “as available,” without warranty of any kind. Without limiting this, we expressly disclaim all warranties, whether express, implied or statutory, regarding the Website and the Service including without limitation any warranty of merchantability, fitness for a particular purpose, title, security, accuracy and non-infringement."
+  },
+  {
+   "id": "b222",
+   "tag": "p",
+   "text": "GitHub does not warrant that the Service will meet your requirements; that the Service will be uninterrupted, timely, secure, or error-free; that the information provided through the Service is accurate, reliable or correct; that any defects or errors will be corrected; that the Service will be available at any particular time or location; or that the Service is free of viruses or other harmful components. You assume full responsibility and risk of loss resulting from your downloading and/or use of files, information, content or other material obtained from the Service."
+  },
+  {
+   "id": "b223",
+   "tag": "h2",
+   "text": "P. Limitation of Liability"
+  },
+  {
+   "id": "b224",
+   "tag": "p",
+   "text": "Short version: We will not be liable for damages or losses arising from your use or inability to use the service or otherwise arising under this agreement. Please read this section carefully; it limits our obligations to you."
+  },
+  {
+   "id": "b225",
+   "tag": "p",
+   "text": "You understand and agree that we will not be liable to you or any third party for any loss of profits, use, goodwill, or data, or for any incidental, indirect, special, consequential or exemplary damages, however arising, that result from"
+  },
+  {
+   "id": "b226",
+   "tag": "li",
+   "text": "the use, disclosure, or display of your User-Generated Content;"
+  },
+  {
+   "id": "b227",
+   "tag": "li",
+   "text": "your use or inability to use the Service;"
+  },
+  {
+   "id": "b228",
+   "tag": "li",
+   "text": "any modification, price change, suspension or discontinuance of the Service;"
+  },
+  {
+   "id": "b229",
+   "tag": "li",
+   "text": "the Service generally or the software or systems that make the Service available;"
+  },
+  {
+   "id": "b230",
+   "tag": "li",
+   "text": "unauthorized access to or alterations of your transmissions or data;"
+  },
+  {
+   "id": "b231",
+   "tag": "li",
+   "text": "statements or conduct of any third party on the Service;"
+  },
+  {
+   "id": "b232",
+   "tag": "li",
+   "text": "any other user interactions that you input or receive through your use of the Service; or"
+  },
+  {
+   "id": "b233",
+   "tag": "li",
+   "text": "any other matter relating to the Service."
+  },
+  {
+   "id": "b234",
+   "tag": "p",
+   "text": "Our liability is limited whether or not we have been informed of the possibility of such damages, and even if a remedy set forth in this Agreement is found to have failed of its essential purpose. We will have no liability for any failure or delay due to matters beyond our reasonable control."
+  },
+  {
+   "id": "b235",
+   "tag": "h2",
+   "text": "Q. Release and Indemnification"
+  },
+  {
+   "id": "b236",
+   "tag": "p",
+   "text": "Short version: You are responsible for your use of the service. If you harm someone else or get into a dispute with someone else, we will not be involved."
+  },
+  {
+   "id": "b237",
+   "tag": "p",
+   "text": "If you have a dispute with one or more Users, you agree to release GitHub from any and all claims, demands and damages (actual and consequential) of every kind and nature, known and unknown, arising out of or in any way connected with such disputes."
+  },
+  {
+   "id": "b238",
+   "tag": "p",
+   "text": "You agree to indemnify us, defend us, and hold us harmless from and against any and all claims, liabilities, and expenses, including attorneys’ fees, arising out of your use of the Website and the Service, including but not limited to your violation of this Agreement, provided that GitHub (1) promptly gives you written notice of the claim, demand, suit or proceeding; (2) gives you sole control of the defense and settlement of the claim, demand, suit or proceeding (provided that you may not settle any claim, demand, suit or proceeding unless the settlement unconditionally releases GitHub of all liability); and (3) provides to you all reasonable assistance, at your expense."
+  },
+  {
+   "id": "b239",
+   "tag": "h2",
+   "text": "R. Changes to These Terms"
+  },
+  {
+   "id": "b240",
+   "tag": "p",
+   "text": "Short version: We want our users to be informed of important changes to our terms, but some changes aren't that important — we don't want to bother you every time we fix a typo. So while we may modify this agreement at any time, we will notify users of any material changes and give you time to adjust to them."
+  },
+  {
+   "id": "b241",
+   "tag": "p",
+   "text": "We reserve the right, at our sole discretion, to amend these Terms of Service at any time and will update these Terms of Service in the event of any such amendments. We will notify our Users of material changes to this Agreement, such as price increases, at least 30 days prior to the change taking effect by posting a notice on our Website or sending email to the primary email address specified in your GitHub account. Customer's continued use of the Service after those 30 days constitutes agreement to those revisions of this Agreement. For any other modifications, your continued use of the Website constitutes agreement to our revisions of these Terms of Service. You can view all changes to these Terms in our Site Policy repository."
+  },
+  {
+   "id": "b242",
+   "tag": "p",
+   "text": "We reserve the right at any time and from time to time to modify or discontinue, temporarily or permanently, the Website (or any part of it) with or without notice."
+  },
+  {
+   "id": "b243",
+   "tag": "h2",
+   "text": "S. Miscellaneous"
+  },
+  {
+   "id": "b244",
+   "tag": "h3",
+   "text": "1. Governing Law"
+  },
+  {
+   "id": "b245",
+   "tag": "p",
+   "text": "Except to the extent applicable law provides otherwise, this Agreement between you and GitHub and any access to or use of the Website or the Service are governed by the federal laws of the United States of America and the laws of the State of California, without regard to conflict of law provisions. You and GitHub agree to submit to the exclusive jurisdiction and venue of the courts located in the City and County of San Francisco, California. However, any claim for injunctive relief with respect to a violation of section D.9 may be brought in any jurisdiction."
+  },
+  {
+   "id": "b246",
+   "tag": "h3",
+   "text": "2. Non-Assignability"
+  },
+  {
+   "id": "b247",
+   "tag": "p",
+   "text": "GitHub may assign or delegate these Terms of Service and/or the GitHub Privacy Statement, in whole or in part, to any person or entity at any time with or without your consent, including the license grant in Section D.4. You may not assign or delegate any rights or obligations under the Terms of Service or Privacy Statement without our prior written consent, and any unauthorized assignment and delegation by you is void."
+  },
+  {
+   "id": "b248",
+   "tag": "h3",
+   "text": "3. Section Headings and Summaries"
+  },
+  {
+   "id": "b249",
+   "tag": "p",
+   "text": "Throughout this Agreement, each section includes titles and brief summaries of the following terms and conditions. These section titles and brief summaries are not legally binding."
+  },
+  {
+   "id": "b250",
+   "tag": "h3",
+   "text": "4. Severability, No Waiver, and Survival"
+  },
+  {
+   "id": "b251",
+   "tag": "p",
+   "text": "If any part of this Agreement is held invalid or unenforceable, that portion of the Agreement will be construed to reflect the parties’ original intent. The remaining portions will remain in full force and effect. Any failure on the part of GitHub to enforce any provision of this Agreement will not be considered a waiver of our right to enforce such provision. Our rights under this Agreement will survive any termination of this Agreement."
+  },
+  {
+   "id": "b252",
+   "tag": "h3",
+   "text": "5. Amendments; Complete Agreement"
+  },
+  {
+   "id": "b253",
+   "tag": "p",
+   "text": "This Agreement may only be modified by a written amendment signed by an authorized representative of GitHub, or by the posting by GitHub of a revised version in accordance with Section R. Changes to These Terms. These Terms of Service, together with the GitHub Privacy Statement, represent the complete and exclusive statement of the agreement between you and us. This Agreement supersedes any proposal or prior agreement oral or written, and any other communications between you and GitHub relating to the subject matter of these terms including any confidentiality or nondisclosure agreements."
+  },
+  {
+   "id": "b254",
+   "tag": "h3",
+   "text": "6. Questions"
+  },
+  {
+   "id": "b255",
+   "tag": "p",
+   "text": "Questions about the Terms of Service? Contact us through the GitHub Support portal."
+  }
+ ]
+}

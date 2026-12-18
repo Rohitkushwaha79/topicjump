@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>TopicJump</title>
+  <link rel="stylesheet" href="panel.css">
+</head>
+<body>
+  <header>
+    <div class="row">
+      <strong class="brand">TopicJump</strong>
+      <span id="badge" class="badge">Local headings</span>
+      <button id="settings-toggle" class="plain" aria-expanded="false" aria-controls="settings">Settings</button>
+    </div>
+    <p id="page-title" class="page-title"></p>
+    <section id="settings" hidden>
+      <label>Gemini API key <input id="key-gemini" type="password" autocomplete="off" spellcheck="false"></label>
+      <label>Anthropic API key <input id="key-anthropic" type="password" autocomplete="off" spellcheck="false"></label>
+      <p class="hint">Keys stay in this browser and are sent only to the provider they belong to.</p>
+      <div class="row">
+        <button id="save-keys">Save keys</button>
+        <button id="delete-keys" class="plain">Delete keys</button>
+      </div>
+      <label class="check"><input id="force-failure" type="checkbox"> Demo: break the first reply to show the retry</label>
+    </section>
+    <div class="row">
+      <select id="model" aria-label="Model"></select>
+      <button id="run" class="primary">Map this page</button>
+    </div>
+    <p class="hint">Mapping sends this page's text to the model you picked.</p>
+  </header>
+  <div id="status" role="status" aria-live="polite"></div>
+  <details id="errors" hidden><summary>What failed validation</summary><ul></ul></details>
+  <div id="chips" role="group" aria-label="Filter topics"></div>
+  <main><ol id="topics"></ol></main>
+  <footer>
+    <button id="return" hidden>Return to where I was</button>
+    <p id="stats"></p>
+  </footer>
+  <script type="module" src="panel.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+{
+  "name": "topicjump",
+  "version": "0.1.0",
+  "description": "A clickable map of what matters on any web page",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "node --test test/core.test.ts",
+    "build": "node build.mjs",
+    "typecheck": "tsc",
+    "bench": "node --env-file=.env bench/run.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.22.0"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.3.10",
+    "@types/jsdom": "^30.0.0",
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "jsdom": "^29.1.1",
+    "puppeteer-core": "^26.3.0",
+    "typescript": "^7.1.2"
+  },
+  "private": true
+}

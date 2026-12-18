@@ -1,0 +1,251 @@
+{
+ "license": "Open Government Licence v3.0",
+ "retrieved": "2026-12-18",
+ "title": "Accepting returns and giving refunds: the law - GOV.UK",
+ "url": "https://www.gov.uk/accepting-returns-and-giving-refunds",
+ "truncated": false,
+ "headings": [
+  {
+   "blockId": "b1",
+   "text": "Accepting returns and giving refunds: the law",
+   "level": 1
+  },
+  {
+   "blockId": "b7",
+   "text": "Items bought in person",
+   "level": 2
+  },
+  {
+   "blockId": "b12",
+   "text": "Items bought online, by mail or phone",
+   "level": 2
+  },
+  {
+   "blockId": "b18",
+   "text": "When you do not have to offer a refund",
+   "level": 3
+  },
+  {
+   "blockId": "b25",
+   "text": "Repairs and replacements",
+   "level": 2
+  },
+  {
+   "blockId": "b33",
+   "text": "Warranties and guarantees",
+   "level": 2
+  },
+  {
+   "blockId": "b35",
+   "text": "Proof of purchase",
+   "level": 2
+  },
+  {
+   "blockId": "b37",
+   "text": "Items returned by someone other than the buyer",
+   "level": 2
+  },
+  {
+   "blockId": "b39",
+   "text": "Related content",
+   "level": 2
+  }
+ ],
+ "blocks": [
+  {
+   "id": "b1",
+   "tag": "h1",
+   "text": "Accepting returns and giving refunds: the law"
+  },
+  {
+   "id": "b2",
+   "tag": "p",
+   "text": "You must offer a full refund if an item is faulty, not as described or does not do what it’s supposed to. In some cases you must offer a refund if the customer changes their mind."
+  },
+  {
+   "id": "b3",
+   "tag": "p",
+   "text": "Check when you have to offer refunds and accept returns."
+  },
+  {
+   "id": "b4",
+   "tag": "p",
+   "text": "Customers have exactly the same rights to refunds when they buy items in a sale as when they buy them at full price."
+  },
+  {
+   "id": "b5",
+   "tag": "p",
+   "text": "It’s illegal to restrict or take away customers’ rights or to mislead them about their rights, for example by displaying a sign that says you do not accept returns or offer refunds."
+  },
+  {
+   "id": "b6",
+   "tag": "p",
+   "text": "Read more about consumer protection from unfair trading."
+  },
+  {
+   "id": "b7",
+   "tag": "h2",
+   "text": "Items bought in person"
+  },
+  {
+   "id": "b8",
+   "tag": "p",
+   "text": "You do not have to refund a customer if they:"
+  },
+  {
+   "id": "b9",
+   "tag": "li",
+   "text": "knew an item was faulty when they bought it"
+  },
+  {
+   "id": "b10",
+   "tag": "li",
+   "text": "damaged an item by trying to repair it themselves or getting someone else to do it (though they may still have the right to a repair, replacement or partial refund)"
+  },
+  {
+   "id": "b11",
+   "tag": "li",
+   "text": "no longer want an item (for example because it’s the wrong size or colour) unless they bought it without seeing it"
+  },
+  {
+   "id": "b12",
+   "tag": "h2",
+   "text": "Items bought online, by mail or phone"
+  },
+  {
+   "id": "b13",
+   "tag": "p",
+   "text": "Online, mail and telephone order customers have the right to cancel their order for a limited time even if the item is not faulty. Sales of this kind are known as ‘distance selling’."
+  },
+  {
+   "id": "b14",
+   "tag": "p",
+   "text": "You must offer a refund to customers if they’ve told you within 14 days of receiving their item that they want to cancel. They have another 14 days to return the item once they’ve told you."
+  },
+  {
+   "id": "b15",
+   "tag": "p",
+   "text": "You must refund the customer within 14 days of receiving the item back. They do not have to provide a reason. You cannot deduct any fees from their refund, unless the item has been used or damaged."
+  },
+  {
+   "id": "b16",
+   "tag": "p",
+   "text": "You must also refund the cost of standard delivery if the customer paid for it. If they paid for a more expensive delivery option, you only need to refund the cost of standard delivery."
+  },
+  {
+   "id": "b17",
+   "tag": "p",
+   "text": "Customers are allowed to handle the item in the same way they would in a shop. For example, they can try it on or take it out of the box to see what it looks like."
+  },
+  {
+   "id": "b18",
+   "tag": "h3",
+   "text": "When you do not have to offer a refund"
+  },
+  {
+   "id": "b19",
+   "tag": "p",
+   "text": "There are certain items where you only have to offer a refund if they are faulty, such as:"
+  },
+  {
+   "id": "b20",
+   "tag": "li",
+   "text": "personalised or custom-made items, for example curtains"
+  },
+  {
+   "id": "b21",
+   "tag": "li",
+   "text": "perishable items, for example frozen food or flowers"
+  },
+  {
+   "id": "b22",
+   "tag": "li",
+   "text": "newspapers and magazines"
+  },
+  {
+   "id": "b23",
+   "tag": "li",
+   "text": "unwrapped CDs, DVDs and computer software"
+  },
+  {
+   "id": "b24",
+   "tag": "li",
+   "text": "sealed items that for health or hygiene reasons cannot be returned once they have been opened, for example underwear"
+  },
+  {
+   "id": "b25",
+   "tag": "h2",
+   "text": "Repairs and replacements"
+  },
+  {
+   "id": "b26",
+   "tag": "p",
+   "text": "If a customer has ‘accepted’ an item, but later discovers a fault, you may have to repair or replace it. The customer can still reject the item after it’s been repaired or replaced."
+  },
+  {
+   "id": "b27",
+   "tag": "p",
+   "text": "A customer has accepted an item if they’ve:"
+  },
+  {
+   "id": "b28",
+   "tag": "li",
+   "text": "told you they’ve accepted it (having had enough opportunity to inspect the item before confirming they’ve received it)"
+  },
+  {
+   "id": "b29",
+   "tag": "li",
+   "text": "altered the item"
+  },
+  {
+   "id": "b30",
+   "tag": "p",
+   "text": "You must repair or replace an item if a customer returns it within 6 months - unless you can prove it was not faulty when they bought it."
+  },
+  {
+   "id": "b31",
+   "tag": "p",
+   "text": "You can ask a customer to prove an item was faulty when they bought it if they ask for a repair or replacement after 6 months."
+  },
+  {
+   "id": "b32",
+   "tag": "p",
+   "text": "Customers have up to 6 years to make a claim for an item they’ve bought from you (5 years in Scotland)."
+  },
+  {
+   "id": "b33",
+   "tag": "h2",
+   "text": "Warranties and guarantees"
+  },
+  {
+   "id": "b34",
+   "tag": "p",
+   "text": "A customer has the same right to free repairs or a replacement regardless of whether they have a warranty or guarantee or not. So you may still have to repair or replace an item if a customer’s warranty or guarantee has run out."
+  },
+  {
+   "id": "b35",
+   "tag": "h2",
+   "text": "Proof of purchase"
+  },
+  {
+   "id": "b36",
+   "tag": "p",
+   "text": "You can ask the customer for proof that they bought an item from you. This could be a sales receipt or other evidence such as a bank statement or packaging."
+  },
+  {
+   "id": "b37",
+   "tag": "h2",
+   "text": "Items returned by someone other than the buyer"
+  },
+  {
+   "id": "b38",
+   "tag": "p",
+   "text": "You only have to accept returns from the person who bought the item."
+  },
+  {
+   "id": "b39",
+   "tag": "h2",
+   "text": "Related content"
+  }
+ ]
+}

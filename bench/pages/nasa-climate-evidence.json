@@ -1,0 +1,531 @@
+{
+ "license": "Public domain, NASA",
+ "retrieved": "2026-12-18",
+ "title": "Evidence - NASA Science",
+ "url": "https://science.nasa.gov/climate-change/evidence/",
+ "truncated": false,
+ "headings": [
+  {
+   "blockId": "b1",
+   "text": "Evidence",
+   "level": 1
+  },
+  {
+   "blockId": "b4",
+   "text": "Takeaways",
+   "level": 3
+  },
+  {
+   "blockId": "b9",
+   "text": "The rate of change since the mid-20th century is unprecedented over millennia.",
+   "level": 2
+  },
+  {
+   "blockId": "b17",
+   "text": "Scientific evidence for warming of the climate system is unequivocal.",
+   "level": 2
+  },
+  {
+   "blockId": "b20",
+   "text": "The Evidence for Rapid Climate Change Is Compelling:",
+   "level": 2
+  },
+  {
+   "blockId": "b21",
+   "text": "Global Temperature Is Rising",
+   "level": 3
+  },
+  {
+   "blockId": "b24",
+   "text": "The Ocean Is Getting Warmer",
+   "level": 3
+  },
+  {
+   "blockId": "b27",
+   "text": "The Ice Sheets Are Shrinking",
+   "level": 3
+  },
+  {
+   "blockId": "b30",
+   "text": "Glaciers Are Retreating",
+   "level": 3
+  },
+  {
+   "blockId": "b33",
+   "text": "Snow Cover Is Decreasing",
+   "level": 3
+  },
+  {
+   "blockId": "b36",
+   "text": "Sea Level Is Rising",
+   "level": 3
+  },
+  {
+   "blockId": "b40",
+   "text": "Arctic Sea Ice Is Declining",
+   "level": 3
+  },
+  {
+   "blockId": "b43",
+   "text": "Extreme Events Are Increasing in Frequency",
+   "level": 3
+  },
+  {
+   "blockId": "b46",
+   "text": "Ocean Acidification Is Increasing",
+   "level": 3
+  },
+  {
+   "blockId": "b49",
+   "text": "References",
+   "level": 3
+  },
+  {
+   "blockId": "b80",
+   "text": "Discover More Topics From NASA",
+   "level": 2
+  },
+  {
+   "blockId": "b82",
+   "text": "Earth Science in Action",
+   "level": 3
+  },
+  {
+   "blockId": "b84",
+   "text": "Earth Science Data",
+   "level": 3
+  }
+ ],
+ "blocks": [
+  {
+   "id": "b1",
+   "tag": "h1",
+   "text": "Evidence"
+  },
+  {
+   "id": "b2",
+   "tag": "p",
+   "text": "There is unequivocal evidence that Earth is warming at an unprecedented rate. Human activity is the principal cause."
+  },
+  {
+   "id": "b3",
+   "tag": "div",
+   "text": "En español"
+  },
+  {
+   "id": "b4",
+   "tag": "h3",
+   "text": "Takeaways"
+  },
+  {
+   "id": "b5",
+   "tag": "li",
+   "text": "While Earth’s climate has changed throughout its history, the current warming is happening at a rate not seen in the past 10,000 years."
+  },
+  {
+   "id": "b6",
+   "tag": "li",
+   "text": "According to the Intergovernmental Panel on Climate Change (IPCC), \"Since systematic scientific assessments began in the 1970s, the influence of human activity on the warming of the climate system has evolved from theory to established fact.\"1"
+  },
+  {
+   "id": "b7",
+   "tag": "li",
+   "text": "Scientific information taken from natural sources (such as ice cores, rocks, and tree rings) and from modern equipment (like satellites and instruments) all show the signs of a changing climate."
+  },
+  {
+   "id": "b8",
+   "tag": "li",
+   "text": "From global temperature rise to melting ice sheets, the evidence of a warming planet abounds."
+  },
+  {
+   "id": "b9",
+   "tag": "h2",
+   "text": "The rate of change since the mid-20th century is unprecedented over millennia."
+  },
+  {
+   "id": "b10",
+   "tag": "p",
+   "text": "Earth's climate has changed throughout history. Just in the last 800,000 years, there have been eight cycles of ice ages and warmer periods, with the end of the last ice age about 11,700 years ago marking the beginning of the modern climate era — and of human civilization. Most of these climate changes are attributed to very small variations in Earth’s orbit that change the amount of solar energy our planet receives."
+  },
+  {
+   "id": "b11",
+   "tag": "div",
+   "text": "This graph, based on the comparison of atmospheric samples contained in ice cores and more recent direct measurements, provides evidence that atmospheric CO2 has increased since the Industrial Revolution."
+  },
+  {
+   "id": "b12",
+   "tag": "div",
+   "text": "Luthi, D., et al.. 2008; Etheridge, D.M., et al. 2010; Vostok ice core data/J.R. Petit et al.; NOAA Mauna Loa CO2 record. Find out more about ice cores (external site)."
+  },
+  {
+   "id": "b13",
+   "tag": "p",
+   "text": "The current warming trend is different because it is clearly the result of human activities since the mid-1800s, and is proceeding at a rate not seen over many recent millennia.1 It is undeniable that human activities have produced the atmospheric gases that have trapped more of the Sun’s energy in the Earth system. This extra energy has warmed the atmosphere, ocean, and land, and widespread and rapid changes in the atmosphere, ocean, cryosphere, and biosphere have occurred."
+  },
+  {
+   "id": "b14",
+   "tag": "div",
+   "text": "Do scientists agree on climate change?"
+  },
+  {
+   "id": "b15",
+   "tag": "p",
+   "text": "Earth-orbiting satellites and new technologies have helped scientists see the big picture, collecting many different types of information about our planet and its climate all over the world. These data, collected over many years, reveal the signs and patterns of a changing climate."
+  },
+  {
+   "id": "b16",
+   "tag": "p",
+   "text": "Scientists demonstrated the heat-trapping nature of carbon dioxide and other gases in the mid-19th century.2 Many of the science instruments NASA uses to study our climate focus on how these gases affect the movement of infrared radiation through the atmosphere. From the measured impacts of increases in these gases, there is no question that increased greenhouse gas levels warm Earth in response."
+  },
+  {
+   "id": "b17",
+   "tag": "h2",
+   "text": "Scientific evidence for warming of the climate system is unequivocal."
+  },
+  {
+   "id": "b18",
+   "tag": "p",
+   "text": "Intergovernmental Panel on Climate Change"
+  },
+  {
+   "id": "b19",
+   "tag": "p",
+   "text": "Ice cores drawn from Greenland, Antarctica, and tropical mountain glaciers show that Earth’s climate responds to changes in greenhouse gas levels. Ancient evidence can also be found in tree rings, ocean sediments, coral reefs, and layers of sedimentary rocks. This ancient, or paleoclimate, evidence reveals that current warming is occurring roughly 10 times faster than the average rate of warming after an ice age. Carbon dioxide from human activities is increasing about 250 times faster than it did from natural sources after the last Ice Age.3"
+  },
+  {
+   "id": "b20",
+   "tag": "h2",
+   "text": "The Evidence for Rapid Climate Change Is Compelling:"
+  },
+  {
+   "id": "b21",
+   "tag": "h3",
+   "text": "Global Temperature Is Rising"
+  },
+  {
+   "id": "b22",
+   "tag": "p",
+   "text": "The planet's average surface temperature has risen about 2 degrees Fahrenheit (1 degrees Celsius) since the late 19th century, a change driven largely by increased carbon dioxide emissions into the atmosphere and other human activities.4 Most of the warming occurred in the past 40 years, with the seven most recent years being the warmest. The years 2016 and 2020 are tied for the warmest year on record.5"
+  },
+  {
+   "id": "b23",
+   "tag": "p",
+   "text": "Image credit: Ashwin Kumar, Creative Commons Attribution-Share Alike 2.0 Generic."
+  },
+  {
+   "id": "b24",
+   "tag": "h3",
+   "text": "The Ocean Is Getting Warmer"
+  },
+  {
+   "id": "b25",
+   "tag": "p",
+   "text": "The ocean has absorbed much of this increased heat, with the top 100 meters (about 328 feet) of ocean showing warming of 0.67 degrees Fahrenheit (0.33 degrees Celsius) since 1969.6 Earth stores 90% of the extra energy in the ocean."
+  },
+  {
+   "id": "b26",
+   "tag": "p",
+   "text": "Image credit: Kelsey Roberts/USGS"
+  },
+  {
+   "id": "b27",
+   "tag": "h3",
+   "text": "The Ice Sheets Are Shrinking"
+  },
+  {
+   "id": "b28",
+   "tag": "p",
+   "text": "The Greenland and Antarctic ice sheets have decreased in mass. Data from NASA's Gravity Recovery and Climate Experiment show Greenland lost an average of 279 billion tons of ice per year between 1993 and 2019, while Antarctica lost about 148 billion tons of ice per year.7"
+  },
+  {
+   "id": "b29",
+   "tag": "p",
+   "text": "Image: The Antarctic Peninsula, Credit: NASA"
+  },
+  {
+   "id": "b30",
+   "tag": "h3",
+   "text": "Glaciers Are Retreating"
+  },
+  {
+   "id": "b31",
+   "tag": "p",
+   "text": "Glaciers are retreating almost everywhere around the world — including in the Alps, Himalayas, Andes, Rockies, Alaska, and Africa.8"
+  },
+  {
+   "id": "b32",
+   "tag": "p",
+   "text": "Image: Miles Glacier, Alaska Image credit: NASA"
+  },
+  {
+   "id": "b33",
+   "tag": "h3",
+   "text": "Snow Cover Is Decreasing"
+  },
+  {
+   "id": "b34",
+   "tag": "p",
+   "text": "Satellite observations reveal that the amount of spring snow cover in the Northern Hemisphere has decreased over the past five decades and the snow is melting earlier.9"
+  },
+  {
+   "id": "b35",
+   "tag": "p",
+   "text": "Image credit: NASA/JPL-Caltech"
+  },
+  {
+   "id": "b36",
+   "tag": "h3",
+   "text": "Sea Level Is Rising"
+  },
+  {
+   "id": "b37",
+   "tag": "p",
+   "text": "Global sea level rose about 8 inches (20 centimeters) in the last century. The rate in the last two decades, however, is nearly double that of the last century and accelerating slightly every year.10"
+  },
+  {
+   "id": "b38",
+   "tag": "p",
+   "text": "Image credit: U.S. Army Corps of Engineers Norfolk District"
+  },
+  {
+   "id": "b39",
+   "tag": "div",
+   "text": "TANGIER, Va. -- A resident of Tangier, Virginia, walks along a road covered by tidal flood waters here September 16, 2016. The small Chesapeake Bay island community of roughly 470 residents are experiencing the impacts of sea level rise, erosion and land subsidence. Scientist estimate the island may become uninhabitable over the next 25 to 50 years if something is not done to help keep the island above water. (U.S. Army photo/Patrick Bloodgood)"
+  },
+  {
+   "id": "b40",
+   "tag": "h3",
+   "text": "Arctic Sea Ice Is Declining"
+  },
+  {
+   "id": "b41",
+   "tag": "p",
+   "text": "Both the extent and thickness of Arctic sea ice has declined rapidly over the last several decades.11"
+  },
+  {
+   "id": "b42",
+   "tag": "p",
+   "text": "Credit: NASA's Scientific Visualization Studio"
+  },
+  {
+   "id": "b43",
+   "tag": "h3",
+   "text": "Extreme Events Are Increasing in Frequency"
+  },
+  {
+   "id": "b44",
+   "tag": "p",
+   "text": "The number of record high temperature events in the United States has been increasing, while the number of record low temperature events has been decreasing, since 1950. The U.S. has also witnessed increasing numbers of intense rainfall events.12"
+  },
+  {
+   "id": "b45",
+   "tag": "p",
+   "text": "Image credit: Régine Fabri, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+   "id": "b46",
+   "tag": "h3",
+   "text": "Ocean Acidification Is Increasing"
+  },
+  {
+   "id": "b47",
+   "tag": "p",
+   "text": "Since the beginning of the Industrial Revolution, the acidity of surface ocean waters has increased by about 30%.13, 14 This increase is due to humans emitting more carbon dioxide into the atmosphere and hence more being absorbed into the ocean. The ocean has absorbed between 20% and 30% of total anthropogenic carbon dioxide emissions in recent decades (7.2 to 10.8 billion metric tons per year).15, 16"
+  },
+  {
+   "id": "b48",
+   "tag": "p",
+   "text": "Image credit: NOAA"
+  },
+  {
+   "id": "b49",
+   "tag": "h3",
+   "text": "References"
+  },
+  {
+   "id": "b50",
+   "tag": "p",
+   "text": "1. IPCC Sixth Assessment Report, WGI, Technical Summary."
+  },
+  {
+   "id": "b51",
+   "tag": "p",
+   "text": "B.D. Santer et.al., “A search for human influences on the thermal structure of the atmosphere.” Nature 382 (04 July 1996): 39-46. https://doi.org/10.1038/382039a0."
+  },
+  {
+   "id": "b52",
+   "tag": "p",
+   "text": "Gabriele C. Hegerl et al., “Detecting Greenhouse-Gas-Induced Climate Change with an Optimal Fingerprint Method.” Journal of Climate 9 (October 1996): 2281-2306. https://doi.org/10.1175/1520-0442(1996)009<2281:DGGICC>2.0.CO;2."
+  },
+  {
+   "id": "b53",
+   "tag": "p",
+   "text": "V. Ramaswamy, et al., “Anthropogenic and Natural Influences in the Evolution of Lower Stratospheric Cooling.” Science 311 (24 February 2006): 1138-1141. https://doi.org/10.1126/science.1122587."
+  },
+  {
+   "id": "b54",
+   "tag": "p",
+   "text": "B.D. Santer et al., “Contributions of Anthropogenic and Natural Forcing to Recent Tropopause Height Changes.” Science 301 (25 July 2003): 479-483. https://doi.org/10.1126/science.1084123."
+  },
+  {
+   "id": "b55",
+   "tag": "p",
+   "text": "T. Westerhold et al., \"An astronomically dated record of Earth’s climate and its predictability over the last 66 million years.\" Science 369 (11 Sept. 2020): 1383-1387. https://doi.org/10.1126/science.1094123"
+  },
+  {
+   "id": "b56",
+   "tag": "p",
+   "text": "2. In 1824, Joseph Fourier calculated that an Earth-sized planet, at our distance from the Sun, ought to be much colder. He suggested something in the atmosphere must be acting like an insulating blanket. In 1856, Eunice Foote discovered that blanket, showing that carbon dioxide and water vapor in Earth's atmosphere trap escaping infrared (heat) radiation."
+  },
+  {
+   "id": "b57",
+   "tag": "p",
+   "text": "In the 1860s, physicist John Tyndall recognized Earth's natural greenhouse effect and suggested that slight changes in the atmospheric composition could bring about climatic variations. In 1896, a seminal paper by Swedish scientist Svante Arrhenius first predicted that changes in atmospheric carbon dioxide levels could substantially alter the surface temperature through the greenhouse effect."
+  },
+  {
+   "id": "b58",
+   "tag": "p",
+   "text": "In 1938, Guy Callendar connected carbon dioxide increases in Earth’s atmosphere to global warming. In 1941, Milutin Milankovic linked ice ages to Earth’s orbital characteristics. Gilbert Plass formulated the Carbon Dioxide Theory of Climate Change in 1956."
+  },
+  {
+   "id": "b59",
+   "tag": "p",
+   "text": "3. IPCC Sixth Assessment Report, WG1, Chapter 2"
+  },
+  {
+   "id": "b60",
+   "tag": "p",
+   "text": "Vostok ice core data; NOAA Mauna Loa CO2 recordO. Gaffney, W. Steffen, \"The Anthropocene Equation.\" The Anthropocene Review 4, issue 1 (April 2017): 53-61. https://doi.org/abs/10.1177/2053019616688022."
+  },
+  {
+   "id": "b61",
+   "tag": "p",
+   "text": "4. https://www.ncei.noaa.gov/monitoring https://crudata.uea.ac.uk/cru/data/temperature/ http://data.giss.nasa.gov/gistemp"
+  },
+  {
+   "id": "b62",
+   "tag": "p",
+   "text": "5. https://www.giss.nasa.gov/research/news/20170118/"
+  },
+  {
+   "id": "b63",
+   "tag": "p",
+   "text": "6. S. Levitus, J. Antonov, T. Boyer, O Baranova, H. Garcia, R. Locarnini, A. Mishonov, J. Reagan, D. Seidov, E. Yarosh, M. Zweng, \"NCEI ocean heat content, temperature anomalies, salinity anomalies, thermosteric sea level anomalies, halosteric sea level anomalies, and total steric sea level anomalies from 1955 to present calculated from in situ oceanographic subsurface profile data (NCEI Accession 0164586), Version 4.4. (2017) NOAA National Centers for Environmental Information."
+  },
+  {
+   "id": "b64",
+   "tag": "p",
+   "text": "https://www.nodc.noaa.gov/OC5/3M_HEAT_CONTENT/index3.html"
+  },
+  {
+   "id": "b65",
+   "tag": "p",
+   "text": "K. von Schuckmann, L. Cheng, L,. D. Palmer, J. Hansen, C. Tassone, V. Aich, S. Adusumilli, H. Beltrami, H., T. Boyer, F. Cuesta-Valero, D. Desbruyeres, C. Domingues, A. Garcia-Garcia, P. Gentine, J. Gilson, M. Gorfer, L. Haimberger, M. Ishii, M., G. Johnson, R. Killick, B. King, G. Kirchengast, N. Kolodziejczyk, J. Lyman, B. Marzeion, M. Mayer, M. Monier, D. Monselesan, S. Purkey, D. Roemmich, A. Schweiger, S. Seneviratne, A. Shepherd, D. Slater, A. Steiner, F. Straneo, M.L. Timmermans, S. Wijffels. \"Heat stored in the Earth system: where does the energy go?\" Earth System Science Data 12, Issue 3 (07 September 2020): 2013-2041. https://doi.org/10.5194/essd-12-2013-2020."
+  },
+  {
+   "id": "b66",
+   "tag": "p",
+   "text": "7. I. Velicogna, Yara Mohajerani, A. Geruo, F. Landerer, J. Mouginot, B. Noel, E. Rignot, T. Sutterly, M. van den Broeke, M. Wessem, D. Wiese, \"Continuity of Ice Sheet Mass Loss in Greenland and Antarctica From the GRACE and GRACE Follow-On Missions.\" Geophysical Research Letters 47, Issue 8 (28 April 2020): e2020GL087291. https://doi.org/10.1029/2020GL087291."
+  },
+  {
+   "id": "b67",
+   "tag": "p",
+   "text": "8. National Snow and Ice Data Center World Glacier Monitoring Service"
+  },
+  {
+   "id": "b68",
+   "tag": "p",
+   "text": "9. National Snow and Ice Data Center"
+  },
+  {
+   "id": "b69",
+   "tag": "p",
+   "text": "D.A. Robinson, D. K. Hall, and T. L. Mote, \"MEaSUREs Northern Hemisphere Terrestrial Snow Cover Extent Daily 25km EASE-Grid 2.0, Version 1 (2017). Boulder, Colorado USA. NASA National Snow and Ice Data Center Distributed Active Archive Center. doi: https://doi.org/10.5067/MEASURES/CRYOSPHERE/nsidc-0530.001. http://nsidc.org/cryosphere/sotc/snow_extent.html Rutgers University Global Snow Lab. Data History"
+  },
+  {
+   "id": "b70",
+   "tag": "p",
+   "text": "10. R.S. Nerem, B.D. Beckley, J. T. Fasullo, B.D. Hamlington, D. Masters, and G.T. Mitchum, \"Climate-change–driven accelerated sea-level rise detected in the altimeter era.\" PNAS 15, no. 9 (12 Feb. 2018): 2022-2025. https://doi.org/10.1073/pnas.1717312115."
+  },
+  {
+   "id": "b71",
+   "tag": "p",
+   "text": "11. https://nsidc.org/cryosphere/sotc/sea_ice.html"
+  },
+  {
+   "id": "b72",
+   "tag": "p",
+   "text": "Pan-Arctic Ice Ocean Modeling and Assimilation System (PIOMAS, Zhang and Rothrock, 2003) http://psc.apl.washington.edu/research/projects/arctic-sea-ice-volume-anomaly/ http://psc.apl.uw.edu/research/projects/projections-of-an-ice-diminished-arctic-ocean/"
+  },
+  {
+   "id": "b73",
+   "tag": "p",
+   "text": "12. USGCRP, 2017: Climate Science Special Report: Fourth National Climate Assessment, Volume I [Wuebbles, D.J., D.W. Fahey, K.A. Hibbard, D.J. Dokken, B.C. Stewart, and T.K. Maycock (eds.)]. U.S. Global Change Research Program, Washington, DC, USA, 470 pp, https://doi.org/10.7930/j0j964j6."
+  },
+  {
+   "id": "b74",
+   "tag": "p",
+   "text": "13. http://www.pmel.noaa.gov/co2/story/What+is+Ocean+Acidification%3F"
+  },
+  {
+   "id": "b75",
+   "tag": "p",
+   "text": "14. http://www.pmel.noaa.gov/co2/story/Ocean+Acidification"
+  },
+  {
+   "id": "b76",
+   "tag": "p",
+   "text": "15. C.L. Sabine, et al., “The Oceanic Sink for Anthropogenic CO2.” Science 305 (16 July 2004): 367-371. https://doi.org/10.1126/science.1097403."
+  },
+  {
+   "id": "b77",
+   "tag": "p",
+   "text": "16. Special Report on the Ocean and Cryosphere in a Changing Climate, Technical Summary, Chapter TS.5, Changing Ocean, Marine Ecosystems, and Dependent Communities, Section 5.2.2.3. https://www.ipcc.ch/srocc/chapter/technical-summary/"
+  },
+  {
+   "id": "b78",
+   "tag": "p",
+   "text": "Header image shows clouds imitating mountains as the sun sets after midnight as seen from Denali's backcountry Unit 13 on June 14, 2019. Credit: NPS/Emily MesnerImage credit in list of evidence: Ashwin Kumar, Creative Commons Attribution-Share Alike 2.0 Generic."
+  },
+  {
+   "id": "b79",
+   "tag": "div",
+   "text": "Keep Exploring"
+  },
+  {
+   "id": "b80",
+   "tag": "h2",
+   "text": "Discover More Topics From NASA"
+  },
+  {
+   "id": "b81",
+   "tag": "p",
+   "text": "Explore Earth Science"
+  },
+  {
+   "id": "b82",
+   "tag": "h3",
+   "text": "Earth Science in Action"
+  },
+  {
+   "id": "b83",
+   "tag": "p",
+   "text": "NASA's unique vantage point helps us inform solutions to enhance decision-making, improve livelihoods, and protect our planet."
+  },
+  {
+   "id": "b84",
+   "tag": "h3",
+   "text": "Earth Science Data"
+  },
+  {
+   "id": "b85",
+   "tag": "p",
+   "text": "Open access to NASA’s archive of Earth science data"
+  },
+  {
+   "id": "b86",
+   "tag": "p",
+   "text": "Facts About Earth"
+  }
+ ]
+}
